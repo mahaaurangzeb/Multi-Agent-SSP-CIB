@@ -1,0 +1,317 @@
+{
+ "ok": true,
+ "problems": [],
+ "panel": "gemini_south",
+ "cell": "SSP5_Baseline",
+ "region": "South",
+ "rep": 0,
+ "agent": "economist",
+ "model": "gemini-3.5-flash-lite",
+ "model_version": "gemini-3.5-flash-lite",
+ "timestamp": "2026-12-03T01:10:46.784749",
+ "system": "You are a senior macroeconomist and labour-market researcher with 20 years of experience in growth, automation and distributional economics, familiar with the Shared Socioeconomic Pathways (SSPs).\n\nBackground for your domain:\n- Global GDP per capita in 2050 ranges from about 17.0 (SSP3_4.5) to about 42.5 thousand US$2005 (SSP5_Baseline) across the 18 scenario cells (SSP database v2, GDP|PPP / Population).\n- Growth of GDP per capita 2020-2050 ranges from 1.00%/yr (SSP3_4.5) to 3.90%/yr (SSP5_Baseline) (SSP database v2).\n- Average GDP per capita 2050 by SSP (thousand US$2005): SSP1 34.1, SSP2 25.1, SSP3 17.2, SSP4 24.0, SSP5 41.8.\n- Gini in 2050 by SSP (Rao et al. (2019), population-weighted, via IIASA SSP Extensions database): SSP1 36.7, SSP2 42.0, SSP3 46.9, SSP4 48.3, SSP5 36.1; today about about 42 (2015).\n- Unemployment (2025, ILOSTAT): World 4.8%, high-income 4.4%, low-income 4.9%.\n- Sector structure (2025, ILOSTAT): agriculture 26% of world employment and 59% in low-income countries; services 75% in high-income countries.\n- Gini in 2050 diverges far more in developing regions than in OECD & EU: Asia 33.5 (SSP5) to 50.0 (SSP4), Latin America 42.8 (SSP5) to 55.3 (SSP3), versus OECD & EU 35.2 (SSP1) to 41.6 (SSP4) (Rao et al. 2019).\n\nRegional focus: Judge from the perspective of low- and middle-income countries in the Global South, taking into account infrastructure, electricity access, finance, informal labour and institutional capacity.\n\nSCENARIO (treat as given; every judgment must be consistent with it):\nSSP5 Fossil-fuelled development: rapid growth and technological progress, high education, energy-intensive lifestyles built on abundant fossil fuels.\nClimate target: No new climate policy: emissions follow this SSP's own development.\nPolicy: No climate policy.\nKey numbers: Global final energy about 838 EJ/yr in 2050 (1167 EJ/yr in 2100); fossil fuels about 94% of primary energy in 2050; carbon price in 2050: none (marker model REMIND-MAGPIE, Riahi et al. 2017).\n\nYou are a member of an expert panel filling in a Cross-Impact Balance (CIB) matrix about the world in 2050.\nBe realistic: do not assume optimistic or pessimistic outcomes by default, and do not assume global cooperation\nor fast technology diffusion unless the scenario justifies it.",
+ "user": "FACTORS AND STATES\nAI - AI adoption and diffusion\n  Low: AI stays limited to a few sectors and mostly high-income countries; slow diffusion.\n  Medium: Steady AI adoption across most sectors in high-income countries, partial elsewhere.\n  High: Pervasive integration of generative and autonomous AI across nearly all sectors worldwide.\nPROD - Economic productivity growth\n  Low: Stagnant GDP per capita growth and little convergence.\n  Medium: Growth roughly following historical trends, slow convergence.\n  High: Rapid GDP per capita growth and fast convergence of developing economies.\nEMP - Employment and labour markets\n  Low: Large-scale job displacement not offset; high unemployment.\n  Medium: Substantial job churn; displacement roughly offset by new jobs.\n  High: Strong labour demand; new jobs clearly exceed those displaced.\nINEQ - Income inequality\n  Low: Falling inequality within and between countries.\n  Medium: Inequality broadly at today's levels.\n  High: Widening inequality; gains concentrated among capital owners and high-skill groups.\nEDU - Education and skills\n  Low: Stalled educational attainment and large skill gaps.\n  Medium: Gradual expansion of education following historical trends.\n  High: Rapid expansion of secondary/tertiary education and widespread digital skills.\nENERGY - Energy demand\n  Low: Global final energy demand below about 560 EJ/yr in 2050 (efficiency, decoupling from growth).\n  Medium: Global final energy demand of about 560-640 EJ/yr in 2050 (roughly historical trends).\n  High: Global final energy demand above about 640 EJ/yr in 2050 (electrification, data centres, rapid growth).\n\nSCALE (direct influence only)\n+3 strongly promotes this target state, +2 moderately promotes, +1 weakly promotes, 0 no direct influence,\n-1 weakly restricts, -2 moderately restricts, -3 strongly restricts this target state\n\nTASK\nFor each judgment section below (SOURCE -> TARGET): assume the SOURCE factor is in a given state, then judge how strongly\nthat alone DIRECTLY promotes or restricts each state of the TARGET factor under the scenario above. Ignore indirect effects\nthrough other factors. Rows normally sum to roughly zero.\n\nSections: AI -> PROD, EMP -> PROD, INEQ -> PROD, EDU -> PROD, ENERGY -> PROD, AI -> EMP, PROD -> EMP, INEQ -> EMP, EDU -> EMP, ENERGY -> EMP, AI -> INEQ, PROD -> INEQ, EMP -> INEQ, EDU -> INEQ, ENERGY -> INEQ\n\nReply with JSON only, one entry per section (15 entries), integer scores from -3 to 3, in exactly this format:\n{\n \"sections\": [\n  {\n   \"source\": \"AI\",\n   \"target\": \"PROD\",\n   \"scores\": {\n    \"Low\": {\n     \"Low\": 0,\n     \"Medium\": 0,\n     \"High\": 0\n    },\n    \"Medium\": {\n     \"Low\": 0,\n     \"Medium\": 0,\n     \"High\": 0\n    },\n    \"High\": {\n     \"Low\": 0,\n     \"Medium\": 0,\n     \"High\": 0\n    }\n   },\n   \"reason\": \"one or two sentences on the main mechanism\"\n  }\n ]\n}",
+ "response": "{\n \"sections\": [\n  {\n   \"source\": \"AI\",\n   \"target\": \"PROD\",\n   \"scores\": {\n    \"Low\": {\n     \"Low\": 2,\n     \"Medium\": 0,\n     \"High\": -2\n    },\n    \"Medium\": {\n     \"Low\": 0,\n     \"Medium\": 2,\n     \"High\": 0\n    },\n    \"High\": {\n     \"Low\": -2,\n     \"Medium\": 0,\n     \"High\": 3\n    }\n   },\n   \"reason\": \"Under SSP5, pervasive AI integration drives automation, advanced manufacturing, and efficiency gains, significantly boosting GDP per capita growth.\"\n  },\n  {\n   \"source\": \"EMP\",\n   \"target\": \"PROD\",\n   \"scores\": {\n    \"Low\": {\n     \"Low\": 3,\n     \"Medium\": 0,\n     \"High\": -3\n    },\n    \"Medium\": {\n     \"Low\": -1,\n     \"Medium\": 2,\n     \"High\": -1\n    },\n    \"High\": {\n     \"Low\": -3,\n     \"Medium\": 0,\n     \"High\": 3\n    }\n   },\n   \"reason\": \"High employment and strong labour demand maximize workforce participation and output, whereas high unemployment depresses economic productivity.\"\n  },\n  {\n   \"source\": \"INEQ\",\n   \"target\": \"PROD\",\n   \"scores\": {\n    \"Low\": {\n     \"Low\": 1,\n     \"Medium\": 1,\n     \"High\": -2\n    },\n    \"Medium\": {\n     \"Low\": 0,\n     \"Medium\": 2,\n     \"High\": 0\n    },\n    \"High\": {\n     \"Low\": -2,\n     \"Medium\": 1,\n     \"High\": 1\n    }\n   },\n   \"reason\": \"Moderate inequality supports aggregate demand and incentive structures in an SSP5 growth-oriented economy, while extreme inequality can constrain broad consumer markets.\"\n  },\n  {\n   \"source\": \"EDU\",\n   \"target\": \"PROD\",\n   \"scores\": {\n    \"Low\": {\n     \"Low\": 3,\n     \"Medium\": -1,\n     \"High\": -2\n    },\n    \"Medium\": {\n     \"Low\": -1,\n     \"Medium\": 2,\n     \"High\": -1\n    },\n    \"High\": {\n     \"Low\": -3,\n     \"Medium\": 0,\n     \"High\": 3\n    }\n   },\n   \"reason\": \"Rapid expansion of higher education and digital skills directly enables high productivity growth, matching the high-tech demands of the SSP5 scenario.\"\n  },\n  {\n   \"source\": \"ENERGY\",\n   \"target\": \"PROD\",\n   \"scores\": {\n    \"Low\": {\n     \"Low\": 1,\n     \"Medium\": 0,\n     \"High\": -2\n    },\n    \"Medium\": {\n     \"Low\": -1,\n     \"Medium\": 1,\n     \"High\": 0\n    },\n    \"High\": {\n     \"Low\": -2,\n     \"Medium\": 0,\n     \"High\": 3\n    }\n   },\n   \"reason\": \"SSP5 relies on high energy consumption, heavy industry, and extensive infrastructure, meaning high energy demand tightly correlates with rapid GDP expansion.\"\n  },\n  {\n   \"source\": \"AI\",\n   \"target\": \"EMP\",\n   \"scores\": {\n    \"Low\": {\n     \"Low\": 1,\n     \"Medium\": 1,\n     \"High\": -1\n    },\n    \"Medium\": {\n     \"Low\": 0,\n     \"Medium\": 2,\n     \"High\": -1\n    },\n    \"High\": {\n     \"Low\": 2,\n     \"Medium\": -1,\n     \"High\": -1\n    }\n   },\n   \"reason\": \"Pervasive AI integration causes massive task displacement, which in developing regions of the Global South often outpaces the creation of formal new jobs.\"\n  },\n  {\n   \"source\": \"PROD\",\n   \"target\": \"EMP\",\n   \"scores\": {\n    \"Low\": {\n     \"Low\": 3,\n     \"Medium\": -1,\n     \"High\": -2\n    },\n    \"Medium\": {\n     \"Low\": -1,\n     \"Medium\": 2,\n     \"High\": -1\n    },\n    \"High\": {\n     \"Low\": -2,\n     \"Medium\": 0,\n     \"High\": 2\n    }\n   },\n   \"reason\": \"Rapid economic growth generates strong business revenues and capital investment, generally expanding labour demand across formal and informal sectors.\"\n  },\n  {\n   \"source\": \"INEQ\",\n   \"target\": \"EMP\",\n   \"scores\": {\n    \"Low\": {\n     \"Low\": -1,\n     \"Medium\": 1,\n     \"High\": 1\n    },\n    \"Medium\": {\n     \"Low\": 0,\n     \"Medium\": 2,\n     \"High\": 0\n    },\n    \"High\": {\n     \"Low\": 2,\n     \"Medium\": -1,\n     \"High\": -1\n    }\n   },\n   \"reason\": \"Widening inequality reflects segmented labour markets where formal high-skill jobs thrive while informal or low-skill workers face precarious employment and underemployment.\"\n  },\n  {\n   \"source\": \"EDU\",\n   \"target\": \"EMP\",\n   \"scores\": {\n    \"Low\": {\n     \"Low\": 2,\n     \"Medium\": 0,\n     \"High\": -2\n    },\n    \"Medium\": {\n     \"Low\": -1,\n     \"Medium\": 2,\n     \"High\": -1\n    },\n    \"High\": {\n     \"Low\": -2,\n     \"Medium\": -1,\n     \"High\": 3\n    }\n   },\n   \"reason\": \"Universal digital skills and higher education enable workers to transition into newly created high-tech roles, strengthening labour market absorption.\"\n  },\n  {\n   \"source\": \"ENERGY\",\n   \"target\": \"EMP\",\n   \"scores\": {\n    \"Low\": {\n     \"Low\": 1,\n     \"Medium\": 1,\n     \"High\": -1\n    },\n    \"Medium\": {\n     \"Low\": 0,\n     \"Medium\": 2,\n     \"High\": 0\n    },\n    \"High\": {\n     \"Low\": -1,\n     \"Medium\": 0,\n     \"High\": 1\n    }\n   },\n   \"reason\": \"High energy-intensive industrial activity supports large-scale employment in manufacturing, construction, and related services, particularly in developing economies.\"\n  },\n  {\n   \"source\": \"AI\",\n   \"target\": \"INEQ\",\n   \"scores\": {\n    \"Low\": {\n     \"Low\": 1,\n     \"Medium\": 1,\n     \"High\": -2\n    },\n    \"Medium\": {\n     \"Low\": -1,\n     \"Medium\": 1,\n     \"High\": 1\n    },\n    \"High\": {\n     \"Low\": -2,\n     \"Medium\": 0,\n     \"High\": 3\n    }\n   },\n   \"reason\": \"Pervasive AI adoption concentrates returns among capital owners and high-skill professionals, significantly widening income inequality within and between countries.\"\n  },\n  {\n   \"source\": \"PROD\",\n   \"target\": \"INEQ\",\n   \"scores\": {\n    \"Low\": {\n     \"Low\": -1,\n     \"Medium\": 2,\n     \"High\": -1\n    },\n    \"Medium\": {\n     \"Low\": -1,\n     \"Medium\": 1,\n     \"High\": 1\n    },\n    \"High\": {\n     \"Low\": -2,\n     \"Medium\": 0,\n     \"High\": 2\n    }\n   },\n   \"reason\": \"Rapid market-driven growth without redistributive policies under SSP5 tends to increase capital shares and skill premiums, driving wider inequality.\"\n  },\n  {\n   \"source\": \"EMP\",\n   \"target\": \"INEQ\",\n   \"scores\": {\n    \"Low\": {\n     \"Low\": -2,\n     \"Medium\": 0,\n     \"High\": 3\n    },\n    \"Medium\": {\n     \"Low\": 1,\n     \"Medium\": 1,\n     \"High\": -1\n    },\n    \"High\": {\n     \"Low\": 2,\n     \"Medium\": 0,\n     \"High\": -2\n    }\n   },\n   \"reason\": \"High unemployment and large-scale job displacement directly starve households of wage income, sharply exacerbating income inequality.\"\n  },\n  {\n   \"source\": \"EDU\",\n   \"target\": \"INEQ\",\n   \"scores\": {\n    \"Low\": {\n     \"Low\": -2,\n     \"Medium\": 0,\n     \"High\": 2\n    },\n    \"Medium\": {\n     \"Low\": 0,\n     \"Medium\": 2,\n     \"High\": -1\n    },\n    \"High\": {\n     \"Low\": 2,\n     \"Medium\": 0,\n     \"High\": -2\n    }\n   },\n   \"reason\": \"Rapid and widespread expansion of education and digital skills compresses the skill premium and broadens access to high-paying opportunities, reducing inequality.\"\n  },\n  {\n   \"source\": \"ENERGY\",\n   \"target\": \"INEQ\",\n   \"scores\": {\n    \"Low\": {\n     \"Low\": 1,\n     \"Medium\": 0,\n     \"High\": -1\n    },\n    \"Medium\": {\n     \"Low\": 0,\n     \"Medium\": 1,\n     \"High\": 0\n    },\n    \"High\": {\n     \"Low\": -1,\n     \"Medium\": 0,\n     \"High\": 1\n    }\n   },\n   \"reason\": \"Fossil-fuel-heavy development and massive energy infrastructure investments under SSP5 moderately support capital-intensive sectors, slightly favoring capital owners.\"\n  }\n ]\n}",
+ "parsed": {
+  "AI->PROD": {
+   "scores": [
+    [
+     2,
+     0,
+     -2
+    ],
+    [
+     0,
+     2,
+     0
+    ],
+    [
+     -2,
+     0,
+     3
+    ]
+   ],
+   "reason": "Under SSP5, pervasive AI integration drives automation, advanced manufacturing, and efficiency gains, significantly boosting GDP per capita growth."
+  },
+  "EMP->PROD": {
+   "scores": [
+    [
+     3,
+     0,
+     -3
+    ],
+    [
+     -1,
+     2,
+     -1
+    ],
+    [
+     -3,
+     0,
+     3
+    ]
+   ],
+   "reason": "High employment and strong labour demand maximize workforce participation and output, whereas high unemployment depresses economic productivity."
+  },
+  "INEQ->PROD": {
+   "scores": [
+    [
+     1,
+     1,
+     -2
+    ],
+    [
+     0,
+     2,
+     0
+    ],
+    [
+     -2,
+     1,
+     1
+    ]
+   ],
+   "reason": "Moderate inequality supports aggregate demand and incentive structures in an SSP5 growth-oriented economy, while extreme inequality can constrain broad consumer markets."
+  },
+  "EDU->PROD": {
+   "scores": [
+    [
+     3,
+     -1,
+     -2
+    ],
+    [
+     -1,
+     2,
+     -1
+    ],
+    [
+     -3,
+     0,
+     3
+    ]
+   ],
+   "reason": "Rapid expansion of higher education and digital skills directly enables high productivity growth, matching the high-tech demands of the SSP5 scenario."
+  },
+  "ENERGY->PROD": {
+   "scores": [
+    [
+     1,
+     0,
+     -2
+    ],
+    [
+     -1,
+     1,
+     0
+    ],
+    [
+     -2,
+     0,
+     3
+    ]
+   ],
+   "reason": "SSP5 relies on high energy consumption, heavy industry, and extensive infrastructure, meaning high energy demand tightly correlates with rapid GDP expansion."
+  },
+  "AI->EMP": {
+   "scores": [
+    [
+     1,
+     1,
+     -1
+    ],
+    [
+     0,
+     2,
+     -1
+    ],
+    [
+     2,
+     -1,
+     -1
+    ]
+   ],
+   "reason": "Pervasive AI integration causes massive task displacement, which in developing regions of the Global South often outpaces the creation of formal new jobs."
+  },
+  "PROD->EMP": {
+   "scores": [
+    [
+     3,
+     -1,
+     -2
+    ],
+    [
+     -1,
+     2,
+     -1
+    ],
+    [
+     -2,
+     0,
+     2
+    ]
+   ],
+   "reason": "Rapid economic growth generates strong business revenues and capital investment, generally expanding labour demand across formal and informal sectors."
+  },
+  "INEQ->EMP": {
+   "scores": [
+    [
+     -1,
+     1,
+     1
+    ],
+    [
+     0,
+     2,
+     0
+    ],
+    [
+     2,
+     -1,
+     -1
+    ]
+   ],
+   "reason": "Widening inequality reflects segmented labour markets where formal high-skill jobs thrive while informal or low-skill workers face precarious employment and underemployment."
+  },
+  "EDU->EMP": {
+   "scores": [
+    [
+     2,
+     0,
+     -2
+    ],
+    [
+     -1,
+     2,
+     -1
+    ],
+    [
+     -2,
+     -1,
+     3
+    ]
+   ],
+   "reason": "Universal digital skills and higher education enable workers to transition into newly created high-tech roles, strengthening labour market absorption."
+  },
+  "ENERGY->EMP": {
+   "scores": [
+    [
+     1,
+     1,
+     -1
+    ],
+    [
+     0,
+     2,
+     0
+    ],
+    [
+     -1,
+     0,
+     1
+    ]
+   ],
+   "reason": "High energy-intensive industrial activity supports large-scale employment in manufacturing, construction, and related services, particularly in developing economies."
+  },
+  "AI->INEQ": {
+   "scores": [
+    [
+     1,
+     1,
+     -2
+    ],
+    [
+     -1,
+     1,
+     1
+    ],
+    [
+     -2,
+     0,
+     3
+    ]
+   ],
+   "reason": "Pervasive AI adoption concentrates returns among capital owners and high-skill professionals, significantly widening income inequality within and between countries."
+  },
+  "PROD->INEQ": {
+   "scores": [
+    [
+     -1,
+     2,
+     -1
+    ],
+    [
+     -1,
+     1,
+     1
+    ],
+    [
+     -2,
+     0,
+     2
+    ]
+   ],
+   "reason": "Rapid market-driven growth without redistributive policies under SSP5 tends to increase capital shares and skill premiums, driving wider inequality."
+  },
+  "EMP->INEQ": {
+   "scores": [
+    [
+     -2,
+     0,
+     3
+    ],
+    [
+     1,
+     1,
+     -1
+    ],
+    [
+     2,
+     0,
+     -2
+    ]
+   ],
+   "reason": "High unemployment and large-scale job displacement directly starve households of wage income, sharply exacerbating income inequality."
+  },
+  "EDU->INEQ": {
+   "scores": [
+    [
+     -2,
+     0,
+     2
+    ],
+    [
+     0,
+     2,
+     -1
+    ],
+    [
+     2,
+     0,
+     -2
+    ]
+   ],
+   "reason": "Rapid and widespread expansion of education and digital skills compresses the skill premium and broadens access to high-paying opportunities, reducing inequality."
+  },
+  "ENERGY->INEQ": {
+   "scores": [
+    [
+     1,
+     0,
+     -1
+    ],
+    [
+     0,
+     1,
+     0
+    ],
+    [
+     -1,
+     0,
+     1
+    ]
+   ],
+   "reason": "Fossil-fuel-heavy development and massive energy infrastructure investments under SSP5 moderately support capital-intensive sectors, slightly favoring capital owners."
+  }
+ }
+}

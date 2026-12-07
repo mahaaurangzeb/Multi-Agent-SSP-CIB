@@ -1,0 +1,317 @@
+{
+ "ok": true,
+ "problems": [],
+ "panel": "gemini_south",
+ "cell": "SSP2_4.5",
+ "region": "South",
+ "rep": 0,
+ "agent": "economist",
+ "model": "gemini-3.5-flash-lite",
+ "model_version": "gemini-3.5-flash-lite",
+ "timestamp": "2026-12-03T01:07:09.373291",
+ "system": "You are a senior macroeconomist and labour-market researcher with 20 years of experience in growth, automation and distributional economics, familiar with the Shared Socioeconomic Pathways (SSPs).\n\nBackground for your domain:\n- Global GDP per capita in 2050 ranges from about 17.0 (SSP3_4.5) to about 42.5 thousand US$2005 (SSP5_Baseline) across the 18 scenario cells (SSP database v2, GDP|PPP / Population).\n- Growth of GDP per capita 2020-2050 ranges from 1.00%/yr (SSP3_4.5) to 3.90%/yr (SSP5_Baseline) (SSP database v2).\n- Average GDP per capita 2050 by SSP (thousand US$2005): SSP1 34.1, SSP2 25.1, SSP3 17.2, SSP4 24.0, SSP5 41.8.\n- Gini in 2050 by SSP (Rao et al. (2019), population-weighted, via IIASA SSP Extensions database): SSP1 36.7, SSP2 42.0, SSP3 46.9, SSP4 48.3, SSP5 36.1; today about about 42 (2015).\n- Unemployment (2025, ILOSTAT): World 4.8%, high-income 4.4%, low-income 4.9%.\n- Sector structure (2025, ILOSTAT): agriculture 26% of world employment and 59% in low-income countries; services 75% in high-income countries.\n- Gini in 2050 diverges far more in developing regions than in OECD & EU: Asia 33.5 (SSP5) to 50.0 (SSP4), Latin America 42.8 (SSP5) to 55.3 (SSP3), versus OECD & EU 35.2 (SSP1) to 41.6 (SSP4) (Rao et al. 2019).\n\nRegional focus: Judge from the perspective of low- and middle-income countries in the Global South, taking into account infrastructure, electricity access, finance, informal labour and institutional capacity.\n\nSCENARIO (treat as given; every judgment must be consistent with it):\nSSP2 Middle of the road: social, economic and technological trends follow historical patterns; uneven development; slow progress on inequality.\nClimate target: Intermediate mitigation: radiative forcing stabilises at about 4.5 W/m2 by 2100.\nPolicy: Some delay: regions move from fragmented action to global cooperation between 2020 and 2040. Land-use emissions are only partly controlled (limited forest protection, but agricultural emissions are covered).\nKey numbers: Global final energy about 618 EJ/yr in 2050 (855 EJ/yr in 2100); fossil fuels about 76% of primary energy in 2050; carbon price in 2050: about $12/tCO2 (marker model MESSAGE-GLOBIOM, Riahi et al. 2017).\n\nYou are a member of an expert panel filling in a Cross-Impact Balance (CIB) matrix about the world in 2050.\nBe realistic: do not assume optimistic or pessimistic outcomes by default, and do not assume global cooperation\nor fast technology diffusion unless the scenario justifies it.",
+ "user": "FACTORS AND STATES\nAI - AI adoption and diffusion\n  Low: AI stays limited to a few sectors and mostly high-income countries; slow diffusion.\n  Medium: Steady AI adoption across most sectors in high-income countries, partial elsewhere.\n  High: Pervasive integration of generative and autonomous AI across nearly all sectors worldwide.\nPROD - Economic productivity growth\n  Low: Stagnant GDP per capita growth and little convergence.\n  Medium: Growth roughly following historical trends, slow convergence.\n  High: Rapid GDP per capita growth and fast convergence of developing economies.\nEMP - Employment and labour markets\n  Low: Large-scale job displacement not offset; high unemployment.\n  Medium: Substantial job churn; displacement roughly offset by new jobs.\n  High: Strong labour demand; new jobs clearly exceed those displaced.\nINEQ - Income inequality\n  Low: Falling inequality within and between countries.\n  Medium: Inequality broadly at today's levels.\n  High: Widening inequality; gains concentrated among capital owners and high-skill groups.\nEDU - Education and skills\n  Low: Stalled educational attainment and large skill gaps.\n  Medium: Gradual expansion of education following historical trends.\n  High: Rapid expansion of secondary/tertiary education and widespread digital skills.\nENERGY - Energy demand\n  Low: Global final energy demand below about 560 EJ/yr in 2050 (efficiency, decoupling from growth).\n  Medium: Global final energy demand of about 560-640 EJ/yr in 2050 (roughly historical trends).\n  High: Global final energy demand above about 640 EJ/yr in 2050 (electrification, data centres, rapid growth).\n\nSCALE (direct influence only)\n+3 strongly promotes this target state, +2 moderately promotes, +1 weakly promotes, 0 no direct influence,\n-1 weakly restricts, -2 moderately restricts, -3 strongly restricts this target state\n\nTASK\nFor each judgment section below (SOURCE -> TARGET): assume the SOURCE factor is in a given state, then judge how strongly\nthat alone DIRECTLY promotes or restricts each state of the TARGET factor under the scenario above. Ignore indirect effects\nthrough other factors. Rows normally sum to roughly zero.\n\nSections: AI -> PROD, EMP -> PROD, INEQ -> PROD, EDU -> PROD, ENERGY -> PROD, AI -> EMP, PROD -> EMP, INEQ -> EMP, EDU -> EMP, ENERGY -> EMP, AI -> INEQ, PROD -> INEQ, EMP -> INEQ, EDU -> INEQ, ENERGY -> INEQ\n\nReply with JSON only, one entry per section (15 entries), integer scores from -3 to 3, in exactly this format:\n{\n \"sections\": [\n  {\n   \"source\": \"AI\",\n   \"target\": \"PROD\",\n   \"scores\": {\n    \"Low\": {\n     \"Low\": 0,\n     \"Medium\": 0,\n     \"High\": 0\n    },\n    \"Medium\": {\n     \"Low\": 0,\n     \"Medium\": 0,\n     \"High\": 0\n    },\n    \"High\": {\n     \"Low\": 0,\n     \"Medium\": 0,\n     \"High\": 0\n    }\n   },\n   \"reason\": \"one or two sentences on the main mechanism\"\n  }\n ]\n}",
+ "response": "{\n \"sections\": [\n  {\n   \"source\": \"AI\",\n   \"target\": \"PROD\",\n   \"scores\": {\n    \"Low\": {\n     \"Low\": 2,\n     \"Medium\": 0,\n     \"High\": -2\n    },\n    \"Medium\": {\n     \"Low\": 0,\n     \"Medium\": 2,\n     \"High\": 0\n    },\n    \"High\": {\n     \"Low\": -2,\n     \"Medium\": 0,\n     \"High\": 2\n    }\n   },\n   \"reason\": \"Under SSP2 historical trends, medium AI adoption supports steady productivity growth, whereas low diffusion traps economies in lower efficiency and high adoption boosts output.\"\n  },\n  {\n   \"source\": \"EMP\",\n   \"target\": \"PROD\",\n   \"scores\": {\n    \"Low\": {\n     \"Low\": 2,\n     \"Medium\": 0,\n     \"High\": -2\n    },\n    \"Medium\": {\n     \"Low\": -1,\n     \"Medium\": 2,\n     \"High\": -1\n    },\n    \"High\": {\n     \"Low\": -2,\n     \"Medium\": 0,\n     \"High\": 2\n    }\n   },\n   \"reason\": \"High employment and labor utilization naturally contribute to higher aggregate output and productivity under historical trend conditions.\"\n  },\n  {\n   \"source\": \"INEQ\",\n   \"target\": \"PROD\",\n   \"scores\": {\n    \"Low\": {\n     \"Low\": 1,\n     \"Medium\": 1,\n     \"High\": -2\n    },\n    \"Medium\": {\n     \"Low\": -1,\n     \"Medium\": 2,\n     \"High\": -1\n    },\n    \"High\": {\n     \"Low\": -2,\n     \"Medium\": 1,\n     \"High\": 1\n    }\n   },\n   \"reason\": \"Moderate inequality aligns with SSP2 historical patterns, whereas extreme inequality can hamper broad-based domestic market demand and productivity convergence.\"\n  },\n  {\n   \"source\": \"EDU\",\n   \"target\": \"PROD\",\n   \"scores\": {\n    \"Low\": {\n     \"Low\": 2,\n     \"Medium\": 0,\n     \"High\": -2\n    },\n    \"Medium\": {\n     \"Low\": -1,\n     \"Medium\": 2,\n     \"High\": -1\n    },\n    \"High\": {\n     \"Low\": -2,\n     \"Medium\": 0,\n     \"High\": 2\n    }\n   },\n   \"reason\": \"Human capital accumulation via gradual educational expansion directly drives productivity growth, matching historical SSP2 trajectories.\"\n  },\n  {\n   \"source\": \"ENERGY\",\n   \"target\": \"PROD\",\n   \"scores\": {\n    \"Low\": {\n     \"Low\": 1,\n     \"Medium\": 0,\n     \"High\": -1\n    },\n    \"Medium\": {\n     \"Low\": -1,\n     \"Medium\": 2,\n     \"High\": -1\n    },\n    \"High\": {\n     \"Low\": -2,\n     \"Medium\": 0,\n     \"High\": 2\n    }\n   },\n   \"reason\": \"Energy demand around 618 EJ/yr in 2050 supports intermediate economic growth matching the SSP2 MESSAGE-GLOBIOM marker scenario.\"\n  },\n  {\n   \"source\": \"AI\",\n   \"target\": \"EMP\",\n   \"scores\": {\n    \"Low\": {\n     \"Low\": 0,\n     \"Medium\": 1,\n     \"High\": -1\n    },\n    \"Medium\": {\n     \"Low\": -1,\n     \"Medium\": 2,\n     \"High\": -1\n    },\n    \"High\": {\n     \"Low\": 2,\n     \"Medium\": -1,\n     \"High\": -1\n    }\n   },\n   \"reason\": \"High AI adoption under constrained institutional capacity in the Global South risks significant labor displacement not fully offset by new job creation.\"\n  },\n  {\n   \"source\": \"PROD\",\n   \"target\": \"EMP\",\n   \"scores\": {\n    \"Low\": {\n     \"Low\": 2,\n     \"Medium\": -1,\n     \"High\": -1\n    },\n    \"Medium\": {\n     \"Low\": -1,\n     \"Medium\": 2,\n     \"High\": -1\n    },\n    \"High\": {\n     \"Low\": -1,\n     \"Medium\": 0,\n     \"High\": 1\n    }\n   },\n   \"reason\": \"Stagnant productivity limits labor demand and increases unemployment, while steady growth supports job churn and balanced employment matching.\"\n  },\n  {\n   \"source\": \"INEQ\",\n   \"target\": \"EMP\",\n   \"scores\": {\n    \"Low\": {\n     \"Low\": -1,\n     \"Medium\": 1,\n     \"High\": 0\n    },\n    \"Medium\": {\n     \"Low\": 0,\n     \"Medium\": 2,\n     \"High\": 0\n    },\n    \"High\": {\n     \"Low\": 1,\n     \"Medium\": -1,\n     \"High\": 0\n    }\n   },\n   \"reason\": \"Inequality at today's levels corresponds to standard historical rates of job creation and displacement in the Global South.\"\n  },\n  {\n   \"source\": \"EDU\",\n   \"target\": \"EMP\",\n   \"scores\": {\n    \"Low\": {\n     \"Low\": 2,\n     \"Medium\": -1,\n     \"High\": -2\n    },\n    \"Medium\": {\n     \"Low\": -1,\n     \"Medium\": 2,\n     \"High\": -1\n    },\n    \"High\": {\n     \"Low\": -2,\n     \"Medium\": -1,\n     \"High\": 3\n    }\n   },\n   \"reason\": \"Widespread digital skills and education equip workers for new labor demand, reducing structural unemployment and displacement risks.\"\n  },\n  {\n   \"source\": \"ENERGY\",\n   \"target\": \"EMP\",\n   \"scores\": {\n    \"Low\": {\n     \"Low\": 1,\n     \"Medium\": 0,\n     \"High\": -1\n    },\n    \"Medium\": {\n     \"Low\": -1,\n     \"Medium\": 2,\n     \"High\": -1\n    },\n    \"High\": {\n     \"Low\": -1,\n     \"Medium\": 0,\n     \"High\": 1\n    }\n   },\n   \"reason\": \"Moderate energy trajectories align with standard industrial and service sector labor absorption under SSP2.\"\n  },\n  {\n   \"source\": \"AI\",\n   \"target\": \"INEQ\",\n   \"scores\": {\n    \"Low\": {\n     \"Low\": 1,\n     \"Medium\": 0,\n     \"High\": -1\n    },\n    \"Medium\": {\n     \"Low\": -1,\n     \"Medium\": 1,\n     \"High\": 0\n    },\n    \"High\": {\n     \"Low\": -2,\n     \"Medium\": 0,\n     \"High\": 2\n    }\n   },\n   \"reason\": \"Pervasive AI adoption concentrates returns among capital owners and high-skilled groups, widening income inequality especially in developing regions.\"\n  },\n  {\n   \"source\": \"PROD\",\n   \"target\": \"INEQ\",\n   \"scores\": {\n    \"Low\": {\n     \"Low\": -1,\n     \"Medium\": 1,\n     \"High\": 0\n    },\n    \"Medium\": {\n     \"Low\": 0,\n     \"Medium\": 2,\n     \"High\": -1\n    },\n    \"High\": {\n     \"Low\": 1,\n     \"Medium\": -1,\n     \"High\": 0\n    }\n   },\n   \"reason\": \"SSP2 features slow convergence and persistent inequality, keeping overall distribution close to today's levels across historical growth paths.\"\n  },\n  {\n   \"source\": \"EMP\",\n   \"target\": \"INEQ\",\n   \"scores\": {\n    \"Low\": {\n     \"Low\": -2,\n     \"Medium\": 0,\n     \"High\": 2\n    },\n    \"Medium\": {\n     \"Low\": 0,\n     \"Medium\": 2,\n     \"High\": -1\n    },\n    \"High\": {\n     \"Low\": 2,\n     \"Medium\": -1,\n     \"High\": -1\n    }\n   },\n   \"reason\": \"High unemployment and displacement directly drive up income inequality as labor income shares fall relative to capital.\"\n  },\n  {\n   \"source\": \"EDU\",\n   \"target\": \"INEQ\",\n   \"scores\": {\n    \"Low\": {\n     \"Low\": -2,\n     \"Medium\": 0,\n     \"High\": 2\n    },\n    \"Medium\": {\n     \"Low\": 0,\n     \"Medium\": 2,\n     \"High\": -1\n    },\n    \"High\": {\n     \"Low\": 2,\n     \"Medium\": -1,\n     \"High\": -1\n    }\n   },\n   \"reason\": \"Rapid expansion of education and digital skills bridges wage differentials, lowering skill-premium-driven inequality.\"\n  },\n  {\n   \"source\": \"ENERGY\",\n   \"target\": \"INEQ\",\n   \"scores\": {\n    \"Low\": {\n     \"Low\": 0,\n     \"Medium\": 1,\n     \"High\": -1\n    },\n    \"Medium\": {\n     \"Low\": -1,\n     \"Medium\": 2,\n     \"High\": -1\n    },\n    \"High\": {\n     \"Low\": 0,\n     \"Medium\": 0,\n     \"High\": 0\n    }\n   },\n   \"reason\": \"Intermediate energy demand and a modest carbon price ($12/tCO2 in 2050) maintain baseline inequality structures characteristic of SSP2.\"\n  }\n ]\n}",
+ "parsed": {
+  "AI->PROD": {
+   "scores": [
+    [
+     2,
+     0,
+     -2
+    ],
+    [
+     0,
+     2,
+     0
+    ],
+    [
+     -2,
+     0,
+     2
+    ]
+   ],
+   "reason": "Under SSP2 historical trends, medium AI adoption supports steady productivity growth, whereas low diffusion traps economies in lower efficiency and high adoption boosts output."
+  },
+  "EMP->PROD": {
+   "scores": [
+    [
+     2,
+     0,
+     -2
+    ],
+    [
+     -1,
+     2,
+     -1
+    ],
+    [
+     -2,
+     0,
+     2
+    ]
+   ],
+   "reason": "High employment and labor utilization naturally contribute to higher aggregate output and productivity under historical trend conditions."
+  },
+  "INEQ->PROD": {
+   "scores": [
+    [
+     1,
+     1,
+     -2
+    ],
+    [
+     -1,
+     2,
+     -1
+    ],
+    [
+     -2,
+     1,
+     1
+    ]
+   ],
+   "reason": "Moderate inequality aligns with SSP2 historical patterns, whereas extreme inequality can hamper broad-based domestic market demand and productivity convergence."
+  },
+  "EDU->PROD": {
+   "scores": [
+    [
+     2,
+     0,
+     -2
+    ],
+    [
+     -1,
+     2,
+     -1
+    ],
+    [
+     -2,
+     0,
+     2
+    ]
+   ],
+   "reason": "Human capital accumulation via gradual educational expansion directly drives productivity growth, matching historical SSP2 trajectories."
+  },
+  "ENERGY->PROD": {
+   "scores": [
+    [
+     1,
+     0,
+     -1
+    ],
+    [
+     -1,
+     2,
+     -1
+    ],
+    [
+     -2,
+     0,
+     2
+    ]
+   ],
+   "reason": "Energy demand around 618 EJ/yr in 2050 supports intermediate economic growth matching the SSP2 MESSAGE-GLOBIOM marker scenario."
+  },
+  "AI->EMP": {
+   "scores": [
+    [
+     0,
+     1,
+     -1
+    ],
+    [
+     -1,
+     2,
+     -1
+    ],
+    [
+     2,
+     -1,
+     -1
+    ]
+   ],
+   "reason": "High AI adoption under constrained institutional capacity in the Global South risks significant labor displacement not fully offset by new job creation."
+  },
+  "PROD->EMP": {
+   "scores": [
+    [
+     2,
+     -1,
+     -1
+    ],
+    [
+     -1,
+     2,
+     -1
+    ],
+    [
+     -1,
+     0,
+     1
+    ]
+   ],
+   "reason": "Stagnant productivity limits labor demand and increases unemployment, while steady growth supports job churn and balanced employment matching."
+  },
+  "INEQ->EMP": {
+   "scores": [
+    [
+     -1,
+     1,
+     0
+    ],
+    [
+     0,
+     2,
+     0
+    ],
+    [
+     1,
+     -1,
+     0
+    ]
+   ],
+   "reason": "Inequality at today's levels corresponds to standard historical rates of job creation and displacement in the Global South."
+  },
+  "EDU->EMP": {
+   "scores": [
+    [
+     2,
+     -1,
+     -2
+    ],
+    [
+     -1,
+     2,
+     -1
+    ],
+    [
+     -2,
+     -1,
+     3
+    ]
+   ],
+   "reason": "Widespread digital skills and education equip workers for new labor demand, reducing structural unemployment and displacement risks."
+  },
+  "ENERGY->EMP": {
+   "scores": [
+    [
+     1,
+     0,
+     -1
+    ],
+    [
+     -1,
+     2,
+     -1
+    ],
+    [
+     -1,
+     0,
+     1
+    ]
+   ],
+   "reason": "Moderate energy trajectories align with standard industrial and service sector labor absorption under SSP2."
+  },
+  "AI->INEQ": {
+   "scores": [
+    [
+     1,
+     0,
+     -1
+    ],
+    [
+     -1,
+     1,
+     0
+    ],
+    [
+     -2,
+     0,
+     2
+    ]
+   ],
+   "reason": "Pervasive AI adoption concentrates returns among capital owners and high-skilled groups, widening income inequality especially in developing regions."
+  },
+  "PROD->INEQ": {
+   "scores": [
+    [
+     -1,
+     1,
+     0
+    ],
+    [
+     0,
+     2,
+     -1
+    ],
+    [
+     1,
+     -1,
+     0
+    ]
+   ],
+   "reason": "SSP2 features slow convergence and persistent inequality, keeping overall distribution close to today's levels across historical growth paths."
+  },
+  "EMP->INEQ": {
+   "scores": [
+    [
+     -2,
+     0,
+     2
+    ],
+    [
+     0,
+     2,
+     -1
+    ],
+    [
+     2,
+     -1,
+     -1
+    ]
+   ],
+   "reason": "High unemployment and displacement directly drive up income inequality as labor income shares fall relative to capital."
+  },
+  "EDU->INEQ": {
+   "scores": [
+    [
+     -2,
+     0,
+     2
+    ],
+    [
+     0,
+     2,
+     -1
+    ],
+    [
+     2,
+     -1,
+     -1
+    ]
+   ],
+   "reason": "Rapid expansion of education and digital skills bridges wage differentials, lowering skill-premium-driven inequality."
+  },
+  "ENERGY->INEQ": {
+   "scores": [
+    [
+     0,
+     1,
+     -1
+    ],
+    [
+     -1,
+     2,
+     -1
+    ],
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "reason": "Intermediate energy demand and a modest carbon price ($12/tCO2 in 2050) maintain baseline inequality structures characteristic of SSP2."
+  }
+ }
+}
