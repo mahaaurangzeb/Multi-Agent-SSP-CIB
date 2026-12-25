@@ -1,0 +1,73 @@
+,description
+SSP1_2.6,"SSP1 Sustainability: cooperative world, rapid development in poorer countries, high education, low material and energy intensity, low inequality.
+Climate target: Stringent mitigation: radiative forcing peaks and declines to about 2.6 W/m2 by 2100.
+Policy: Early global cooperation: all regions join a global climate policy regime from 2020. Land-use emissions are effectively controlled.
+Key numbers: Global final energy about 428 EJ/yr in 2050 (417 EJ/yr in 2100); fossil fuels about 67% of primary energy in 2050; carbon price in 2050: about $100/tCO2 (marker model IMAGE, Riahi et al. 2017)."
+SSP1_4.5,"SSP1 Sustainability: cooperative world, rapid development in poorer countries, high education, low material and energy intensity, low inequality.
+Climate target: Intermediate mitigation: radiative forcing stabilises at about 4.5 W/m2 by 2100.
+Policy: Early global cooperation: all regions join a global climate policy regime from 2020. Land-use emissions are effectively controlled.
+Key numbers: Global final energy about 541 EJ/yr in 2050 (469 EJ/yr in 2100); fossil fuels about 78% of primary energy in 2050; carbon price in 2050: about $3/tCO2 (marker model IMAGE, Riahi et al. 2017)."
+SSP1_Baseline,"SSP1 Sustainability: cooperative world, rapid development in poorer countries, high education, low material and energy intensity, low inequality.
+Climate target: No new climate policy: emissions follow this SSP's own development.
+Policy: No climate policy.
+Key numbers: Global final energy about 548 EJ/yr in 2050 (528 EJ/yr in 2100); fossil fuels about 79% of primary energy in 2050; carbon price in 2050: none (marker model IMAGE, Riahi et al. 2017)."
+SSP2_2.6,"SSP2 Middle of the road: social, economic and technological trends follow historical patterns; uneven development; slow progress on inequality.
+Climate target: Stringent mitigation: radiative forcing peaks and declines to about 2.6 W/m2 by 2100.
+Policy: Some delay: regions move from fragmented action to global cooperation between 2020 and 2040. Land-use emissions are only partly controlled (limited forest protection, but agricultural emissions are covered).
+Key numbers: Global final energy about 525 EJ/yr in 2050 (724 EJ/yr in 2100); fossil fuels about 62% of primary energy in 2050; carbon price in 2050: about $85/tCO2 (marker model MESSAGE-GLOBIOM, Riahi et al. 2017)."
+SSP2_4.5,"SSP2 Middle of the road: social, economic and technological trends follow historical patterns; uneven development; slow progress on inequality.
+Climate target: Intermediate mitigation: radiative forcing stabilises at about 4.5 W/m2 by 2100.
+Policy: Some delay: regions move from fragmented action to global cooperation between 2020 and 2040. Land-use emissions are only partly controlled (limited forest protection, but agricultural emissions are covered).
+Key numbers: Global final energy about 618 EJ/yr in 2050 (855 EJ/yr in 2100); fossil fuels about 76% of primary energy in 2050; carbon price in 2050: about $12/tCO2 (marker model MESSAGE-GLOBIOM, Riahi et al. 2017)."
+SSP2_6.0,"SSP2 Middle of the road: social, economic and technological trends follow historical patterns; uneven development; slow progress on inequality.
+Climate target: Moderate mitigation: radiative forcing stabilises at about 6.0 W/m2 by 2100.
+Policy: Some delay: regions move from fragmented action to global cooperation between 2020 and 2040. Land-use emissions are only partly controlled (limited forest protection, but agricultural emissions are covered).
+Key numbers: Global final energy about 636 EJ/yr in 2050 (940 EJ/yr in 2100); fossil fuels about 81% of primary energy in 2050; carbon price in 2050: about $2/tCO2 (marker model MESSAGE-GLOBIOM, Riahi et al. 2017)."
+SSP2_Baseline,"SSP2 Middle of the road: social, economic and technological trends follow historical patterns; uneven development; slow progress on inequality.
+Climate target: No new climate policy: emissions follow this SSP's own development.
+Policy: No climate policy.
+Key numbers: Global final energy about 644 EJ/yr in 2050 (974 EJ/yr in 2100); fossil fuels about 82% of primary energy in 2050; carbon price in 2050: none (marker model MESSAGE-GLOBIOM, Riahi et al. 2017)."
+SSP3_4.5,"SSP3 Regional rivalry: resurgent nationalism and regional conflict, slow economic growth, low education investment, high population growth in poor regions, weak international cooperation.
+Climate target: Intermediate mitigation: radiative forcing stabilises at about 4.5 W/m2 by 2100.
+Policy: Late and fragmented action: higher-income regions join global climate policy between 2020 and 2040, lower-income regions only between 2030 and 2050. Land-use emissions are very poorly controlled (implementation failures, high transaction costs).
+Key numbers: Global final energy about 530 EJ/yr in 2050 (582 EJ/yr in 2100); fossil fuels about 74% of primary energy in 2050; carbon price in 2050: about $65/tCO2 (marker model AIM/CGE, Riahi et al. 2017)."
+SSP3_6.0,"SSP3 Regional rivalry: resurgent nationalism and regional conflict, slow economic growth, low education investment, high population growth in poor regions, weak international cooperation.
+Climate target: Moderate mitigation: radiative forcing stabilises at about 6.0 W/m2 by 2100.
+Policy: Late and fragmented action: higher-income regions join global climate policy between 2020 and 2040, lower-income regions only between 2030 and 2050. Land-use emissions are very poorly controlled (implementation failures, high transaction costs).
+Key numbers: Global final energy about 563 EJ/yr in 2050 (676 EJ/yr in 2100); fossil fuels about 78% of primary energy in 2050; carbon price in 2050: about $29/tCO2 (marker model AIM/CGE, Riahi et al. 2017)."
+SSP3_Baseline,"SSP3 Regional rivalry: resurgent nationalism and regional conflict, slow economic growth, low education investment, high population growth in poor regions, weak international cooperation.
+Climate target: No new climate policy: emissions follow this SSP's own development.
+Policy: No climate policy.
+Key numbers: Global final energy about 619 EJ/yr in 2050 (779 EJ/yr in 2100); fossil fuels about 86% of primary energy in 2050; carbon price in 2050: none (marker model AIM/CGE, Riahi et al. 2017)."
+SSP4_2.6,"SSP4 Inequality: a globally connected high-tech elite and a poorly educated, low-income majority; widening gaps within and between countries.
+Climate target: Stringent mitigation: radiative forcing peaks and declines to about 2.6 W/m2 by 2100.
+Policy: Early global cooperation: all regions join a global climate policy regime from 2020. Land-use emissions are only partly controlled.
+Key numbers: Global final energy about 555 EJ/yr in 2050 (570 EJ/yr in 2100); fossil fuels about 54% of primary energy in 2050; carbon price in 2050: about $185/tCO2 (marker model GCAM4, Riahi et al. 2017)."
+SSP4_4.5,"SSP4 Inequality: a globally connected high-tech elite and a poorly educated, low-income majority; widening gaps within and between countries.
+Climate target: Intermediate mitigation: radiative forcing stabilises at about 4.5 W/m2 by 2100.
+Policy: Early global cooperation: all regions join a global climate policy regime from 2020. Land-use emissions are only partly controlled.
+Key numbers: Global final energy about 606 EJ/yr in 2050 (624 EJ/yr in 2100); fossil fuels about 69% of primary energy in 2050; carbon price in 2050: about $54/tCO2 (marker model GCAM4, Riahi et al. 2017)."
+SSP4_6.0,"SSP4 Inequality: a globally connected high-tech elite and a poorly educated, low-income majority; widening gaps within and between countries.
+Climate target: Moderate mitigation: radiative forcing stabilises at about 6.0 W/m2 by 2100.
+Policy: Early global cooperation: all regions join a global climate policy regime from 2020. Land-use emissions are only partly controlled.
+Key numbers: Global final energy about 649 EJ/yr in 2050 (664 EJ/yr in 2100); fossil fuels about 78% of primary energy in 2050; carbon price in 2050: about $6/tCO2 (marker model GCAM4, Riahi et al. 2017)."
+SSP4_Baseline,"SSP4 Inequality: a globally connected high-tech elite and a poorly educated, low-income majority; widening gaps within and between countries.
+Climate target: No new climate policy: emissions follow this SSP's own development.
+Policy: No climate policy.
+Key numbers: Global final energy about 656 EJ/yr in 2050 (707 EJ/yr in 2100); fossil fuels about 79% of primary energy in 2050; carbon price in 2050: none (marker model GCAM4, Riahi et al. 2017)."
+SSP5_2.6,"SSP5 Fossil-fuelled development: rapid growth and technological progress, high education, energy-intensive lifestyles built on abundant fossil fuels.
+Climate target: Stringent mitigation: radiative forcing peaks and declines to about 2.6 W/m2 by 2100.
+Policy: Some delay: regions move from fragmented action to global cooperation between 2020 and 2040. Land-use emissions are effectively controlled.
+Key numbers: Global final energy about 622 EJ/yr in 2050 (827 EJ/yr in 2100); fossil fuels about 61% of primary energy in 2050; carbon price in 2050: about $258/tCO2 (marker model REMIND-MAGPIE, Riahi et al. 2017)."
+SSP5_4.5,"SSP5 Fossil-fuelled development: rapid growth and technological progress, high education, energy-intensive lifestyles built on abundant fossil fuels.
+Climate target: Intermediate mitigation: radiative forcing stabilises at about 4.5 W/m2 by 2100.
+Policy: Some delay: regions move from fragmented action to global cooperation between 2020 and 2040. Land-use emissions are effectively controlled.
+Key numbers: Global final energy about 707 EJ/yr in 2050 (929 EJ/yr in 2100); fossil fuels about 84% of primary energy in 2050; carbon price in 2050: about $92/tCO2 (marker model REMIND-MAGPIE, Riahi et al. 2017)."
+SSP5_6.0,"SSP5 Fossil-fuelled development: rapid growth and technological progress, high education, energy-intensive lifestyles built on abundant fossil fuels.
+Climate target: Moderate mitigation: radiative forcing stabilises at about 6.0 W/m2 by 2100.
+Policy: Some delay: regions move from fragmented action to global cooperation between 2020 and 2040. Land-use emissions are effectively controlled.
+Key numbers: Global final energy about 768 EJ/yr in 2050 (1007 EJ/yr in 2100); fossil fuels about 90% of primary energy in 2050; carbon price in 2050: about $36/tCO2 (marker model REMIND-MAGPIE, Riahi et al. 2017)."
+SSP5_Baseline,"SSP5 Fossil-fuelled development: rapid growth and technological progress, high education, energy-intensive lifestyles built on abundant fossil fuels.
+Climate target: No new climate policy: emissions follow this SSP's own development.
+Policy: No climate policy.
+Key numbers: Global final energy about 838 EJ/yr in 2050 (1167 EJ/yr in 2100); fossil fuels about 94% of primary energy in 2050; carbon price in 2050: none (marker model REMIND-MAGPIE, Riahi et al. 2017)."
