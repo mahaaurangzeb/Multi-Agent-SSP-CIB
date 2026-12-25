@@ -1,0 +1,2221 @@
+StartDate,EndDate,Status,IPAddress,Progress,Duration (in seconds),Finished,RecordedDate,ResponseId,RecipientLastName,RecipientFirstName,RecipientEmail,ExternalReference,LocationLatitude,LocationLongitude,DistributionChannel,UserLanguage,Last Seen Flow Element ID,Last Seen Question IDs,Q1,Q23,Q3,Q4:_1,Q4:_2,Q4:_3,Q4:_4,Q4:_5,Q4:_6,Q4:_7,Q4:_8,Q4:_9,Q5_1,Q5_2,Q5_3,Q5_4,Q5_5,Q5_6,Q5_7,Q5_8,Q5_9,Q6_1,Q6_2,Q6_3,Q6_4,Q6_5,Q6_6,Q6_7,Q6_8,Q6_9,Q7_1,Q7_2,Q7_3,Q7_4,Q7_5,Q7_6,Q7_7,Q7_8,Q7_9,Q8_1,Q8_2,Q8_3,Q8_4,Q8_5,Q8_6,Q8_7,Q8_8,Q8_9,Q4_1,Q4_2,Q4_3,Q4_4,Q4_5,Q4_6,Q4_7,Q4_8,Q4_9,Q5_1,Q5_2,Q5_3,Q5_4,Q5_5,Q5_6,Q5_7,Q5_8,Q5_9,Q6_1,Q6_2,Q6_3,Q6_4,Q6_5,Q6_6,Q6_7,Q6_8,Q6_9,Q7_1,Q7_2,Q7_3,Q7_4,Q7_5,Q7_6,Q7_7,Q7_8,Q7_9,Q8_1,Q8_2,Q8_3,Q8_4,Q8_5,Q8_6,Q8_7,Q8_8,Q8_9,Q4_1,Q4_2,Q4_3,Q4_4,Q4_5,Q4_6,Q4_7,Q4_8,Q4_9,Q5_1,Q5_2,Q5_3,Q5_4,Q5_5,Q5_6,Q5_7,Q5_8,Q5_9,Q6_1,Q6_2,Q6_3,Q6_4,Q6_5,Q6_6,Q6_7,Q6_8,Q6_9,Q7_1,Q7_2,Q7_3,Q7_4,Q7_5,Q7_6,Q7_7,Q7_8,Q7_9,Q8_1,Q8_2,Q8_3,Q8_4,Q8_5,Q8_6,Q8_7,Q8_8,Q8_9,Q25
+Start Date,End Date,Response Type,IP Address,Progress,Duration (in seconds),Finished,Recorded Date,Response ID,Recipient Last Name,Recipient First Name,Recipient Email,External Data Reference,Location Latitude,Location Longitude,Distribution Channel,User Language,Last Seen Flow Element ID,Last Seen Question IDs,"This is a short survey on Shared Socioeconomic Pathways (SSPs) for ENV-462 course project. The aim is to collect data on human outlook in the scenario evolution process. This data would then be compared with data collected from AI to determine the efficiency of AI in the process and whether it presents any apparent biases. 
+
+
+
+About you:
+
+
+
+Your identity would remain anonymous, and all data would be collected as a batch. However if you do not consent to this use, please select neither below.
+
+
+
+Professional Standing:",Regional Focus Panel:,Which area would you like to contribute to:,"Please review the shared factor and state definitions below before completing your ratings:
+
+
+
+AI — AI adoption and diffusion:
+
+ Low: AI stays limited to a few sectors and mostly high-income countries; slow diffusion.
+
+ Medium: Steady AI adoption across most sectors in high-income countries, partial elsewhere.
+
+ High: Pervasive integration of generative and autonomous AI across nearly all sectors worldwide.
+
+
+
+PROD — Economic productivity growth:
+
+ Low: Stagnant GDP per capita growth and little convergence. 
+
+ Medium: Growth roughly following historical trends, slow convergence.
+
+ High: Rapid GDP per capita growth and fast convergence of developing economies.
+
+
+
+EMP — Employment and labour markets:
+
+ Low: Large-scale job displacement not offset; high unemployment.
+
+ Medium: Substantial job churn; displacement roughly offset by new jobs.
+
+ High: Strong labour demand; new jobs clearly exceed those displaced.
+
+
+
+INEQ — Income inequality:
+
+ Low: Falling inequality within and between countries.
+
+ Medium: Inequality broadly at today's levels.
+
+ High: Widening inequality; gains concentrated among capital owners and high-skill groups.
+
+
+
+EDU — Education and skills:
+
+ Low: Stalled educational attainment and large skill gaps.
+
+ Medium: Gradual expansion of education following historical trends.
+
+ High: Rapid expansion of secondary/tertiary education and widespread digital skills.
+
+
+
+ENERGY — Energy demand:
+
+ Low: Global final energy demand below about 560 EJ/yr in 2050 (efficiency, decoupling from growth).
+
+ Medium: Global final energy demand of about 560-640 EJ/yr in 2050 (roughly historical trends).
+
+ High: Global final energy demand above about 640 EJ/yr in 2050 (electrification, data centres, rapid growth).
+
+
+
+
+
+
+
+EDU -> AI:
+
+Assuming Education and skills (EDU) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of AI adoption and diffusion (AI): - EDU = LOW -> AI = LOW","Please review the shared factor and state definitions below before completing your ratings:
+
+
+
+AI — AI adoption and diffusion:
+
+ Low: AI stays limited to a few sectors and mostly high-income countries; slow diffusion.
+
+ Medium: Steady AI adoption across most sectors in high-income countries, partial elsewhere.
+
+ High: Pervasive integration of generative and autonomous AI across nearly all sectors worldwide.
+
+
+
+PROD — Economic productivity growth:
+
+ Low: Stagnant GDP per capita growth and little convergence. 
+
+ Medium: Growth roughly following historical trends, slow convergence.
+
+ High: Rapid GDP per capita growth and fast convergence of developing economies.
+
+
+
+EMP — Employment and labour markets:
+
+ Low: Large-scale job displacement not offset; high unemployment.
+
+ Medium: Substantial job churn; displacement roughly offset by new jobs.
+
+ High: Strong labour demand; new jobs clearly exceed those displaced.
+
+
+
+INEQ — Income inequality:
+
+ Low: Falling inequality within and between countries.
+
+ Medium: Inequality broadly at today's levels.
+
+ High: Widening inequality; gains concentrated among capital owners and high-skill groups.
+
+
+
+EDU — Education and skills:
+
+ Low: Stalled educational attainment and large skill gaps.
+
+ Medium: Gradual expansion of education following historical trends.
+
+ High: Rapid expansion of secondary/tertiary education and widespread digital skills.
+
+
+
+ENERGY — Energy demand:
+
+ Low: Global final energy demand below about 560 EJ/yr in 2050 (efficiency, decoupling from growth).
+
+ Medium: Global final energy demand of about 560-640 EJ/yr in 2050 (roughly historical trends).
+
+ High: Global final energy demand above about 640 EJ/yr in 2050 (electrification, data centres, rapid growth).
+
+
+
+
+
+
+
+EDU -> AI:
+
+Assuming Education and skills (EDU) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of AI adoption and diffusion (AI): - EDU = LOW -> AI = MEDIUM","Please review the shared factor and state definitions below before completing your ratings:
+
+
+
+AI — AI adoption and diffusion:
+
+ Low: AI stays limited to a few sectors and mostly high-income countries; slow diffusion.
+
+ Medium: Steady AI adoption across most sectors in high-income countries, partial elsewhere.
+
+ High: Pervasive integration of generative and autonomous AI across nearly all sectors worldwide.
+
+
+
+PROD — Economic productivity growth:
+
+ Low: Stagnant GDP per capita growth and little convergence. 
+
+ Medium: Growth roughly following historical trends, slow convergence.
+
+ High: Rapid GDP per capita growth and fast convergence of developing economies.
+
+
+
+EMP — Employment and labour markets:
+
+ Low: Large-scale job displacement not offset; high unemployment.
+
+ Medium: Substantial job churn; displacement roughly offset by new jobs.
+
+ High: Strong labour demand; new jobs clearly exceed those displaced.
+
+
+
+INEQ — Income inequality:
+
+ Low: Falling inequality within and between countries.
+
+ Medium: Inequality broadly at today's levels.
+
+ High: Widening inequality; gains concentrated among capital owners and high-skill groups.
+
+
+
+EDU — Education and skills:
+
+ Low: Stalled educational attainment and large skill gaps.
+
+ Medium: Gradual expansion of education following historical trends.
+
+ High: Rapid expansion of secondary/tertiary education and widespread digital skills.
+
+
+
+ENERGY — Energy demand:
+
+ Low: Global final energy demand below about 560 EJ/yr in 2050 (efficiency, decoupling from growth).
+
+ Medium: Global final energy demand of about 560-640 EJ/yr in 2050 (roughly historical trends).
+
+ High: Global final energy demand above about 640 EJ/yr in 2050 (electrification, data centres, rapid growth).
+
+
+
+
+
+
+
+EDU -> AI:
+
+Assuming Education and skills (EDU) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of AI adoption and diffusion (AI): - EDU = LOW -> AI = HIGH","Please review the shared factor and state definitions below before completing your ratings:
+
+
+
+AI — AI adoption and diffusion:
+
+ Low: AI stays limited to a few sectors and mostly high-income countries; slow diffusion.
+
+ Medium: Steady AI adoption across most sectors in high-income countries, partial elsewhere.
+
+ High: Pervasive integration of generative and autonomous AI across nearly all sectors worldwide.
+
+
+
+PROD — Economic productivity growth:
+
+ Low: Stagnant GDP per capita growth and little convergence. 
+
+ Medium: Growth roughly following historical trends, slow convergence.
+
+ High: Rapid GDP per capita growth and fast convergence of developing economies.
+
+
+
+EMP — Employment and labour markets:
+
+ Low: Large-scale job displacement not offset; high unemployment.
+
+ Medium: Substantial job churn; displacement roughly offset by new jobs.
+
+ High: Strong labour demand; new jobs clearly exceed those displaced.
+
+
+
+INEQ — Income inequality:
+
+ Low: Falling inequality within and between countries.
+
+ Medium: Inequality broadly at today's levels.
+
+ High: Widening inequality; gains concentrated among capital owners and high-skill groups.
+
+
+
+EDU — Education and skills:
+
+ Low: Stalled educational attainment and large skill gaps.
+
+ Medium: Gradual expansion of education following historical trends.
+
+ High: Rapid expansion of secondary/tertiary education and widespread digital skills.
+
+
+
+ENERGY — Energy demand:
+
+ Low: Global final energy demand below about 560 EJ/yr in 2050 (efficiency, decoupling from growth).
+
+ Medium: Global final energy demand of about 560-640 EJ/yr in 2050 (roughly historical trends).
+
+ High: Global final energy demand above about 640 EJ/yr in 2050 (electrification, data centres, rapid growth).
+
+
+
+
+
+
+
+EDU -> AI:
+
+Assuming Education and skills (EDU) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of AI adoption and diffusion (AI): - EDU = MEDIUM -> AI = LOW","Please review the shared factor and state definitions below before completing your ratings:
+
+
+
+AI — AI adoption and diffusion:
+
+ Low: AI stays limited to a few sectors and mostly high-income countries; slow diffusion.
+
+ Medium: Steady AI adoption across most sectors in high-income countries, partial elsewhere.
+
+ High: Pervasive integration of generative and autonomous AI across nearly all sectors worldwide.
+
+
+
+PROD — Economic productivity growth:
+
+ Low: Stagnant GDP per capita growth and little convergence. 
+
+ Medium: Growth roughly following historical trends, slow convergence.
+
+ High: Rapid GDP per capita growth and fast convergence of developing economies.
+
+
+
+EMP — Employment and labour markets:
+
+ Low: Large-scale job displacement not offset; high unemployment.
+
+ Medium: Substantial job churn; displacement roughly offset by new jobs.
+
+ High: Strong labour demand; new jobs clearly exceed those displaced.
+
+
+
+INEQ — Income inequality:
+
+ Low: Falling inequality within and between countries.
+
+ Medium: Inequality broadly at today's levels.
+
+ High: Widening inequality; gains concentrated among capital owners and high-skill groups.
+
+
+
+EDU — Education and skills:
+
+ Low: Stalled educational attainment and large skill gaps.
+
+ Medium: Gradual expansion of education following historical trends.
+
+ High: Rapid expansion of secondary/tertiary education and widespread digital skills.
+
+
+
+ENERGY — Energy demand:
+
+ Low: Global final energy demand below about 560 EJ/yr in 2050 (efficiency, decoupling from growth).
+
+ Medium: Global final energy demand of about 560-640 EJ/yr in 2050 (roughly historical trends).
+
+ High: Global final energy demand above about 640 EJ/yr in 2050 (electrification, data centres, rapid growth).
+
+
+
+
+
+
+
+EDU -> AI:
+
+Assuming Education and skills (EDU) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of AI adoption and diffusion (AI): - EDU = MEDIUM -> AI = MEDIUM","Please review the shared factor and state definitions below before completing your ratings:
+
+
+
+AI — AI adoption and diffusion:
+
+ Low: AI stays limited to a few sectors and mostly high-income countries; slow diffusion.
+
+ Medium: Steady AI adoption across most sectors in high-income countries, partial elsewhere.
+
+ High: Pervasive integration of generative and autonomous AI across nearly all sectors worldwide.
+
+
+
+PROD — Economic productivity growth:
+
+ Low: Stagnant GDP per capita growth and little convergence. 
+
+ Medium: Growth roughly following historical trends, slow convergence.
+
+ High: Rapid GDP per capita growth and fast convergence of developing economies.
+
+
+
+EMP — Employment and labour markets:
+
+ Low: Large-scale job displacement not offset; high unemployment.
+
+ Medium: Substantial job churn; displacement roughly offset by new jobs.
+
+ High: Strong labour demand; new jobs clearly exceed those displaced.
+
+
+
+INEQ — Income inequality:
+
+ Low: Falling inequality within and between countries.
+
+ Medium: Inequality broadly at today's levels.
+
+ High: Widening inequality; gains concentrated among capital owners and high-skill groups.
+
+
+
+EDU — Education and skills:
+
+ Low: Stalled educational attainment and large skill gaps.
+
+ Medium: Gradual expansion of education following historical trends.
+
+ High: Rapid expansion of secondary/tertiary education and widespread digital skills.
+
+
+
+ENERGY — Energy demand:
+
+ Low: Global final energy demand below about 560 EJ/yr in 2050 (efficiency, decoupling from growth).
+
+ Medium: Global final energy demand of about 560-640 EJ/yr in 2050 (roughly historical trends).
+
+ High: Global final energy demand above about 640 EJ/yr in 2050 (electrification, data centres, rapid growth).
+
+
+
+
+
+
+
+EDU -> AI:
+
+Assuming Education and skills (EDU) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of AI adoption and diffusion (AI): - EDU = MEDIUM -> AI = HIGH","Please review the shared factor and state definitions below before completing your ratings:
+
+
+
+AI — AI adoption and diffusion:
+
+ Low: AI stays limited to a few sectors and mostly high-income countries; slow diffusion.
+
+ Medium: Steady AI adoption across most sectors in high-income countries, partial elsewhere.
+
+ High: Pervasive integration of generative and autonomous AI across nearly all sectors worldwide.
+
+
+
+PROD — Economic productivity growth:
+
+ Low: Stagnant GDP per capita growth and little convergence. 
+
+ Medium: Growth roughly following historical trends, slow convergence.
+
+ High: Rapid GDP per capita growth and fast convergence of developing economies.
+
+
+
+EMP — Employment and labour markets:
+
+ Low: Large-scale job displacement not offset; high unemployment.
+
+ Medium: Substantial job churn; displacement roughly offset by new jobs.
+
+ High: Strong labour demand; new jobs clearly exceed those displaced.
+
+
+
+INEQ — Income inequality:
+
+ Low: Falling inequality within and between countries.
+
+ Medium: Inequality broadly at today's levels.
+
+ High: Widening inequality; gains concentrated among capital owners and high-skill groups.
+
+
+
+EDU — Education and skills:
+
+ Low: Stalled educational attainment and large skill gaps.
+
+ Medium: Gradual expansion of education following historical trends.
+
+ High: Rapid expansion of secondary/tertiary education and widespread digital skills.
+
+
+
+ENERGY — Energy demand:
+
+ Low: Global final energy demand below about 560 EJ/yr in 2050 (efficiency, decoupling from growth).
+
+ Medium: Global final energy demand of about 560-640 EJ/yr in 2050 (roughly historical trends).
+
+ High: Global final energy demand above about 640 EJ/yr in 2050 (electrification, data centres, rapid growth).
+
+
+
+
+
+
+
+EDU -> AI:
+
+Assuming Education and skills (EDU) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of AI adoption and diffusion (AI): - EDU = HIGH -> AI = LOW","Please review the shared factor and state definitions below before completing your ratings:
+
+
+
+AI — AI adoption and diffusion:
+
+ Low: AI stays limited to a few sectors and mostly high-income countries; slow diffusion.
+
+ Medium: Steady AI adoption across most sectors in high-income countries, partial elsewhere.
+
+ High: Pervasive integration of generative and autonomous AI across nearly all sectors worldwide.
+
+
+
+PROD — Economic productivity growth:
+
+ Low: Stagnant GDP per capita growth and little convergence. 
+
+ Medium: Growth roughly following historical trends, slow convergence.
+
+ High: Rapid GDP per capita growth and fast convergence of developing economies.
+
+
+
+EMP — Employment and labour markets:
+
+ Low: Large-scale job displacement not offset; high unemployment.
+
+ Medium: Substantial job churn; displacement roughly offset by new jobs.
+
+ High: Strong labour demand; new jobs clearly exceed those displaced.
+
+
+
+INEQ — Income inequality:
+
+ Low: Falling inequality within and between countries.
+
+ Medium: Inequality broadly at today's levels.
+
+ High: Widening inequality; gains concentrated among capital owners and high-skill groups.
+
+
+
+EDU — Education and skills:
+
+ Low: Stalled educational attainment and large skill gaps.
+
+ Medium: Gradual expansion of education following historical trends.
+
+ High: Rapid expansion of secondary/tertiary education and widespread digital skills.
+
+
+
+ENERGY — Energy demand:
+
+ Low: Global final energy demand below about 560 EJ/yr in 2050 (efficiency, decoupling from growth).
+
+ Medium: Global final energy demand of about 560-640 EJ/yr in 2050 (roughly historical trends).
+
+ High: Global final energy demand above about 640 EJ/yr in 2050 (electrification, data centres, rapid growth).
+
+
+
+
+
+
+
+EDU -> AI:
+
+Assuming Education and skills (EDU) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of AI adoption and diffusion (AI): - EDU = HIGH -> AI = MEDIUM","Please review the shared factor and state definitions below before completing your ratings:
+
+
+
+AI — AI adoption and diffusion:
+
+ Low: AI stays limited to a few sectors and mostly high-income countries; slow diffusion.
+
+ Medium: Steady AI adoption across most sectors in high-income countries, partial elsewhere.
+
+ High: Pervasive integration of generative and autonomous AI across nearly all sectors worldwide.
+
+
+
+PROD — Economic productivity growth:
+
+ Low: Stagnant GDP per capita growth and little convergence. 
+
+ Medium: Growth roughly following historical trends, slow convergence.
+
+ High: Rapid GDP per capita growth and fast convergence of developing economies.
+
+
+
+EMP — Employment and labour markets:
+
+ Low: Large-scale job displacement not offset; high unemployment.
+
+ Medium: Substantial job churn; displacement roughly offset by new jobs.
+
+ High: Strong labour demand; new jobs clearly exceed those displaced.
+
+
+
+INEQ — Income inequality:
+
+ Low: Falling inequality within and between countries.
+
+ Medium: Inequality broadly at today's levels.
+
+ High: Widening inequality; gains concentrated among capital owners and high-skill groups.
+
+
+
+EDU — Education and skills:
+
+ Low: Stalled educational attainment and large skill gaps.
+
+ Medium: Gradual expansion of education following historical trends.
+
+ High: Rapid expansion of secondary/tertiary education and widespread digital skills.
+
+
+
+ENERGY — Energy demand:
+
+ Low: Global final energy demand below about 560 EJ/yr in 2050 (efficiency, decoupling from growth).
+
+ Medium: Global final energy demand of about 560-640 EJ/yr in 2050 (roughly historical trends).
+
+ High: Global final energy demand above about 640 EJ/yr in 2050 (electrification, data centres, rapid growth).
+
+
+
+
+
+
+
+EDU -> AI:
+
+Assuming Education and skills (EDU) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of AI adoption and diffusion (AI): - EDU = HIGH -> AI = HIGH","PROD -> AI:
+
+Assuming Economic productivity growth (PROD) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of AI adoption and diffusion (AI): - PROD = LOW -> AI = LOW","PROD -> AI:
+
+Assuming Economic productivity growth (PROD) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of AI adoption and diffusion (AI): - PROD = LOW -> AI = MEDIUM","PROD -> AI:
+
+Assuming Economic productivity growth (PROD) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of AI adoption and diffusion (AI): - PROD = LOW -> AI = HIGH","PROD -> AI:
+
+Assuming Economic productivity growth (PROD) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of AI adoption and diffusion (AI): - PROD = MEDIUM -> AI = LOW","PROD -> AI:
+
+Assuming Economic productivity growth (PROD) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of AI adoption and diffusion (AI): - PROD = MEDIUM -> AI = MEDIUM","PROD -> AI:
+
+Assuming Economic productivity growth (PROD) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of AI adoption and diffusion (AI): - PROD = MEDIUM -> AI = HIGH","PROD -> AI:
+
+Assuming Economic productivity growth (PROD) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of AI adoption and diffusion (AI): - PROD = HIGH -> AI = LOW","PROD -> AI:
+
+Assuming Economic productivity growth (PROD) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of AI adoption and diffusion (AI): - PROD = HIGH -> AI = MEDIUM","PROD -> AI:
+
+Assuming Economic productivity growth (PROD) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of AI adoption and diffusion (AI): - PROD = HIGH -> AI = HIGH","INEQ -> AI:
+
+Assuming Income inequality (INEQ) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of AI adoption and diffusion (AI): - INEQ = LOW -> AI = LOW","INEQ -> AI:
+
+Assuming Income inequality (INEQ) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of AI adoption and diffusion (AI): - INEQ = LOW -> AI = MEDIUM","INEQ -> AI:
+
+Assuming Income inequality (INEQ) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of AI adoption and diffusion (AI): - INEQ = LOW -> AI = HIGH","INEQ -> AI:
+
+Assuming Income inequality (INEQ) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of AI adoption and diffusion (AI): - INEQ = MEDIUM -> AI = LOW","INEQ -> AI:
+
+Assuming Income inequality (INEQ) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of AI adoption and diffusion (AI): - INEQ = MEDIUM -> AI = MEDIUM","INEQ -> AI:
+
+Assuming Income inequality (INEQ) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of AI adoption and diffusion (AI): - INEQ = MEDIUM -> AI = HIGH","INEQ -> AI:
+
+Assuming Income inequality (INEQ) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of AI adoption and diffusion (AI): - INEQ = HIGH -> AI = LOW","INEQ -> AI:
+
+Assuming Income inequality (INEQ) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of AI adoption and diffusion (AI): - INEQ = HIGH -> AI = MEDIUM","INEQ -> AI:
+
+Assuming Income inequality (INEQ) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of AI adoption and diffusion (AI): - INEQ = HIGH -> AI = HIGH","AI -> EDU:
+
+Assuming AI adoption and diffusion (AI) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of Education and skills (EDU): - AI = LOW -> EDU = LOW","AI -> EDU:
+
+Assuming AI adoption and diffusion (AI) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of Education and skills (EDU): - AI = LOW -> EDU = MEDIUM","AI -> EDU:
+
+Assuming AI adoption and diffusion (AI) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of Education and skills (EDU): - AI = LOW -> EDU = HIGH","AI -> EDU:
+
+Assuming AI adoption and diffusion (AI) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of Education and skills (EDU): - AI = MEDIUM -> EDU = LOW","AI -> EDU:
+
+Assuming AI adoption and diffusion (AI) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of Education and skills (EDU): - AI = MEDIUM -> EDU = MEDIUM","AI -> EDU:
+
+Assuming AI adoption and diffusion (AI) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of Education and skills (EDU): - AI = MEDIUM -> EDU = HIGH","AI -> EDU:
+
+Assuming AI adoption and diffusion (AI) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of Education and skills (EDU): - AI = HIGH -> EDU = LOW","AI -> EDU:
+
+Assuming AI adoption and diffusion (AI) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of Education and skills (EDU): - AI = HIGH -> EDU = MEDIUM","AI -> EDU:
+
+Assuming AI adoption and diffusion (AI) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of Education and skills (EDU): - AI = HIGH -> EDU = HIGH","INEQ -> EDU:
+
+Assuming Income inequality (INEQ) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of Education and skills (EDU): - INEQ = LOW -> EDU = LOW","INEQ -> EDU:
+
+Assuming Income inequality (INEQ) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of Education and skills (EDU): - INEQ = LOW -> EDU = MEDIUM","INEQ -> EDU:
+
+Assuming Income inequality (INEQ) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of Education and skills (EDU): - INEQ = LOW -> EDU = HIGH","INEQ -> EDU:
+
+Assuming Income inequality (INEQ) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of Education and skills (EDU): - INEQ = MEDIUM -> EDU = LOW","INEQ -> EDU:
+
+Assuming Income inequality (INEQ) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of Education and skills (EDU): - INEQ = MEDIUM -> EDU = MEDIUM","INEQ -> EDU:
+
+Assuming Income inequality (INEQ) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of Education and skills (EDU): - INEQ = MEDIUM -> EDU = HIGH","INEQ -> EDU:
+
+Assuming Income inequality (INEQ) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of Education and skills (EDU): - INEQ = HIGH -> EDU = LOW","INEQ -> EDU:
+
+Assuming Income inequality (INEQ) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of Education and skills (EDU): - INEQ = HIGH -> EDU = MEDIUM","INEQ -> EDU:
+
+Assuming Income inequality (INEQ) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of Education and skills (EDU): - INEQ = HIGH -> EDU = HIGH","Please review the shared factor and state definitions below before completing your ratings:
+
+
+
+AI — AI adoption and diffusion:
+
+ Low: AI stays limited to a few sectors and mostly high-income countries; slow diffusion.
+
+ Medium: Steady AI adoption across most sectors in high-income countries, partial elsewhere.
+
+ High: Pervasive integration of generative and autonomous AI across nearly all sectors worldwide.
+
+
+
+PROD — Economic productivity growth:
+
+ Low: Stagnant GDP per capita growth and little convergence. 
+
+ Medium: Growth roughly following historical trends, slow convergence.
+
+ High: Rapid GDP per capita growth and fast convergence of developing economies.
+
+
+
+EMP — Employment and labour markets:
+
+ Low: Large-scale job displacement not offset; high unemployment.
+
+ Medium: Substantial job churn; displacement roughly offset by new jobs.
+
+ High: Strong labour demand; new jobs clearly exceed those displaced.
+
+
+
+INEQ — Income inequality:
+
+ Low: Falling inequality within and between countries.
+
+ Medium: Inequality broadly at today's levels.
+
+ High: Widening inequality; gains concentrated among capital owners and high-skill groups.
+
+
+
+EDU — Education and skills:
+
+ Low: Stalled educational attainment and large skill gaps.
+
+ Medium: Gradual expansion of education following historical trends.
+
+ High: Rapid expansion of secondary/tertiary education and widespread digital skills.
+
+
+
+ENERGY — Energy demand:
+
+ Low: Global final energy demand below about 560 EJ/yr in 2050 (efficiency, decoupling from growth).
+
+ Medium: Global final energy demand of about 560-640 EJ/yr in 2050 (roughly historical trends).
+
+ High: Global final energy demand above about 640 EJ/yr in 2050 (electrification, data centres, rapid growth).
+
+
+
+
+
+
+
+AI -> ENERGY:
+
+Assuming AI adoption and diffusion (AI) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of Energy demand (ENERGY): - AI = LOW -> ENERGY = LOW","Please review the shared factor and state definitions below before completing your ratings:
+
+
+
+AI — AI adoption and diffusion:
+
+ Low: AI stays limited to a few sectors and mostly high-income countries; slow diffusion.
+
+ Medium: Steady AI adoption across most sectors in high-income countries, partial elsewhere.
+
+ High: Pervasive integration of generative and autonomous AI across nearly all sectors worldwide.
+
+
+
+PROD — Economic productivity growth:
+
+ Low: Stagnant GDP per capita growth and little convergence. 
+
+ Medium: Growth roughly following historical trends, slow convergence.
+
+ High: Rapid GDP per capita growth and fast convergence of developing economies.
+
+
+
+EMP — Employment and labour markets:
+
+ Low: Large-scale job displacement not offset; high unemployment.
+
+ Medium: Substantial job churn; displacement roughly offset by new jobs.
+
+ High: Strong labour demand; new jobs clearly exceed those displaced.
+
+
+
+INEQ — Income inequality:
+
+ Low: Falling inequality within and between countries.
+
+ Medium: Inequality broadly at today's levels.
+
+ High: Widening inequality; gains concentrated among capital owners and high-skill groups.
+
+
+
+EDU — Education and skills:
+
+ Low: Stalled educational attainment and large skill gaps.
+
+ Medium: Gradual expansion of education following historical trends.
+
+ High: Rapid expansion of secondary/tertiary education and widespread digital skills.
+
+
+
+ENERGY — Energy demand:
+
+ Low: Global final energy demand below about 560 EJ/yr in 2050 (efficiency, decoupling from growth).
+
+ Medium: Global final energy demand of about 560-640 EJ/yr in 2050 (roughly historical trends).
+
+ High: Global final energy demand above about 640 EJ/yr in 2050 (electrification, data centres, rapid growth).
+
+
+
+
+
+
+
+AI -> ENERGY:
+
+Assuming AI adoption and diffusion (AI) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of Energy demand (ENERGY): - AI = LOW -> ENERGY = MEDIUM","Please review the shared factor and state definitions below before completing your ratings:
+
+
+
+AI — AI adoption and diffusion:
+
+ Low: AI stays limited to a few sectors and mostly high-income countries; slow diffusion.
+
+ Medium: Steady AI adoption across most sectors in high-income countries, partial elsewhere.
+
+ High: Pervasive integration of generative and autonomous AI across nearly all sectors worldwide.
+
+
+
+PROD — Economic productivity growth:
+
+ Low: Stagnant GDP per capita growth and little convergence. 
+
+ Medium: Growth roughly following historical trends, slow convergence.
+
+ High: Rapid GDP per capita growth and fast convergence of developing economies.
+
+
+
+EMP — Employment and labour markets:
+
+ Low: Large-scale job displacement not offset; high unemployment.
+
+ Medium: Substantial job churn; displacement roughly offset by new jobs.
+
+ High: Strong labour demand; new jobs clearly exceed those displaced.
+
+
+
+INEQ — Income inequality:
+
+ Low: Falling inequality within and between countries.
+
+ Medium: Inequality broadly at today's levels.
+
+ High: Widening inequality; gains concentrated among capital owners and high-skill groups.
+
+
+
+EDU — Education and skills:
+
+ Low: Stalled educational attainment and large skill gaps.
+
+ Medium: Gradual expansion of education following historical trends.
+
+ High: Rapid expansion of secondary/tertiary education and widespread digital skills.
+
+
+
+ENERGY — Energy demand:
+
+ Low: Global final energy demand below about 560 EJ/yr in 2050 (efficiency, decoupling from growth).
+
+ Medium: Global final energy demand of about 560-640 EJ/yr in 2050 (roughly historical trends).
+
+ High: Global final energy demand above about 640 EJ/yr in 2050 (electrification, data centres, rapid growth).
+
+
+
+
+
+
+
+AI -> ENERGY:
+
+Assuming AI adoption and diffusion (AI) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of Energy demand (ENERGY): - AI = LOW -> ENERGY = HIGH","Please review the shared factor and state definitions below before completing your ratings:
+
+
+
+AI — AI adoption and diffusion:
+
+ Low: AI stays limited to a few sectors and mostly high-income countries; slow diffusion.
+
+ Medium: Steady AI adoption across most sectors in high-income countries, partial elsewhere.
+
+ High: Pervasive integration of generative and autonomous AI across nearly all sectors worldwide.
+
+
+
+PROD — Economic productivity growth:
+
+ Low: Stagnant GDP per capita growth and little convergence. 
+
+ Medium: Growth roughly following historical trends, slow convergence.
+
+ High: Rapid GDP per capita growth and fast convergence of developing economies.
+
+
+
+EMP — Employment and labour markets:
+
+ Low: Large-scale job displacement not offset; high unemployment.
+
+ Medium: Substantial job churn; displacement roughly offset by new jobs.
+
+ High: Strong labour demand; new jobs clearly exceed those displaced.
+
+
+
+INEQ — Income inequality:
+
+ Low: Falling inequality within and between countries.
+
+ Medium: Inequality broadly at today's levels.
+
+ High: Widening inequality; gains concentrated among capital owners and high-skill groups.
+
+
+
+EDU — Education and skills:
+
+ Low: Stalled educational attainment and large skill gaps.
+
+ Medium: Gradual expansion of education following historical trends.
+
+ High: Rapid expansion of secondary/tertiary education and widespread digital skills.
+
+
+
+ENERGY — Energy demand:
+
+ Low: Global final energy demand below about 560 EJ/yr in 2050 (efficiency, decoupling from growth).
+
+ Medium: Global final energy demand of about 560-640 EJ/yr in 2050 (roughly historical trends).
+
+ High: Global final energy demand above about 640 EJ/yr in 2050 (electrification, data centres, rapid growth).
+
+
+
+
+
+
+
+AI -> ENERGY:
+
+Assuming AI adoption and diffusion (AI) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of Energy demand (ENERGY): - AI = MEDIUM -> ENERGY = LOW","Please review the shared factor and state definitions below before completing your ratings:
+
+
+
+AI — AI adoption and diffusion:
+
+ Low: AI stays limited to a few sectors and mostly high-income countries; slow diffusion.
+
+ Medium: Steady AI adoption across most sectors in high-income countries, partial elsewhere.
+
+ High: Pervasive integration of generative and autonomous AI across nearly all sectors worldwide.
+
+
+
+PROD — Economic productivity growth:
+
+ Low: Stagnant GDP per capita growth and little convergence. 
+
+ Medium: Growth roughly following historical trends, slow convergence.
+
+ High: Rapid GDP per capita growth and fast convergence of developing economies.
+
+
+
+EMP — Employment and labour markets:
+
+ Low: Large-scale job displacement not offset; high unemployment.
+
+ Medium: Substantial job churn; displacement roughly offset by new jobs.
+
+ High: Strong labour demand; new jobs clearly exceed those displaced.
+
+
+
+INEQ — Income inequality:
+
+ Low: Falling inequality within and between countries.
+
+ Medium: Inequality broadly at today's levels.
+
+ High: Widening inequality; gains concentrated among capital owners and high-skill groups.
+
+
+
+EDU — Education and skills:
+
+ Low: Stalled educational attainment and large skill gaps.
+
+ Medium: Gradual expansion of education following historical trends.
+
+ High: Rapid expansion of secondary/tertiary education and widespread digital skills.
+
+
+
+ENERGY — Energy demand:
+
+ Low: Global final energy demand below about 560 EJ/yr in 2050 (efficiency, decoupling from growth).
+
+ Medium: Global final energy demand of about 560-640 EJ/yr in 2050 (roughly historical trends).
+
+ High: Global final energy demand above about 640 EJ/yr in 2050 (electrification, data centres, rapid growth).
+
+
+
+
+
+
+
+AI -> ENERGY:
+
+Assuming AI adoption and diffusion (AI) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of Energy demand (ENERGY): - AI = MEDIUM -> ENERGY = MEDIUM","Please review the shared factor and state definitions below before completing your ratings:
+
+
+
+AI — AI adoption and diffusion:
+
+ Low: AI stays limited to a few sectors and mostly high-income countries; slow diffusion.
+
+ Medium: Steady AI adoption across most sectors in high-income countries, partial elsewhere.
+
+ High: Pervasive integration of generative and autonomous AI across nearly all sectors worldwide.
+
+
+
+PROD — Economic productivity growth:
+
+ Low: Stagnant GDP per capita growth and little convergence. 
+
+ Medium: Growth roughly following historical trends, slow convergence.
+
+ High: Rapid GDP per capita growth and fast convergence of developing economies.
+
+
+
+EMP — Employment and labour markets:
+
+ Low: Large-scale job displacement not offset; high unemployment.
+
+ Medium: Substantial job churn; displacement roughly offset by new jobs.
+
+ High: Strong labour demand; new jobs clearly exceed those displaced.
+
+
+
+INEQ — Income inequality:
+
+ Low: Falling inequality within and between countries.
+
+ Medium: Inequality broadly at today's levels.
+
+ High: Widening inequality; gains concentrated among capital owners and high-skill groups.
+
+
+
+EDU — Education and skills:
+
+ Low: Stalled educational attainment and large skill gaps.
+
+ Medium: Gradual expansion of education following historical trends.
+
+ High: Rapid expansion of secondary/tertiary education and widespread digital skills.
+
+
+
+ENERGY — Energy demand:
+
+ Low: Global final energy demand below about 560 EJ/yr in 2050 (efficiency, decoupling from growth).
+
+ Medium: Global final energy demand of about 560-640 EJ/yr in 2050 (roughly historical trends).
+
+ High: Global final energy demand above about 640 EJ/yr in 2050 (electrification, data centres, rapid growth).
+
+
+
+
+
+
+
+AI -> ENERGY:
+
+Assuming AI adoption and diffusion (AI) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of Energy demand (ENERGY): - AI = MEDIUM -> ENERGY = HIGH","Please review the shared factor and state definitions below before completing your ratings:
+
+
+
+AI — AI adoption and diffusion:
+
+ Low: AI stays limited to a few sectors and mostly high-income countries; slow diffusion.
+
+ Medium: Steady AI adoption across most sectors in high-income countries, partial elsewhere.
+
+ High: Pervasive integration of generative and autonomous AI across nearly all sectors worldwide.
+
+
+
+PROD — Economic productivity growth:
+
+ Low: Stagnant GDP per capita growth and little convergence. 
+
+ Medium: Growth roughly following historical trends, slow convergence.
+
+ High: Rapid GDP per capita growth and fast convergence of developing economies.
+
+
+
+EMP — Employment and labour markets:
+
+ Low: Large-scale job displacement not offset; high unemployment.
+
+ Medium: Substantial job churn; displacement roughly offset by new jobs.
+
+ High: Strong labour demand; new jobs clearly exceed those displaced.
+
+
+
+INEQ — Income inequality:
+
+ Low: Falling inequality within and between countries.
+
+ Medium: Inequality broadly at today's levels.
+
+ High: Widening inequality; gains concentrated among capital owners and high-skill groups.
+
+
+
+EDU — Education and skills:
+
+ Low: Stalled educational attainment and large skill gaps.
+
+ Medium: Gradual expansion of education following historical trends.
+
+ High: Rapid expansion of secondary/tertiary education and widespread digital skills.
+
+
+
+ENERGY — Energy demand:
+
+ Low: Global final energy demand below about 560 EJ/yr in 2050 (efficiency, decoupling from growth).
+
+ Medium: Global final energy demand of about 560-640 EJ/yr in 2050 (roughly historical trends).
+
+ High: Global final energy demand above about 640 EJ/yr in 2050 (electrification, data centres, rapid growth).
+
+
+
+
+
+
+
+AI -> ENERGY:
+
+Assuming AI adoption and diffusion (AI) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of Energy demand (ENERGY): - AI = HIGH -> ENERGY = LOW","Please review the shared factor and state definitions below before completing your ratings:
+
+
+
+AI — AI adoption and diffusion:
+
+ Low: AI stays limited to a few sectors and mostly high-income countries; slow diffusion.
+
+ Medium: Steady AI adoption across most sectors in high-income countries, partial elsewhere.
+
+ High: Pervasive integration of generative and autonomous AI across nearly all sectors worldwide.
+
+
+
+PROD — Economic productivity growth:
+
+ Low: Stagnant GDP per capita growth and little convergence. 
+
+ Medium: Growth roughly following historical trends, slow convergence.
+
+ High: Rapid GDP per capita growth and fast convergence of developing economies.
+
+
+
+EMP — Employment and labour markets:
+
+ Low: Large-scale job displacement not offset; high unemployment.
+
+ Medium: Substantial job churn; displacement roughly offset by new jobs.
+
+ High: Strong labour demand; new jobs clearly exceed those displaced.
+
+
+
+INEQ — Income inequality:
+
+ Low: Falling inequality within and between countries.
+
+ Medium: Inequality broadly at today's levels.
+
+ High: Widening inequality; gains concentrated among capital owners and high-skill groups.
+
+
+
+EDU — Education and skills:
+
+ Low: Stalled educational attainment and large skill gaps.
+
+ Medium: Gradual expansion of education following historical trends.
+
+ High: Rapid expansion of secondary/tertiary education and widespread digital skills.
+
+
+
+ENERGY — Energy demand:
+
+ Low: Global final energy demand below about 560 EJ/yr in 2050 (efficiency, decoupling from growth).
+
+ Medium: Global final energy demand of about 560-640 EJ/yr in 2050 (roughly historical trends).
+
+ High: Global final energy demand above about 640 EJ/yr in 2050 (electrification, data centres, rapid growth).
+
+
+
+
+
+
+
+AI -> ENERGY:
+
+Assuming AI adoption and diffusion (AI) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of Energy demand (ENERGY): - AI = HIGH -> ENERGY = MEDIUM","Please review the shared factor and state definitions below before completing your ratings:
+
+
+
+AI — AI adoption and diffusion:
+
+ Low: AI stays limited to a few sectors and mostly high-income countries; slow diffusion.
+
+ Medium: Steady AI adoption across most sectors in high-income countries, partial elsewhere.
+
+ High: Pervasive integration of generative and autonomous AI across nearly all sectors worldwide.
+
+
+
+PROD — Economic productivity growth:
+
+ Low: Stagnant GDP per capita growth and little convergence. 
+
+ Medium: Growth roughly following historical trends, slow convergence.
+
+ High: Rapid GDP per capita growth and fast convergence of developing economies.
+
+
+
+EMP — Employment and labour markets:
+
+ Low: Large-scale job displacement not offset; high unemployment.
+
+ Medium: Substantial job churn; displacement roughly offset by new jobs.
+
+ High: Strong labour demand; new jobs clearly exceed those displaced.
+
+
+
+INEQ — Income inequality:
+
+ Low: Falling inequality within and between countries.
+
+ Medium: Inequality broadly at today's levels.
+
+ High: Widening inequality; gains concentrated among capital owners and high-skill groups.
+
+
+
+EDU — Education and skills:
+
+ Low: Stalled educational attainment and large skill gaps.
+
+ Medium: Gradual expansion of education following historical trends.
+
+ High: Rapid expansion of secondary/tertiary education and widespread digital skills.
+
+
+
+ENERGY — Energy demand:
+
+ Low: Global final energy demand below about 560 EJ/yr in 2050 (efficiency, decoupling from growth).
+
+ Medium: Global final energy demand of about 560-640 EJ/yr in 2050 (roughly historical trends).
+
+ High: Global final energy demand above about 640 EJ/yr in 2050 (electrification, data centres, rapid growth).
+
+
+
+
+
+
+
+AI -> ENERGY:
+
+Assuming AI adoption and diffusion (AI) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of Energy demand (ENERGY): - AI = HIGH -> ENERGY = HIGH","PROD -> ENERGY
+
+Assuming Economic productivity growth (PROD) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of Energy demand (ENERGY): - PROD = LOW -> ENERGY = LOW","PROD -> ENERGY
+
+Assuming Economic productivity growth (PROD) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of Energy demand (ENERGY): - PROD = LOW -> ENERGY = MEDIUM","PROD -> ENERGY
+
+Assuming Economic productivity growth (PROD) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of Energy demand (ENERGY): - PROD = LOW -> ENERGY = HIGH","PROD -> ENERGY
+
+Assuming Economic productivity growth (PROD) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of Energy demand (ENERGY): - PROD = MEDIUM -> ENERGY = LOW","PROD -> ENERGY
+
+Assuming Economic productivity growth (PROD) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of Energy demand (ENERGY): - PROD = MEDIUM -> ENERGY = MEDIUM","PROD -> ENERGY
+
+Assuming Economic productivity growth (PROD) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of Energy demand (ENERGY): - PROD = MEDIUM -> ENERGY = HIGH","PROD -> ENERGY
+
+Assuming Economic productivity growth (PROD) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of Energy demand (ENERGY): - PROD = HIGH -> ENERGY = LOW","PROD -> ENERGY
+
+Assuming Economic productivity growth (PROD) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of Energy demand (ENERGY): - PROD = HIGH -> ENERGY = MEDIUM","PROD -> ENERGY
+
+Assuming Economic productivity growth (PROD) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of Energy demand (ENERGY): - PROD = HIGH -> ENERGY = HIGH","EMP -> ENERGY:
+
+Assuming Employment and labour markets (EMP) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of Energy demand (ENERGY): - EMP = LOW -> ENERGY = LOW","EMP -> ENERGY:
+
+Assuming Employment and labour markets (EMP) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of Energy demand (ENERGY): - EMP = LOW -> ENERGY = MEDIUM","EMP -> ENERGY:
+
+Assuming Employment and labour markets (EMP) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of Energy demand (ENERGY): - EMP = LOW -> ENERGY = HIGH","EMP -> ENERGY:
+
+Assuming Employment and labour markets (EMP) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of Energy demand (ENERGY): - EMP = MEDIUM -> ENERGY = LOW","EMP -> ENERGY:
+
+Assuming Employment and labour markets (EMP) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of Energy demand (ENERGY): - EMP = MEDIUM -> ENERGY = MEDIUM","EMP -> ENERGY:
+
+Assuming Employment and labour markets (EMP) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of Energy demand (ENERGY): - EMP = MEDIUM -> ENERGY = HIGH","EMP -> ENERGY:
+
+Assuming Employment and labour markets (EMP) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of Energy demand (ENERGY): - EMP = HIGH -> ENERGY = LOW","EMP -> ENERGY:
+
+Assuming Employment and labour markets (EMP) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of Energy demand (ENERGY): - EMP = HIGH -> ENERGY = MEDIUM","EMP -> ENERGY:
+
+Assuming Employment and labour markets (EMP) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of Energy demand (ENERGY): - EMP = HIGH -> ENERGY = HIGH","INEQ -> ENERGY:
+
+Assuming Income inequality (INEQ) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of Energy demand (ENERGY): - INEQ = LOW -> ENERGY = LOW","INEQ -> ENERGY:
+
+Assuming Income inequality (INEQ) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of Energy demand (ENERGY): - INEQ = LOW -> ENERGY = MEDIUM","INEQ -> ENERGY:
+
+Assuming Income inequality (INEQ) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of Energy demand (ENERGY): - INEQ = LOW -> ENERGY = HIGH","INEQ -> ENERGY:
+
+Assuming Income inequality (INEQ) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of Energy demand (ENERGY): - INEQ = MEDIUM -> ENERGY = LOW","INEQ -> ENERGY:
+
+Assuming Income inequality (INEQ) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of Energy demand (ENERGY): - INEQ = MEDIUM -> ENERGY = MEDIUM","INEQ -> ENERGY:
+
+Assuming Income inequality (INEQ) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of Energy demand (ENERGY): - INEQ = MEDIUM -> ENERGY = HIGH","INEQ -> ENERGY:
+
+Assuming Income inequality (INEQ) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of Energy demand (ENERGY): - INEQ = HIGH -> ENERGY = LOW","INEQ -> ENERGY:
+
+Assuming Income inequality (INEQ) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of Energy demand (ENERGY): - INEQ = HIGH -> ENERGY = MEDIUM","INEQ -> ENERGY:
+
+Assuming Income inequality (INEQ) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of Energy demand (ENERGY): - INEQ = HIGH -> ENERGY = HIGH","EDU -> ENERGY:
+
+Assuming Education and skills (EDU) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of Energy demand (ENERGY): - EDU = LOW -> ENERGY = LOW","EDU -> ENERGY:
+
+Assuming Education and skills (EDU) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of Energy demand (ENERGY): - EDU = LOW -> ENERGY = MEDIUM","EDU -> ENERGY:
+
+Assuming Education and skills (EDU) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of Energy demand (ENERGY): - EDU = LOW -> ENERGY = HIGH","EDU -> ENERGY:
+
+Assuming Education and skills (EDU) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of Energy demand (ENERGY): - EDU = MEDIUM -> ENERGY = LOW","EDU -> ENERGY:
+
+Assuming Education and skills (EDU) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of Energy demand (ENERGY): - EDU = MEDIUM -> ENERGY = MEDIUM","EDU -> ENERGY:
+
+Assuming Education and skills (EDU) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of Energy demand (ENERGY): - EDU = MEDIUM -> ENERGY = HIGH","EDU -> ENERGY:
+
+Assuming Education and skills (EDU) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of Energy demand (ENERGY): - EDU = HIGH -> ENERGY = LOW","EDU -> ENERGY:
+
+Assuming Education and skills (EDU) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of Energy demand (ENERGY): - EDU = HIGH -> ENERGY = MEDIUM","EDU -> ENERGY:
+
+Assuming Education and skills (EDU) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of Energy demand (ENERGY): - EDU = HIGH -> ENERGY = HIGH","Please review the shared factor and state definitions below before completing your ratings:
+
+
+
+AI — AI adoption and diffusion:
+
+ Low: AI stays limited to a few sectors and mostly high-income countries; slow diffusion.
+
+ Medium: Steady AI adoption across most sectors in high-income countries, partial elsewhere.
+
+ High: Pervasive integration of generative and autonomous AI across nearly all sectors worldwide.
+
+
+
+PROD — Economic productivity growth:
+
+ Low: Stagnant GDP per capita growth and little convergence. 
+
+ Medium: Growth roughly following historical trends, slow convergence.
+
+ High: Rapid GDP per capita growth and fast convergence of developing economies.
+
+
+
+EMP — Employment and labour markets:
+
+ Low: Large-scale job displacement not offset; high unemployment.
+
+ Medium: Substantial job churn; displacement roughly offset by new jobs.
+
+ High: Strong labour demand; new jobs clearly exceed those displaced.
+
+
+
+INEQ — Income inequality:
+
+ Low: Falling inequality within and between countries.
+
+ Medium: Inequality broadly at today's levels.
+
+ High: Widening inequality; gains concentrated among capital owners and high-skill groups.
+
+
+
+EDU — Education and skills:
+
+ Low: Stalled educational attainment and large skill gaps.
+
+ Medium: Gradual expansion of education following historical trends.
+
+ High: Rapid expansion of secondary/tertiary education and widespread digital skills.
+
+
+
+ENERGY — Energy demand:
+
+ Low: Global final energy demand below about 560 EJ/yr in 2050 (efficiency, decoupling from growth).
+
+ Medium: Global final energy demand of about 560-640 EJ/yr in 2050 (roughly historical trends).
+
+ High: Global final energy demand above about 640 EJ/yr in 2050 (electrification, data centres, rapid growth).
+
+
+
+
+
+
+
+
+
+AI -> PROD:
+
+Assuming AI adoption and diffusion (AI) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of Economic Productivity Growth (PROD): - AI = LOW -> PROD = LOW","Please review the shared factor and state definitions below before completing your ratings:
+
+
+
+AI — AI adoption and diffusion:
+
+ Low: AI stays limited to a few sectors and mostly high-income countries; slow diffusion.
+
+ Medium: Steady AI adoption across most sectors in high-income countries, partial elsewhere.
+
+ High: Pervasive integration of generative and autonomous AI across nearly all sectors worldwide.
+
+
+
+PROD — Economic productivity growth:
+
+ Low: Stagnant GDP per capita growth and little convergence. 
+
+ Medium: Growth roughly following historical trends, slow convergence.
+
+ High: Rapid GDP per capita growth and fast convergence of developing economies.
+
+
+
+EMP — Employment and labour markets:
+
+ Low: Large-scale job displacement not offset; high unemployment.
+
+ Medium: Substantial job churn; displacement roughly offset by new jobs.
+
+ High: Strong labour demand; new jobs clearly exceed those displaced.
+
+
+
+INEQ — Income inequality:
+
+ Low: Falling inequality within and between countries.
+
+ Medium: Inequality broadly at today's levels.
+
+ High: Widening inequality; gains concentrated among capital owners and high-skill groups.
+
+
+
+EDU — Education and skills:
+
+ Low: Stalled educational attainment and large skill gaps.
+
+ Medium: Gradual expansion of education following historical trends.
+
+ High: Rapid expansion of secondary/tertiary education and widespread digital skills.
+
+
+
+ENERGY — Energy demand:
+
+ Low: Global final energy demand below about 560 EJ/yr in 2050 (efficiency, decoupling from growth).
+
+ Medium: Global final energy demand of about 560-640 EJ/yr in 2050 (roughly historical trends).
+
+ High: Global final energy demand above about 640 EJ/yr in 2050 (electrification, data centres, rapid growth).
+
+
+
+
+
+
+
+
+
+AI -> PROD:
+
+Assuming AI adoption and diffusion (AI) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of Economic Productivity Growth (PROD): - AI = LOW -> PROD = MEDIUM","Please review the shared factor and state definitions below before completing your ratings:
+
+
+
+AI — AI adoption and diffusion:
+
+ Low: AI stays limited to a few sectors and mostly high-income countries; slow diffusion.
+
+ Medium: Steady AI adoption across most sectors in high-income countries, partial elsewhere.
+
+ High: Pervasive integration of generative and autonomous AI across nearly all sectors worldwide.
+
+
+
+PROD — Economic productivity growth:
+
+ Low: Stagnant GDP per capita growth and little convergence. 
+
+ Medium: Growth roughly following historical trends, slow convergence.
+
+ High: Rapid GDP per capita growth and fast convergence of developing economies.
+
+
+
+EMP — Employment and labour markets:
+
+ Low: Large-scale job displacement not offset; high unemployment.
+
+ Medium: Substantial job churn; displacement roughly offset by new jobs.
+
+ High: Strong labour demand; new jobs clearly exceed those displaced.
+
+
+
+INEQ — Income inequality:
+
+ Low: Falling inequality within and between countries.
+
+ Medium: Inequality broadly at today's levels.
+
+ High: Widening inequality; gains concentrated among capital owners and high-skill groups.
+
+
+
+EDU — Education and skills:
+
+ Low: Stalled educational attainment and large skill gaps.
+
+ Medium: Gradual expansion of education following historical trends.
+
+ High: Rapid expansion of secondary/tertiary education and widespread digital skills.
+
+
+
+ENERGY — Energy demand:
+
+ Low: Global final energy demand below about 560 EJ/yr in 2050 (efficiency, decoupling from growth).
+
+ Medium: Global final energy demand of about 560-640 EJ/yr in 2050 (roughly historical trends).
+
+ High: Global final energy demand above about 640 EJ/yr in 2050 (electrification, data centres, rapid growth).
+
+
+
+
+
+
+
+
+
+AI -> PROD:
+
+Assuming AI adoption and diffusion (AI) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of Economic Productivity Growth (PROD): - AI = LOW -> PROD= HIGH","Please review the shared factor and state definitions below before completing your ratings:
+
+
+
+AI — AI adoption and diffusion:
+
+ Low: AI stays limited to a few sectors and mostly high-income countries; slow diffusion.
+
+ Medium: Steady AI adoption across most sectors in high-income countries, partial elsewhere.
+
+ High: Pervasive integration of generative and autonomous AI across nearly all sectors worldwide.
+
+
+
+PROD — Economic productivity growth:
+
+ Low: Stagnant GDP per capita growth and little convergence. 
+
+ Medium: Growth roughly following historical trends, slow convergence.
+
+ High: Rapid GDP per capita growth and fast convergence of developing economies.
+
+
+
+EMP — Employment and labour markets:
+
+ Low: Large-scale job displacement not offset; high unemployment.
+
+ Medium: Substantial job churn; displacement roughly offset by new jobs.
+
+ High: Strong labour demand; new jobs clearly exceed those displaced.
+
+
+
+INEQ — Income inequality:
+
+ Low: Falling inequality within and between countries.
+
+ Medium: Inequality broadly at today's levels.
+
+ High: Widening inequality; gains concentrated among capital owners and high-skill groups.
+
+
+
+EDU — Education and skills:
+
+ Low: Stalled educational attainment and large skill gaps.
+
+ Medium: Gradual expansion of education following historical trends.
+
+ High: Rapid expansion of secondary/tertiary education and widespread digital skills.
+
+
+
+ENERGY — Energy demand:
+
+ Low: Global final energy demand below about 560 EJ/yr in 2050 (efficiency, decoupling from growth).
+
+ Medium: Global final energy demand of about 560-640 EJ/yr in 2050 (roughly historical trends).
+
+ High: Global final energy demand above about 640 EJ/yr in 2050 (electrification, data centres, rapid growth).
+
+
+
+
+
+
+
+
+
+AI -> PROD:
+
+Assuming AI adoption and diffusion (AI) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of Economic Productivity Growth (PROD): - AI = MEDIUM -> PROD = LOW","Please review the shared factor and state definitions below before completing your ratings:
+
+
+
+AI — AI adoption and diffusion:
+
+ Low: AI stays limited to a few sectors and mostly high-income countries; slow diffusion.
+
+ Medium: Steady AI adoption across most sectors in high-income countries, partial elsewhere.
+
+ High: Pervasive integration of generative and autonomous AI across nearly all sectors worldwide.
+
+
+
+PROD — Economic productivity growth:
+
+ Low: Stagnant GDP per capita growth and little convergence. 
+
+ Medium: Growth roughly following historical trends, slow convergence.
+
+ High: Rapid GDP per capita growth and fast convergence of developing economies.
+
+
+
+EMP — Employment and labour markets:
+
+ Low: Large-scale job displacement not offset; high unemployment.
+
+ Medium: Substantial job churn; displacement roughly offset by new jobs.
+
+ High: Strong labour demand; new jobs clearly exceed those displaced.
+
+
+
+INEQ — Income inequality:
+
+ Low: Falling inequality within and between countries.
+
+ Medium: Inequality broadly at today's levels.
+
+ High: Widening inequality; gains concentrated among capital owners and high-skill groups.
+
+
+
+EDU — Education and skills:
+
+ Low: Stalled educational attainment and large skill gaps.
+
+ Medium: Gradual expansion of education following historical trends.
+
+ High: Rapid expansion of secondary/tertiary education and widespread digital skills.
+
+
+
+ENERGY — Energy demand:
+
+ Low: Global final energy demand below about 560 EJ/yr in 2050 (efficiency, decoupling from growth).
+
+ Medium: Global final energy demand of about 560-640 EJ/yr in 2050 (roughly historical trends).
+
+ High: Global final energy demand above about 640 EJ/yr in 2050 (electrification, data centres, rapid growth).
+
+
+
+
+
+
+
+
+
+AI -> PROD:
+
+Assuming AI adoption and diffusion (AI) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of Economic Productivity Growth (PROD): - AI = MEDIUM -> PROD = MEDIUM","Please review the shared factor and state definitions below before completing your ratings:
+
+
+
+AI — AI adoption and diffusion:
+
+ Low: AI stays limited to a few sectors and mostly high-income countries; slow diffusion.
+
+ Medium: Steady AI adoption across most sectors in high-income countries, partial elsewhere.
+
+ High: Pervasive integration of generative and autonomous AI across nearly all sectors worldwide.
+
+
+
+PROD — Economic productivity growth:
+
+ Low: Stagnant GDP per capita growth and little convergence. 
+
+ Medium: Growth roughly following historical trends, slow convergence.
+
+ High: Rapid GDP per capita growth and fast convergence of developing economies.
+
+
+
+EMP — Employment and labour markets:
+
+ Low: Large-scale job displacement not offset; high unemployment.
+
+ Medium: Substantial job churn; displacement roughly offset by new jobs.
+
+ High: Strong labour demand; new jobs clearly exceed those displaced.
+
+
+
+INEQ — Income inequality:
+
+ Low: Falling inequality within and between countries.
+
+ Medium: Inequality broadly at today's levels.
+
+ High: Widening inequality; gains concentrated among capital owners and high-skill groups.
+
+
+
+EDU — Education and skills:
+
+ Low: Stalled educational attainment and large skill gaps.
+
+ Medium: Gradual expansion of education following historical trends.
+
+ High: Rapid expansion of secondary/tertiary education and widespread digital skills.
+
+
+
+ENERGY — Energy demand:
+
+ Low: Global final energy demand below about 560 EJ/yr in 2050 (efficiency, decoupling from growth).
+
+ Medium: Global final energy demand of about 560-640 EJ/yr in 2050 (roughly historical trends).
+
+ High: Global final energy demand above about 640 EJ/yr in 2050 (electrification, data centres, rapid growth).
+
+
+
+
+
+
+
+
+
+AI -> PROD:
+
+Assuming AI adoption and diffusion (AI) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of Economic Productivity Growth (PROD): - AI = MEDIUM -> PROD = HIGH","Please review the shared factor and state definitions below before completing your ratings:
+
+
+
+AI — AI adoption and diffusion:
+
+ Low: AI stays limited to a few sectors and mostly high-income countries; slow diffusion.
+
+ Medium: Steady AI adoption across most sectors in high-income countries, partial elsewhere.
+
+ High: Pervasive integration of generative and autonomous AI across nearly all sectors worldwide.
+
+
+
+PROD — Economic productivity growth:
+
+ Low: Stagnant GDP per capita growth and little convergence. 
+
+ Medium: Growth roughly following historical trends, slow convergence.
+
+ High: Rapid GDP per capita growth and fast convergence of developing economies.
+
+
+
+EMP — Employment and labour markets:
+
+ Low: Large-scale job displacement not offset; high unemployment.
+
+ Medium: Substantial job churn; displacement roughly offset by new jobs.
+
+ High: Strong labour demand; new jobs clearly exceed those displaced.
+
+
+
+INEQ — Income inequality:
+
+ Low: Falling inequality within and between countries.
+
+ Medium: Inequality broadly at today's levels.
+
+ High: Widening inequality; gains concentrated among capital owners and high-skill groups.
+
+
+
+EDU — Education and skills:
+
+ Low: Stalled educational attainment and large skill gaps.
+
+ Medium: Gradual expansion of education following historical trends.
+
+ High: Rapid expansion of secondary/tertiary education and widespread digital skills.
+
+
+
+ENERGY — Energy demand:
+
+ Low: Global final energy demand below about 560 EJ/yr in 2050 (efficiency, decoupling from growth).
+
+ Medium: Global final energy demand of about 560-640 EJ/yr in 2050 (roughly historical trends).
+
+ High: Global final energy demand above about 640 EJ/yr in 2050 (electrification, data centres, rapid growth).
+
+
+
+
+
+
+
+
+
+AI -> PROD:
+
+Assuming AI adoption and diffusion (AI) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of Economic Productivity Growth (PROD): - AI = HIGH -> PROD = LOW","Please review the shared factor and state definitions below before completing your ratings:
+
+
+
+AI — AI adoption and diffusion:
+
+ Low: AI stays limited to a few sectors and mostly high-income countries; slow diffusion.
+
+ Medium: Steady AI adoption across most sectors in high-income countries, partial elsewhere.
+
+ High: Pervasive integration of generative and autonomous AI across nearly all sectors worldwide.
+
+
+
+PROD — Economic productivity growth:
+
+ Low: Stagnant GDP per capita growth and little convergence. 
+
+ Medium: Growth roughly following historical trends, slow convergence.
+
+ High: Rapid GDP per capita growth and fast convergence of developing economies.
+
+
+
+EMP — Employment and labour markets:
+
+ Low: Large-scale job displacement not offset; high unemployment.
+
+ Medium: Substantial job churn; displacement roughly offset by new jobs.
+
+ High: Strong labour demand; new jobs clearly exceed those displaced.
+
+
+
+INEQ — Income inequality:
+
+ Low: Falling inequality within and between countries.
+
+ Medium: Inequality broadly at today's levels.
+
+ High: Widening inequality; gains concentrated among capital owners and high-skill groups.
+
+
+
+EDU — Education and skills:
+
+ Low: Stalled educational attainment and large skill gaps.
+
+ Medium: Gradual expansion of education following historical trends.
+
+ High: Rapid expansion of secondary/tertiary education and widespread digital skills.
+
+
+
+ENERGY — Energy demand:
+
+ Low: Global final energy demand below about 560 EJ/yr in 2050 (efficiency, decoupling from growth).
+
+ Medium: Global final energy demand of about 560-640 EJ/yr in 2050 (roughly historical trends).
+
+ High: Global final energy demand above about 640 EJ/yr in 2050 (electrification, data centres, rapid growth).
+
+
+
+
+
+
+
+
+
+AI -> PROD:
+
+Assuming AI adoption and diffusion (AI) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of Economic Productivity Growth (PROD): - AI = HIGH -> PROD = MEDIUM","Please review the shared factor and state definitions below before completing your ratings:
+
+
+
+AI — AI adoption and diffusion:
+
+ Low: AI stays limited to a few sectors and mostly high-income countries; slow diffusion.
+
+ Medium: Steady AI adoption across most sectors in high-income countries, partial elsewhere.
+
+ High: Pervasive integration of generative and autonomous AI across nearly all sectors worldwide.
+
+
+
+PROD — Economic productivity growth:
+
+ Low: Stagnant GDP per capita growth and little convergence. 
+
+ Medium: Growth roughly following historical trends, slow convergence.
+
+ High: Rapid GDP per capita growth and fast convergence of developing economies.
+
+
+
+EMP — Employment and labour markets:
+
+ Low: Large-scale job displacement not offset; high unemployment.
+
+ Medium: Substantial job churn; displacement roughly offset by new jobs.
+
+ High: Strong labour demand; new jobs clearly exceed those displaced.
+
+
+
+INEQ — Income inequality:
+
+ Low: Falling inequality within and between countries.
+
+ Medium: Inequality broadly at today's levels.
+
+ High: Widening inequality; gains concentrated among capital owners and high-skill groups.
+
+
+
+EDU — Education and skills:
+
+ Low: Stalled educational attainment and large skill gaps.
+
+ Medium: Gradual expansion of education following historical trends.
+
+ High: Rapid expansion of secondary/tertiary education and widespread digital skills.
+
+
+
+ENERGY — Energy demand:
+
+ Low: Global final energy demand below about 560 EJ/yr in 2050 (efficiency, decoupling from growth).
+
+ Medium: Global final energy demand of about 560-640 EJ/yr in 2050 (roughly historical trends).
+
+ High: Global final energy demand above about 640 EJ/yr in 2050 (electrification, data centres, rapid growth).
+
+
+
+
+
+
+
+
+
+AI -> PROD:
+
+Assuming AI adoption and diffusion (AI) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of Economic Productivity Growth (PROD): - AI = HIGH -> PROD = HIGH","AI -> EMP:
+
+Assuming AI adoption and diffusion (AI) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of Employment and labour markets (EMP): - AI = LOW -> EMP = LOW","AI -> EMP:
+
+Assuming AI adoption and diffusion (AI) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of Employment and labour markets (EMP): - AI = LOW -> EMP = MEDIUM","AI -> EMP:
+
+Assuming AI adoption and diffusion (AI) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of Employment and labour markets (EMP): - AI = LOW -> EMP = HIGH","AI -> EMP:
+
+Assuming AI adoption and diffusion (AI) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of Employment and labour markets (EMP): - AI = MEDIUM -> EMP = LOW","AI -> EMP:
+
+Assuming AI adoption and diffusion (AI) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of Employment and labour markets (EMP): - AI = MEDIUM -> EMP = MEDIUM","AI -> EMP:
+
+Assuming AI adoption and diffusion (AI) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of Employment and labour markets (EMP): - AI = MEDIUM -> EMP = HIGH","AI -> EMP:
+
+Assuming AI adoption and diffusion (AI) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of Employment and labour markets (EMP): - AI = HIGH -> EMP = LOW","AI -> EMP:
+
+Assuming AI adoption and diffusion (AI) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of Employment and labour markets (EMP): - AI = HIGH -> EMP = MEDIUM","AI -> EMP:
+
+Assuming AI adoption and diffusion (AI) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of Employment and labour markets (EMP): - AI = HIGH -> EMP = HIGH","AI -> INEQ:
+
+Assuming AI adoption and diffusion (AI) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of Income inequality (INEQ): - AI = LOW -> INEQ = LOW","AI -> INEQ:
+
+Assuming AI adoption and diffusion (AI) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of Income inequality (INEQ): - AI = LOW -> INEQ = MEDIUM","AI -> INEQ:
+
+Assuming AI adoption and diffusion (AI) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of Income inequality (INEQ): - AI = LOW -> INEQ = HIGH","AI -> INEQ:
+
+Assuming AI adoption and diffusion (AI) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of Income inequality (INEQ): - AI = MEDIUM -> INEQ = LOW","AI -> INEQ:
+
+Assuming AI adoption and diffusion (AI) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of Income inequality (INEQ): - AI = MEDIUM -> INEQ = MEDIUM","AI -> INEQ:
+
+Assuming AI adoption and diffusion (AI) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of Income inequality (INEQ): - AI = MEDIUM ->INEQ = HIGH","AI -> INEQ:
+
+Assuming AI adoption and diffusion (AI) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of Income inequality (INEQ): - AI = HIGH -> INEQ = LOW","AI -> INEQ:
+
+Assuming AI adoption and diffusion (AI) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of Income inequality (INEQ): - AI = HIGH -> INEQ = MEDIUM","AI -> INEQ:
+
+Assuming AI adoption and diffusion (AI) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of Income inequality (INEQ): - AI = HIGH -> INEQ = HIGH","EDU -> INEQ:
+
+Assuming Education and skills (EDU) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of Income inequality (INEQ): - EDU = LOW -> INEQ = LOW","EDU -> INEQ:
+
+Assuming Education and skills (EDU) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of Income inequality (INEQ): - EDU = LOW -> INEQ = MEDIUM","EDU -> INEQ:
+
+Assuming Education and skills (EDU) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of Income inequality (INEQ): - EDU = LOW -> INEQ = HIGH","EDU -> INEQ:
+
+Assuming Education and skills (EDU) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of Income inequality (INEQ): - EDU = MEDIUM -> INEQ = LOW","EDU -> INEQ:
+
+Assuming Education and skills (EDU) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of Income inequality (INEQ): - EDU = MEDIUM -> INEQ = MEDIUM","EDU -> INEQ:
+
+Assuming Education and skills (EDU) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of Income inequality (INEQ): - EDU = MEDIUM ->INEQ = HIGH","EDU -> INEQ:
+
+Assuming Education and skills (EDU) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of Income inequality (INEQ): - EDU = HIGH -> INEQ = LOW","EDU -> INEQ:
+
+Assuming Education and skills (EDU) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of Income inequality (INEQ): - EDU = HIGH -> INEQ = MEDIUM","EDU -> INEQ:
+
+Assuming Education and skills (EDU) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of Income inequality (INEQ): - EDU = HIGH -> INEQ = HIGH","EMP -> INEQ:
+
+Assuming Employment and labour markets (EMP) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of Income inequality (INEQ): - EMP = LOW -> INEQ = LOW","EMP -> INEQ:
+
+Assuming Employment and labour markets (EMP) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of Income inequality (INEQ): - EMP = LOW -> INEQ = MEDIUM","EMP -> INEQ:
+
+Assuming Employment and labour markets (EMP) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of Income inequality (INEQ): - EMP = LOW -> INEQ = HIGH","EMP -> INEQ:
+
+Assuming Employment and labour markets (EMP) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of Income inequality (INEQ): - EMP = MEDIUM -> INEQ = LOW","EMP -> INEQ:
+
+Assuming Employment and labour markets (EMP) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of Income inequality (INEQ): - EMP = MEDIUM -> INEQ = MEDIUM","EMP -> INEQ:
+
+Assuming Employment and labour markets (EMP) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of Income inequality (INEQ): - EMP = MEDIUM ->INEQ = HIGH","EMP -> INEQ:
+
+Assuming Employment and labour markets (EMP) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of Income inequality (INEQ): - EMP = HIGH -> INEQ = LOW","EMP -> INEQ:
+
+Assuming Employment and labour markets (EMP) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of Income inequality (INEQ): - EMP = HIGH -> INEQ = MEDIUM","EMP -> INEQ:
+
+Assuming Employment and labour markets (EMP) is in each given state (LOW, MEDIUM, HIGH) in 2050 under this scenario, check one box per row for how strongly it directly promotes or restricts each state (LOW, MEDIUM, HIGH) of Income inequality (INEQ): - EMP = HIGH -> INEQ = HIGH","Briefly explain the mechanism behind your strongest ratings (any +3 or −3). If your answer would differ for the Global South vs the Global North, say how."
+"{""ImportId"":""startDate"",""timeZone"":""Asia/Karachi""}","{""ImportId"":""endDate"",""timeZone"":""Asia/Karachi""}","{""ImportId"":""status""}","{""ImportId"":""ipAddress""}","{""ImportId"":""progress""}","{""ImportId"":""duration""}","{""ImportId"":""finished""}","{""ImportId"":""recordedDate"",""timeZone"":""Asia/Karachi""}","{""ImportId"":""_recordId""}","{""ImportId"":""recipientLastName""}","{""ImportId"":""recipientFirstName""}","{""ImportId"":""recipientEmail""}","{""ImportId"":""externalDataReference""}","{""ImportId"":""locationLatitude""}","{""ImportId"":""locationLongitude""}","{""ImportId"":""distributionChannel""}","{""ImportId"":""userLanguage""}","{""ImportId"":""LastSeenFlowID""}","{""ImportId"":""LastSeenQuestions""}","{""ImportId"":""QID1""}","{""ImportId"":""QID36""}","{""ImportId"":""QID3""}","{""ImportId"":""QID5_1""}","{""ImportId"":""QID5_2""}","{""ImportId"":""QID5_3""}","{""ImportId"":""QID5_4""}","{""ImportId"":""QID5_5""}","{""ImportId"":""QID5_6""}","{""ImportId"":""QID5_7""}","{""ImportId"":""QID5_8""}","{""ImportId"":""QID5_9""}","{""ImportId"":""QID7_1""}","{""ImportId"":""QID7_2""}","{""ImportId"":""QID7_3""}","{""ImportId"":""QID7_4""}","{""ImportId"":""QID7_5""}","{""ImportId"":""QID7_6""}","{""ImportId"":""QID7_7""}","{""ImportId"":""QID7_8""}","{""ImportId"":""QID7_9""}","{""ImportId"":""QID6_1""}","{""ImportId"":""QID6_2""}","{""ImportId"":""QID6_3""}","{""ImportId"":""QID6_4""}","{""ImportId"":""QID6_5""}","{""ImportId"":""QID6_6""}","{""ImportId"":""QID6_7""}","{""ImportId"":""QID6_8""}","{""ImportId"":""QID6_9""}","{""ImportId"":""QID8_1""}","{""ImportId"":""QID8_2""}","{""ImportId"":""QID8_3""}","{""ImportId"":""QID8_4""}","{""ImportId"":""QID8_5""}","{""ImportId"":""QID8_6""}","{""ImportId"":""QID8_7""}","{""ImportId"":""QID8_8""}","{""ImportId"":""QID8_9""}","{""ImportId"":""QID9_1""}","{""ImportId"":""QID9_2""}","{""ImportId"":""QID9_3""}","{""ImportId"":""QID9_4""}","{""ImportId"":""QID9_5""}","{""ImportId"":""QID9_6""}","{""ImportId"":""QID9_7""}","{""ImportId"":""QID9_8""}","{""ImportId"":""QID9_9""}","{""ImportId"":""QID16_1""}","{""ImportId"":""QID16_2""}","{""ImportId"":""QID16_3""}","{""ImportId"":""QID16_4""}","{""ImportId"":""QID16_5""}","{""ImportId"":""QID16_6""}","{""ImportId"":""QID16_7""}","{""ImportId"":""QID16_8""}","{""ImportId"":""QID16_9""}","{""ImportId"":""QID17_1""}","{""ImportId"":""QID17_2""}","{""ImportId"":""QID17_3""}","{""ImportId"":""QID17_4""}","{""ImportId"":""QID17_5""}","{""ImportId"":""QID17_6""}","{""ImportId"":""QID17_7""}","{""ImportId"":""QID17_8""}","{""ImportId"":""QID17_9""}","{""ImportId"":""QID19_1""}","{""ImportId"":""QID19_2""}","{""ImportId"":""QID19_3""}","{""ImportId"":""QID19_4""}","{""ImportId"":""QID19_5""}","{""ImportId"":""QID19_6""}","{""ImportId"":""QID19_7""}","{""ImportId"":""QID19_8""}","{""ImportId"":""QID19_9""}","{""ImportId"":""QID20_1""}","{""ImportId"":""QID20_2""}","{""ImportId"":""QID20_3""}","{""ImportId"":""QID20_4""}","{""ImportId"":""QID20_5""}","{""ImportId"":""QID20_6""}","{""ImportId"":""QID20_7""}","{""ImportId"":""QID20_8""}","{""ImportId"":""QID20_9""}","{""ImportId"":""QID21_1""}","{""ImportId"":""QID21_2""}","{""ImportId"":""QID21_3""}","{""ImportId"":""QID21_4""}","{""ImportId"":""QID21_5""}","{""ImportId"":""QID21_6""}","{""ImportId"":""QID21_7""}","{""ImportId"":""QID21_8""}","{""ImportId"":""QID21_9""}","{""ImportId"":""QID22_1""}","{""ImportId"":""QID22_2""}","{""ImportId"":""QID22_3""}","{""ImportId"":""QID22_4""}","{""ImportId"":""QID22_5""}","{""ImportId"":""QID22_6""}","{""ImportId"":""QID22_7""}","{""ImportId"":""QID22_8""}","{""ImportId"":""QID22_9""}","{""ImportId"":""QID23_1""}","{""ImportId"":""QID23_2""}","{""ImportId"":""QID23_3""}","{""ImportId"":""QID23_4""}","{""ImportId"":""QID23_5""}","{""ImportId"":""QID23_6""}","{""ImportId"":""QID23_7""}","{""ImportId"":""QID23_8""}","{""ImportId"":""QID23_9""}","{""ImportId"":""QID24_1""}","{""ImportId"":""QID24_2""}","{""ImportId"":""QID24_3""}","{""ImportId"":""QID24_4""}","{""ImportId"":""QID24_5""}","{""ImportId"":""QID24_6""}","{""ImportId"":""QID24_7""}","{""ImportId"":""QID24_8""}","{""ImportId"":""QID24_9""}","{""ImportId"":""QID25_1""}","{""ImportId"":""QID25_2""}","{""ImportId"":""QID25_3""}","{""ImportId"":""QID25_4""}","{""ImportId"":""QID25_5""}","{""ImportId"":""QID25_6""}","{""ImportId"":""QID25_7""}","{""ImportId"":""QID25_8""}","{""ImportId"":""QID25_9""}","{""ImportId"":""QID26_1""}","{""ImportId"":""QID26_2""}","{""ImportId"":""QID26_3""}","{""ImportId"":""QID26_4""}","{""ImportId"":""QID26_5""}","{""ImportId"":""QID26_6""}","{""ImportId"":""QID26_7""}","{""ImportId"":""QID26_8""}","{""ImportId"":""QID26_9""}","{""ImportId"":""QID38_TEXT""}"
+2026-12-04 01:15:06,2026-12-04 01:16:03,Survey Preview,,100,57,True,2026-12-04 01:16:04,R_423IjKoL9bT2pta,,,,,31.5826,74.3276,preview,EN,FL_EOS_ID,,Student,,Technology and Education,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+2026-12-04 02:28:19,2026-12-04 02:28:56,Survey Preview,,100,37,True,2026-12-04 02:28:57,R_4OJdVi4S53RWRAL,,,,,31.5826,74.3276,preview,EN,FL_EOS_ID,,Student,,Technology and Education,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+2026-12-04 02:30:25,2026-12-04 02:30:48,Survey Preview,,100,23,True,2026-12-04 02:30:49,R_4D5WLZYEAgjl1JL,,,,,31.5826,74.3276,preview,EN,FL_EOS_ID,,Student,,Energy and Climate,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+2026-12-04 02:30:53,2026-12-04 02:31:17,Survey Preview,,100,23,True,2026-12-04 02:31:17,R_4EksaEN3JMh7X8J,,,,,31.5826,74.3276,preview,EN,FL_EOS_ID,,Student,,Assign me a random domain,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+2026-12-04 02:43:08,2026-12-04 02:43:46,Survey Preview,,100,37,True,2026-12-04 02:43:46,R_43kVNCz3JCfI4Xg,,,,,31.5826,74.3276,preview,EN,FL_EOS_ID,,Student,,Energy and Climate,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+2026-12-04 02:52:26,2026-12-04 02:52:38,Survey Preview,,100,11,True,2026-12-04 02:52:39,R_4nCotwF8wpOB96T,,,,,31.5826,74.3276,preview,EN,FL_55,,Neither,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+2026-12-04 02:52:45,2026-12-04 02:52:50,Survey Preview,,100,4,True,2026-12-04 02:52:50,R_4MlDNUAe5kjGXI8,,,,,31.5826,74.3276,preview,EN,FL_EOS_ID,,Professor,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+2026-12-04 03:03:57,2026-12-04 03:05:21,Survey Preview,,100,84,True,2026-12-04 03:05:22,R_4GxhBT3qmTLDLqm,,,,,31.5826,74.3276,preview,EN,FL_EOS_ID,,Professor,,Energy and Climate,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,-3,0,0,0,1,0,0,0,2,-2,1,-1,0,-2,-2,1,-1,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+2026-12-04 03:28:48,2026-12-04 03:29:56,Survey Preview,,100,68,True,2026-12-04 03:29:57,R_4jV5FiOwQqL6TTq,,,,,31.5826,74.3276,preview,EN,FL_EOS_ID,,Professor,Global North: perspective of high-income countries,Technology and Education,2,2,2,2,2,2,2,2,2,-3,-2,-1,0,1,2,3,2,1,3,2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+2026-12-04 03:31:04,2026-12-04 03:31:53,Survey Preview,,100,48,True,2026-12-04 03:31:53,R_4iBWyDmAmgvVzRW,,,,,31.5826,74.3276,preview,EN,FL_EOS_ID,,Student,Global South: perspective of low/middle - income countries,Technology and Education,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,nn n mnn
+2026-12-04 03:35:47,2026-12-04 03:36:05,Survey Preview,,100,18,True,2026-12-04 03:36:06,R_4lYBmNDe6lOMmOv,,,,,31.5826,74.3276,preview,EN,FL_55,,Neither,Global North: perspective of high-income countries,Technology and Education,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+2026-12-04 22:35:29,2026-12-04 22:46:21,IP Address,110.93.234.12,100,652,True,2026-12-04 22:46:22,R_9KwuxCGY9O6ihzG,,,,,31.5826,74.3276,anonymous,EN,FL_EOS_ID,,Student,Global South: perspective of low/middle - income countries,Technology and Education,2,1,-2,-1,3,1,-3,1,3,3,2,2,-1,3,2,-3,-1,3,-3,1,3,0,-1,1,1,2,3,3,2,0,-1,1,2,-2,1,3,-1,2,3,1,1,-1,3,1,-3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,My mechanism followed my observations of living in global south and the trends that i have observed throughout my experience
+2026-12-04 22:47:30,2026-12-04 22:57:41,IP Address,110.93.234.12,100,611,True,2026-12-04 22:57:42,R_4urFnls2FVO12mA,,,,,31.5826,74.3276,anonymous,EN,FL_EOS_ID,,Student,Global,Technology and Education,3,1,-3,0,1,1,1,2,3,0,2,3,-1,1,2,-2,2,3,-2,0,3,0,0,-2,3,0,-3,0,1,2,-2,1,2,-2,1,3,-3,1,3,2,1,-1,3,0,-3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,mechanism behind it is that it needs to have a direct and strong impact by the feature on the target
+2026-12-04 22:56:51,2026-12-04 23:01:44,IP Address,118.235.83.250,100,292,True,2026-12-04 23:01:44,R_4DIoSzNmxdHpgP9,,,,,35.1025,129.0394,anonymous,EN,FL_EOS_ID,,Student,Global South: perspective of low/middle - income countries,Economy and Labor,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2,2,2,3,3,1,3,1,1,-1,3,3,1,2,1,1,0,2,0,0,2,1,-1,2,1,2,1,-2,-2,1,-2,-2,0,2,2,2,-3,2,0,1,0,1,1,0,1,Idk
+2026-12-04 23:11:23,2026-12-04 23:19:59,IP Address,39.62.156.113,100,516,True,2026-12-04 23:20:00,R_2tlnn2k0j5upch8,,,,,33.7233,73.0435,anonymous,EN,FL_EOS_ID,,Student,Global South: perspective of low/middle - income countries,Technology and Education,1,2,2,3,3,1,0,-1,-1,0,1,1,0,0,1,-2,-1,-2,2,2,1,3,2,1,0,2,0,-1,1,1,0,1,-1,-3,-2,-2,0,-2,-1,-2,0,2,1,2,3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+2026-12-04 23:28:23,2026-12-04 23:40:54,IP Address,110.93.234.13,100,750,True,2026-12-04 23:40:54,R_8U9Msdfwmqh9RCY,,,,,31.5826,74.3276,anonymous,EN,FL_EOS_ID,,Student,Global South: perspective of low/middle - income countries,Economy and Labor,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,-2,1,2,-1,1,2,-1,2,3,2,1,-2,-1,1,2,-2,0,2,-3,-2,0,-1,-1,1,1,2,3,-3,-3,-1,-1,0,2,0,2,3,-3,-2,2,-2,1,2,-3,-1,1,
+2026-12-05 00:09:54,2026-12-05 00:20:46,IP Address,154.208.44.240,100,652,True,2026-12-05 00:20:47,R_2JXc5whpdKGJYO0,,,,,31.5826,74.3276,anonymous,EN,FL_EOS_ID,,Student,Global,Economy and Labor,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2,-1,-3,-1,2,-1,-3,-1,3,0,0,-1,-1,1,0,1,1,1,0,1,-1,-1,0,1,-2,-1,2,-2,0,2,0,2,0,2,-1,-2,-3,-1,3,-1,2,0,2,-1,-2,
+2026-12-04 23:17:01,2026-12-05 02:15:10,IP Address,110.93.234.13,100,10688,True,2026-12-05 02:15:11,R_2p18caJIMi0BrHP,,,,,31.5826,74.3276,anonymous,EN,FL_EOS_ID,,Student,Global South: perspective of low/middle - income countries,Assign me a random domain,1,-1,0,-1,-1,-2,1,1,2,0,-2,-1,-2,-2,-1,3,2,1,-1,-2,0,1,-1,0,-1,1,0,-2,-1,-1,-2,0,2,3,3,3,-1,0,-2,-2,1,2,0,-1,-1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+2026-12-05 05:52:28,2026-12-05 12:33:35,IP Address,39.45.29.70,100,24067,True,2026-12-05 12:33:36,R_94Iarl8t9yXLqer,,,,,31.5826,74.3276,anonymous,EN,FL_EOS_ID,,Student,Global South: perspective of low/middle - income countries,Economy and Labor,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,-2,2,0,-2,3,0,-3,3,1,1,-1,-2,0,-3,-3,2,-3,-3,-1,1,1,-2,2,2,-3,-1,2,-3,-2,2,1,1,0,1,2,-2,-2,-2,3,-2,-1,2,2,0,-1,
+2026-12-05 16:16:48,2026-12-05 16:18:29,IP Address,197.146.189.74,100,101,True,2026-12-05 16:18:30,R_8ploQHqi9o1PHdn,,,,,33.5922,-7.6184,anonymous,EN,FL_EOS_ID,,Student,Global South: perspective of low/middle - income countries,Energy and Climate,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1,1,-1,1,-1,1,-1,1,-1,0,-1,0,1,-1,2,-1,-1,0,-2,2,-1,2,2,1,1,1,1,-2,1,-1,-1,-1,-1,-1,1,-1,1,-1,-1,-1,-1,2,-2,2,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+2026-12-05 18:28:11,2026-12-05 18:34:04,IP Address,39.63.53.79,100,352,True,2026-12-05 18:34:05,R_2sjmILnf18CFoVt,,,,,31.5826,74.3276,anonymous,EN,FL_EOS_ID,,Student,Global South: perspective of low/middle - income countries,Technology and Education,-3,3,3,-3,3,-3,-3,3,-3,-3,3,3,-3,-1,-1,0,0,-3,-3,0,1,1,-2,-2,-1,2,2,-2,1,2,1,2,0,3,3,3,-3,3,-3,3,-3,3,3,-1,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+2026-12-05 21:21:29,2026-12-05 21:22:21,IP Address,154.192.199.184,100,52,True,2026-12-05 21:22:22,R_2EFPaeqSlJhiZx1,,,,,32.0894,72.6747,anonymous,EN,FL_55,,Neither,Global South: perspective of low/middle - income countries,Energy and Climate,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+2026-12-05 22:43:27,2026-12-05 22:44:08,IP Address,77.97.186.178,100,41,True,2026-12-05 22:44:09,R_2H2j7l6CPY9ZRm3,,,,,55.0312,-1.5695,anonymous,EN,FL_55,,Neither,Global North: perspective of high-income countries,Energy and Climate,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+2026-12-06 07:11:24,2026-12-06 07:18:01,IP Address,103.151.237.25,100,397,True,2026-12-06 07:18:01,R_95QKqS0V9nLKbH4,,,,,31.5826,74.3276,anonymous,EN,FL_EOS_ID,,Student,Global,Economy and Labor,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,-3,-2,-1,0,1,3,0,2,2,-3,-2,-1,0,2,2,0,2,2,-3,-2,-1,0,2,3,0,2,2,-3,-2,-2,0,2,3,2,2,2,-1,0,0,1,2,2,0,3,2,Was going with moderate resources. Yes would have changed in south or north gloval
+2026-12-06 23:32:29,2026-12-06 23:50:10,IP Address,39.37.185.103,100,1060,True,2026-12-06 23:50:11,R_26j0TGa8vntqvKx,,,,,31.5826,74.3276,anonymous,EN,FL_EOS_ID,,Student,Global South: perspective of low/middle - income countries,Assign me a random domain,3,-1,-3,-1,2,-1,-2,1,3,2,-1,-2,-1,1,1,-2,1,2,-1,1,2,0,1,-1,2,1,-1,1,0,-1,-1,1,1,-1,1,2,-2,1,2,0,1,-1,2,-1,-2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"Low education limits AI skills, strongly restricting widespread adoption (−3), while high education enables it (+3). These barriers may be stronger in the Global South due to weaker training, funding and infrastructure."
+2026-12-07 14:26:28,2026-12-07 14:26:36,IP Address,109.144.208.201,100,8,True,2026-12-07 14:26:37,R_8RA8GnfyMqoDJ3H,,,,,51.4964,-0.1224,anonymous,EN,FL_55,,Neither,Global North: perspective of high-income countries,Technology and Education,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+2026-12-07 15:26:41,2026-12-07 15:28:49,IP Address,194.238.74.169,100,128,True,2026-12-07 15:28:50,R_2lQ8x4LZlJ0zGym,,,,,51.5064,-0.02,anonymous,EN,FL_EOS_ID,,Student,Global South: perspective of low/middle - income countries,Assign me a random domain,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2,0,0,0,0,2,1,0,-1,-2,-2,1,-1,2,0,2,-1,3,-1,2,3,2,2,1,1,1,2,1,0,2,2,1,1,0,2,1,-3,1,-1,-1,0,0,1,0,-2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+2026-12-07 15:25:37,2026-12-07 15:43:46,IP Address,72.255.7.252,100,1088,True,2026-12-07 15:43:47,R_9zePNTRcttwqTkt,,,,,31.5826,74.3276,anonymous,EN,FL_EOS_ID,,Student,Global South: perspective of low/middle - income countries,Assign me a random domain,-2,-1,1,0,-1,0,1,2,3,-1,-1,-2,-1,0,0,1,2,2,1,1,2,1,1,2,-2,-2,-2,-3,1,2,-2,1,2,-3,2,3,-1,1,3,-2,1,2,-3,1,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"For a country with High AI and High Edu the opportunities can be limitless; if the majority of people can make use of the intergreted AI they can simplify production and labour and figure out the most efficient methods to make use of their scarce resources
+
+A country with Low Ineq and High Edu is self explanatory as an economy with a majority of its population contributing to the GDP which can help boost any country but especially a low income one"
+2026-12-07 17:15:48,2026-12-07 17:19:56,IP Address,110.93.234.12,100,247,True,2026-12-07 17:19:56,R_4n9R2o485Ck8Oqd,,,,,31.5826,74.3276,anonymous,EN,FL_EOS_ID,,Student,Global,Economy and Labor,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0,1,-2,0,2,3,-3,2,3,-1,-1,-1,-2,-2,-1,-3,-1,-1,-3,-2,-2,-2,-2,-1,-3,1,-3,-3,-3,-3,-3,-3,2,2,2,0,0,0,0,0,0,0,0,0,0,
+2026-12-07 19:40:26,2026-12-07 19:56:01,IP Address,111.68.103.163,100,935,True,2026-12-07 19:56:02,R_2RyzNJ1AEDFaAMh,,,,,31.5826,74.3276,anonymous,EN,FL_EOS_ID,,Student,Global South: perspective of low/middle - income countries,Technology and Education,3,-1,-3,-2,3,1,-3,-1,3,3,-1,-3,-2,3,-3,-2,-1,3,-1,1,3,1,-1,1,3,1,-1,3,-1,-3,-1,3,-1,-3,-1,3,-3,1,3,1,-3,1,3,1,-3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"High education and productivity promote AI adoption through skilled workers, investment and better infrastructure. Conversely, low education and high inequality restrict widespread AI access.
+These effects are stronger in the Global South, where limited infrastructure, affordability and educational opportunities create greater barriers than in the Global North."
+2026-12-07 20:59:13,2026-12-07 20:59:36,IP Address,5.192.66.207,100,23,True,2026-12-07 20:59:37,R_90TZbZ0BRMtCb7e,,,,,24.4542,54.406,anonymous,EN,FL_55,,Neither,Global South: perspective of low/middle - income countries,Technology and Education,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+2026-12-07 21:00:51,2026-12-07 21:01:19,IP Address,5.192.66.207,100,27,True,2026-12-07 21:01:19,R_9NwfoqqLlyB8tIs,,,,,24.4542,54.406,anonymous,EN,FL_55,,Neither,Global South: perspective of low/middle - income countries,Economy and Labor,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+2026-12-07 21:03:57,2026-12-07 21:04:25,IP Address,91.80.70.50,100,27,True,2026-12-07 21:04:25,R_8QVRyXV5V5EkVU2,,,,,43.7825,11.2516,anonymous,EN,FL_55,,Neither,Global,Energy and Climate,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+2026-12-10 18:55:51,2026-12-10 18:56:02,IP Address,2.37.165.86,100,10,True,2026-12-10 18:56:02,R_8uJNw6Ay9ng0ZLH,,,,,44.4847,11.328,anonymous,EN,FL_55,,Neither,Global,Energy and Climate,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+2026-12-04 16:17:04,2026-12-04 16:18:53,IP Address,205.164.155.208,98,108,False,2026-12-11 16:18:58,R_9TFSbW0hdjSm6ka,,,,,31.5826,74.3276,anonymous,EN,FL_56,QID38,Student,Global North: perspective of high-income countries,Economy and Labor,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,-2,-2,-3,-3,-2,-3,-1,-2,-2,-3,-1,-3,0,-1,2,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+2026-12-04 22:54:42,2026-12-04 22:55:05,IP Address,111.68.103.163,52,22,False,2026-12-11 22:55:07,R_9zucqfgPFByxPXf,,,,,31.5826,74.3276,anonymous,EN,FL_20,"QID22,QID23,QID24,QID25,QID26",Student,Global,Economy and Labor,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+2026-12-04 22:55:42,2026-12-04 22:58:17,IP Address,187.79.137.193,11,154,False,2026-12-11 22:58:20,R_21Juk5CVxytZDYl,,,,,31.5826,74.3276,anonymous,EN,FL_35,QID32,Student,Global South: perspective of low/middle - income countries,Technology and Education,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+2026-12-04 23:02:41,2026-12-04 23:03:29,IP Address,111.68.103.175,52,47,False,2026-12-11 23:03:33,R_4fA0s543lpxcufT,,,,,31.5826,74.3276,anonymous,EN,FL_20,"QID22,QID23,QID24,QID25,QID26",Student,Global South: perspective of low/middle - income countries,Economy and Labor,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+2026-12-04 23:04:11,2026-12-04 23:05:26,IP Address,182.186.31.103,52,75,False,2026-12-11 23:05:33,R_8otnfD07A1eezE7,,,,,30.1977,71.474,anonymous,EN,FL_20,"QID22,QID23,QID24,QID25,QID26",Student,Global,Economy and Labor,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+2026-12-04 22:50:59,2026-12-04 23:06:15,IP Address,154.57.217.169,33,916,False,2026-12-11 23:06:18,R_8I6tKdDtWv2BaPu,,,,,31.5826,74.3276,anonymous,EN,FL_9,"QID16,QID17,QID19,QID20,QID21",Student,Global,Energy and Climate,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+2026-12-04 23:07:29,2026-12-04 23:07:51,IP Address,189.12.0.53,50,22,False,2026-12-11 23:07:53,R_2fGJkK0jrtpGVpE,,,,,31.5826,74.3276,anonymous,EN,FL_60,QID37,Student,Global North: perspective of high-income countries,Economy and Labor,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+2026-12-04 23:09:57,2026-12-04 23:10:44,IP Address,187.78.151.72,15,46,False,2026-12-11 23:10:46,R_2zXPp0w3oEC1VPu,,,,,31.5826,74.3276,anonymous,EN,FL_3,"QID5,QID7,QID6,QID8,QID9",Student,Global,Technology and Education,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+2026-12-05 00:09:49,2026-12-05 00:15:21,IP Address,111.68.103.163,15,331,False,2026-12-12 00:15:22,R_4Du5lqiYiluxcA1,,,,,31.5826,74.3276,anonymous,EN,FL_3,"QID5,QID7,QID6,QID8,QID9",Student,Global,Technology and Education,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+2026-12-05 00:15:00,2026-12-05 00:15:31,IP Address,39.45.7.85,15,30,False,2026-12-12 00:15:35,R_8YJRMyVVx3U6OKb,,,,,31.5826,74.3276,anonymous,EN,FL_3,"QID5,QID7,QID6,QID8,QID9",Student,Global South: perspective of low/middle - income countries,Technology and Education,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+2026-12-05 00:16:15,2026-12-05 00:16:51,IP Address,103.167.162.90,89,36,False,2026-12-12 00:16:53,R_4zLXqTwCJ9XL0BE,,,,,30,70,anonymous,EN,FL_17,"QID5,QID7,QID6,QID8,QID9",Student,Global,Assign me a random domain,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+2026-12-05 00:25:52,2026-12-05 00:26:35,IP Address,139.135.34.221,33,43,False,2026-12-12 00:26:39,R_8omUoJpoqP7s5R7,,,,,31.5826,74.3276,anonymous,EN,FL_9,"QID16,QID17,QID19,QID20,QID21",Student,Global South: perspective of low/middle - income countries,Energy and Climate,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+2026-12-05 00:29:50,2026-12-05 00:30:23,IP Address,182.191.158.207,50,33,False,2026-12-12 00:30:24,R_2zZ7LeQiqk9QE0h,,,,,31.5826,74.3276,anonymous,EN,FL_60,QID37,Student,Global South: perspective of low/middle - income countries,Economy and Labor,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+2026-12-05 00:30:16,2026-12-05 00:30:43,IP Address,202.163.123.47,52,27,False,2026-12-12 00:30:49,R_2LAm9Pazs7t41lT,,,,,31.5826,74.3276,anonymous,EN,FL_20,"QID22,QID23,QID24,QID25,QID26",Student,Global North: perspective of high-income countries,Economy and Labor,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+2026-12-05 00:36:35,2026-12-05 00:37:07,IP Address,154.57.217.188,67,32,False,2026-12-12 00:37:11,R_82WKWE26FXb47lL,,,,,31.5826,74.3276,anonymous,EN,FL_52,QID33,Student,Global South: perspective of low/middle - income countries,Assign me a random domain,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+2026-12-05 00:38:44,2026-12-05 00:39:10,IP Address,111.68.103.163,52,25,False,2026-12-12 00:39:11,R_9mBwnjWHhJnN8ad,,,,,31.5826,74.3276,anonymous,EN,FL_20,"QID22,QID23,QID24,QID25,QID26",Student,Global,Economy and Labor,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+2026-12-05 00:40:49,2026-12-05 00:41:48,IP Address,103.155.62.50,89,59,False,2026-12-12 00:41:52,R_4JjzT46iqZoDf0Z,,,,,31.5826,74.3276,anonymous,EN,FL_22,"QID16,QID17,QID19,QID20,QID21",Student,Global South: perspective of low/middle - income countries,Assign me a random domain,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+2026-12-05 00:47:02,2026-12-05 00:48:05,IP Address,119.159.76.110,52,63,False,2026-12-12 00:48:10,R_862ucxczAysUowm,,,,,31.5826,74.3276,anonymous,EN,FL_20,"QID22,QID23,QID24,QID25,QID26",Student,Global South: perspective of low/middle - income countries,Economy and Labor,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+2026-12-05 00:56:45,2026-12-05 00:57:18,IP Address,172.226.45.142,15,33,False,2026-12-12 00:57:25,R_9FJJvrFfA15G6Xn,,,,,24.8591,66.9983,anonymous,EN,FL_3,"QID5,QID7,QID6,QID8,QID9",Student,Global South: perspective of low/middle - income countries,Technology and Education,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+2026-12-05 01:26:20,2026-12-05 01:27:18,IP Address,139.135.38.122,33,57,False,2026-12-12 01:27:21,R_9NDN6OlWb9fYCuQ,,,,,31.5826,74.3276,anonymous,EN,FL_9,"QID16,QID17,QID19,QID20,QID21",Student,Global South: perspective of low/middle - income countries,Energy and Climate,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+2026-12-05 06:36:14,2026-12-05 06:38:07,IP Address,110.93.234.13,15,112,False,2026-12-12 06:38:08,R_4wGcWz6H0bVMl0t,,,,,31.5826,74.3276,anonymous,EN,FL_3,"QID5,QID7,QID6,QID8,QID9",Student,Global South: perspective of low/middle - income countries,Technology and Education,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+2026-12-05 10:23:33,2026-12-05 10:24:40,IP Address,189.12.8.2,89,66,False,2026-12-12 10:24:48,R_8jDJQLrCi8giZWa,,,,,31.5826,74.3276,anonymous,EN,FL_17,"QID5,QID7,QID6,QID8,QID9",Student,Global South: perspective of low/middle - income countries,Assign me a random domain,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+2026-12-05 11:25:11,2026-12-05 11:25:29,IP Address,38.249.28.189,33,18,False,2026-12-12 11:25:31,R_8aDzQPeRJGXmPYu,,,,,31.5826,74.3276,anonymous,EN,FL_9,"QID16,QID17,QID19,QID20,QID21",Student,Global,Energy and Climate,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+2026-12-05 12:35:27,2026-12-05 12:36:24,IP Address,205.164.154.141,15,56,False,2026-12-12 12:36:30,R_9hGigDdHf5lAaKw,,,,,31.5826,74.3276,anonymous,EN,FL_3,"QID5,QID7,QID6,QID8,QID9",Student,Global,Technology and Education,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+2026-12-05 13:41:28,2026-12-05 13:45:47,IP Address,205.164.153.29,98,259,False,2026-12-12 13:45:48,R_4AolOymIkNAnQ1H,,,,,31.5826,74.3276,anonymous,EN,FL_56,QID38,Student,Global North: perspective of high-income countries,Economy and Labor,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0,-2,2,1,-1,3,0,2,2,2,3,3,-1,0,2,2,3,3,-2,-2,-1,0,2,2,1,2,2,0,0,0,2,2,0,1,2,2,2,-1,-2,,0,2,2,2,3,
+2026-12-05 14:27:27,2026-12-05 14:28:24,IP Address,39.34.40.123,15,56,False,2026-12-12 14:28:25,R_8tngcUbR93O2uA1,,,,,31.558,74.3587,anonymous,EN,FL_3,"QID5,QID7,QID6,QID8,QID9",Student,Global South: perspective of low/middle - income countries,Technology and Education,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+2026-12-05 18:12:23,2026-12-05 18:12:58,IP Address,110.93.234.12,15,35,False,2026-12-12 18:13:00,R_4obZjzSOLx0QLGa,,,,,31.5826,74.3276,anonymous,EN,FL_3,"QID5,QID7,QID6,QID8,QID9",Student,Global,Technology and Education,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+2026-12-05 18:22:08,2026-12-05 18:22:43,IP Address,205.164.153.188,69,34,False,2026-12-12 18:22:48,R_9sjitM8eaquZgql,,,,,31.5826,74.3276,anonymous,EN,FL_61,QID37,Student,Global South: perspective of low/middle - income countries,Assign me a random domain,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+2026-12-05 18:27:20,2026-12-05 18:27:48,IP Address,39.34.107.218,15,28,False,2026-12-12 18:27:50,R_8JMW6vQQWZ2Yg5b,,,,,31.558,74.3587,anonymous,EN,FL_3,"QID5,QID7,QID6,QID8,QID9",Student,Global South: perspective of low/middle - income countries,Technology and Education,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+2026-12-05 18:28:06,2026-12-05 18:29:05,IP Address,111.68.103.163,89,59,False,2026-12-12 18:29:06,R_4C5Jw4PMg1vXI89,,,,,31.5826,74.3276,anonymous,EN,FL_22,"QID16,QID17,QID19,QID20,QID21",Student,Global South: perspective of low/middle - income countries,Assign me a random domain,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+2026-12-05 18:29:49,2026-12-05 18:30:33,IP Address,111.68.103.163,89,43,False,2026-12-12 18:30:39,R_8gNJ2Uk12reZ45I,,,,,31.5826,74.3276,anonymous,EN,FL_17,"QID5,QID7,QID6,QID8,QID9",Student,Global South: perspective of low/middle - income countries,Assign me a random domain,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+2026-12-05 18:34:57,2026-12-05 18:35:43,IP Address,119.73.101.125,13,46,False,2026-12-12 18:35:44,R_8mntUvIDn832jOW,,,,,31.5826,74.3276,anonymous,EN,FL_57,QID37,Student,Global,Technology and Education,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+2026-12-05 18:36:41,2026-12-05 18:40:26,IP Address,111.68.103.163,48,225,False,2026-12-12 18:40:30,R_9MatxzkmiVYXBJn,,,,,31.5826,74.3276,anonymous,EN,FL_48,QID34,Student,Global,Economy and Labor,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+2026-12-05 18:42:59,2026-12-05 18:43:21,IP Address,149.40.239.229,69,22,False,2026-12-12 18:43:29,R_8exZpDyRxJ6bcQa,,,,,31.5826,74.3276,anonymous,EN,FL_61,QID37,Student,Global,Assign me a random domain,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+2026-12-05 20:31:22,2026-12-05 20:31:47,IP Address,38.249.28.151,67,24,False,2026-12-12 20:31:50,R_85N7yv2Lefa78jH,,,,,31.5826,74.3276,anonymous,EN,FL_52,QID33,Student,Global South: perspective of low/middle - income countries,Assign me a random domain,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+2026-12-05 21:38:46,2026-12-05 21:39:24,IP Address,139.135.34.16,13,37,False,2026-12-12 21:39:24,R_9jUQAUZrkOAwi8g,,,,,31.5826,74.3276,anonymous,EN,FL_57,QID37,Student,Global,Technology and Education,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+2026-12-05 23:18:39,2026-12-05 23:19:26,IP Address,72.255.40.253,33,47,False,2026-12-12 23:19:29,R_8hSacrfv6dXKJSV,,,,,31.5826,74.3276,anonymous,EN,FL_9,"QID16,QID17,QID19,QID20,QID21",Student,Global South: perspective of low/middle - income countries,Energy and Climate,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+2026-12-05 23:42:40,2026-12-05 23:43:28,IP Address,182.189.16.182,15,47,False,2026-12-12 23:43:35,R_2fHH1xSO0wLibdT,,,,,31.5826,74.3276,anonymous,EN,FL_3,"QID5,QID7,QID6,QID8,QID9",Student,Global South: perspective of low/middle - income countries,Technology and Education,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+2026-12-06 16:05:53,2026-12-06 16:08:27,IP Address,101.53.234.130,89,154,False,2026-12-13 16:08:32,R_4LkDYYzHLVvySbv,,,,,31.5826,74.3276,anonymous,EN,FL_21,"QID22,QID23,QID24,QID25,QID26",Student,Global,Assign me a random domain,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+2026-12-07 14:29:36,2026-12-07 14:30:30,IP Address,182.180.69.233,89,54,False,2026-12-14 14:30:32,R_8EockgGdPYl4gxe,,,,,31.5826,74.3276,anonymous,EN,FL_22,"QID16,QID17,QID19,QID20,QID21",Student,Global,Assign me a random domain,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+2026-12-07 15:27:23,2026-12-07 15:28:39,IP Address,72.255.21.23,15,76,False,2026-12-14 15:28:41,R_8vivyDMKcyLxYmD,,,,,31.5826,74.3276,anonymous,EN,FL_3,"QID5,QID7,QID6,QID8,QID9",Student,Global South: perspective of low/middle - income countries,Technology and Education,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+2026-12-07 16:10:31,2026-12-07 16:11:16,IP Address,110.93.234.12,33,44,False,2026-12-14 16:11:19,R_8g5taSudMTVWjWg,,,,,31.5826,74.3276,anonymous,EN,FL_9,"QID16,QID17,QID19,QID20,QID21",Student,Global South: perspective of low/middle - income countries,Energy and Climate,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+2026-12-08 13:18:52,2026-12-08 13:20:46,IP Address,39.34.47.152,89,113,False,2026-12-15 13:20:47,R_8HHnEf6W5IAlRgU,,,,,31.558,74.3587,anonymous,EN,FL_22,"QID16,QID17,QID19,QID20,QID21",Student,Global,Assign me a random domain,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+2026-12-07 21:12:45,2026-12-10 20:17:36,IP Address,111.68.103.163,52,255891,False,2026-12-17 20:17:37,R_84u8myQedBoQCzf,,,,,31.5826,74.3276,anonymous,EN,FL_20,"QID22,QID23,QID24,QID25,QID26",Student,Global North: perspective of high-income countries,Economy and Labor,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+2026-12-14 11:41:51,2026-12-14 11:45:28,IP Address,72.255.40.70,33,216,False,2026-12-21 11:45:29,R_8lPHvdToEHOopCV,,,,,31.5826,74.3276,anonymous,EN,FL_9,"QID16,QID17,QID19,QID20,QID21",Student,Global North: perspective of high-income countries,Energy and Climate,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,

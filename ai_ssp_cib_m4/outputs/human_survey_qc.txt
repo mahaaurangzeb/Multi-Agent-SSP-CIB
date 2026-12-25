@@ -1,0 +1,16 @@
+rows: 79; previews: 11
+rating columns: 135 (expect 135)
+scale detected: -3..+3 (kept as is, no shift)
+respondent_cells.csv not found: scenario cell set to UNKNOWN for everyone
+respondents used: 16; excluded: 2
+  excluded H24: incomplete route
+  excluded H48: incomplete route
+scores in -3..3: True; 9 rows per respondent x section: True
+respondents by route x panel:
+route       panel        
+R1_Economy  gemini_global    3
+            gemini_south     3
+R2_Energy   gemini_south     2
+R3_Tech     gemini_global    1
+            gemini_south     7
+cell labels: {'UNKNOWN': 720}

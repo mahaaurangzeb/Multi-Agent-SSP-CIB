@@ -1,0 +1,721 @@
+expert_id,expert_region,panel,route,cell,section,source_state,target_state,score
+H01,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,EDU->AI,Low,Low,2
+H01,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,EDU->AI,Low,Medium,1
+H01,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,EDU->AI,Low,High,-2
+H01,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,EDU->AI,Medium,Low,-1
+H01,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,EDU->AI,Medium,Medium,3
+H01,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,EDU->AI,Medium,High,1
+H01,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,EDU->AI,High,Low,-3
+H01,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,EDU->AI,High,Medium,1
+H01,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,EDU->AI,High,High,3
+H01,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,PROD->AI,Low,Low,3
+H01,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,PROD->AI,Low,Medium,2
+H01,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,PROD->AI,Low,High,2
+H01,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,PROD->AI,Medium,Low,-1
+H01,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,PROD->AI,Medium,Medium,3
+H01,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,PROD->AI,Medium,High,2
+H01,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,PROD->AI,High,Low,-3
+H01,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,PROD->AI,High,Medium,-1
+H01,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,PROD->AI,High,High,3
+H01,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,INEQ->AI,Low,Low,-3
+H01,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,INEQ->AI,Low,Medium,1
+H01,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,INEQ->AI,Low,High,3
+H01,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,INEQ->AI,Medium,Low,0
+H01,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,INEQ->AI,Medium,Medium,-1
+H01,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,INEQ->AI,Medium,High,1
+H01,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,INEQ->AI,High,Low,1
+H01,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,INEQ->AI,High,Medium,2
+H01,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,INEQ->AI,High,High,3
+H01,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,AI->EDU,Low,Low,3
+H01,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,AI->EDU,Low,Medium,2
+H01,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,AI->EDU,Low,High,0
+H01,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,AI->EDU,Medium,Low,-1
+H01,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,AI->EDU,Medium,Medium,1
+H01,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,AI->EDU,Medium,High,2
+H01,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,AI->EDU,High,Low,-2
+H01,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,AI->EDU,High,Medium,1
+H01,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,AI->EDU,High,High,3
+H01,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,INEQ->EDU,Low,Low,-1
+H01,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,INEQ->EDU,Low,Medium,2
+H01,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,INEQ->EDU,Low,High,3
+H01,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,INEQ->EDU,Medium,Low,1
+H01,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,INEQ->EDU,Medium,Medium,1
+H01,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,INEQ->EDU,Medium,High,-1
+H01,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,INEQ->EDU,High,Low,3
+H01,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,INEQ->EDU,High,Medium,1
+H01,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,INEQ->EDU,High,High,-3
+H02,Global,gemini_global,R3_Tech,UNKNOWN,EDU->AI,Low,Low,3
+H02,Global,gemini_global,R3_Tech,UNKNOWN,EDU->AI,Low,Medium,1
+H02,Global,gemini_global,R3_Tech,UNKNOWN,EDU->AI,Low,High,-3
+H02,Global,gemini_global,R3_Tech,UNKNOWN,EDU->AI,Medium,Low,0
+H02,Global,gemini_global,R3_Tech,UNKNOWN,EDU->AI,Medium,Medium,1
+H02,Global,gemini_global,R3_Tech,UNKNOWN,EDU->AI,Medium,High,1
+H02,Global,gemini_global,R3_Tech,UNKNOWN,EDU->AI,High,Low,1
+H02,Global,gemini_global,R3_Tech,UNKNOWN,EDU->AI,High,Medium,2
+H02,Global,gemini_global,R3_Tech,UNKNOWN,EDU->AI,High,High,3
+H02,Global,gemini_global,R3_Tech,UNKNOWN,PROD->AI,Low,Low,0
+H02,Global,gemini_global,R3_Tech,UNKNOWN,PROD->AI,Low,Medium,2
+H02,Global,gemini_global,R3_Tech,UNKNOWN,PROD->AI,Low,High,3
+H02,Global,gemini_global,R3_Tech,UNKNOWN,PROD->AI,Medium,Low,-1
+H02,Global,gemini_global,R3_Tech,UNKNOWN,PROD->AI,Medium,Medium,1
+H02,Global,gemini_global,R3_Tech,UNKNOWN,PROD->AI,Medium,High,2
+H02,Global,gemini_global,R3_Tech,UNKNOWN,PROD->AI,High,Low,-2
+H02,Global,gemini_global,R3_Tech,UNKNOWN,PROD->AI,High,Medium,2
+H02,Global,gemini_global,R3_Tech,UNKNOWN,PROD->AI,High,High,3
+H02,Global,gemini_global,R3_Tech,UNKNOWN,INEQ->AI,Low,Low,-2
+H02,Global,gemini_global,R3_Tech,UNKNOWN,INEQ->AI,Low,Medium,0
+H02,Global,gemini_global,R3_Tech,UNKNOWN,INEQ->AI,Low,High,3
+H02,Global,gemini_global,R3_Tech,UNKNOWN,INEQ->AI,Medium,Low,0
+H02,Global,gemini_global,R3_Tech,UNKNOWN,INEQ->AI,Medium,Medium,0
+H02,Global,gemini_global,R3_Tech,UNKNOWN,INEQ->AI,Medium,High,-2
+H02,Global,gemini_global,R3_Tech,UNKNOWN,INEQ->AI,High,Low,3
+H02,Global,gemini_global,R3_Tech,UNKNOWN,INEQ->AI,High,Medium,0
+H02,Global,gemini_global,R3_Tech,UNKNOWN,INEQ->AI,High,High,-3
+H02,Global,gemini_global,R3_Tech,UNKNOWN,AI->EDU,Low,Low,0
+H02,Global,gemini_global,R3_Tech,UNKNOWN,AI->EDU,Low,Medium,1
+H02,Global,gemini_global,R3_Tech,UNKNOWN,AI->EDU,Low,High,2
+H02,Global,gemini_global,R3_Tech,UNKNOWN,AI->EDU,Medium,Low,-2
+H02,Global,gemini_global,R3_Tech,UNKNOWN,AI->EDU,Medium,Medium,1
+H02,Global,gemini_global,R3_Tech,UNKNOWN,AI->EDU,Medium,High,2
+H02,Global,gemini_global,R3_Tech,UNKNOWN,AI->EDU,High,Low,-2
+H02,Global,gemini_global,R3_Tech,UNKNOWN,AI->EDU,High,Medium,1
+H02,Global,gemini_global,R3_Tech,UNKNOWN,AI->EDU,High,High,3
+H02,Global,gemini_global,R3_Tech,UNKNOWN,INEQ->EDU,Low,Low,-3
+H02,Global,gemini_global,R3_Tech,UNKNOWN,INEQ->EDU,Low,Medium,1
+H02,Global,gemini_global,R3_Tech,UNKNOWN,INEQ->EDU,Low,High,3
+H02,Global,gemini_global,R3_Tech,UNKNOWN,INEQ->EDU,Medium,Low,2
+H02,Global,gemini_global,R3_Tech,UNKNOWN,INEQ->EDU,Medium,Medium,1
+H02,Global,gemini_global,R3_Tech,UNKNOWN,INEQ->EDU,Medium,High,-1
+H02,Global,gemini_global,R3_Tech,UNKNOWN,INEQ->EDU,High,Low,3
+H02,Global,gemini_global,R3_Tech,UNKNOWN,INEQ->EDU,High,Medium,0
+H02,Global,gemini_global,R3_Tech,UNKNOWN,INEQ->EDU,High,High,-3
+H03,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,AI->PROD,Low,Low,2
+H03,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,AI->PROD,Low,Medium,2
+H03,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,AI->PROD,Low,High,2
+H03,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,AI->PROD,Medium,Low,3
+H03,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,AI->PROD,Medium,Medium,3
+H03,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,AI->PROD,Medium,High,1
+H03,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,AI->PROD,High,Low,3
+H03,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,AI->PROD,High,Medium,1
+H03,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,AI->PROD,High,High,1
+H03,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,AI->EMP,Low,Low,-1
+H03,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,AI->EMP,Low,Medium,3
+H03,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,AI->EMP,Low,High,3
+H03,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,AI->EMP,Medium,Low,1
+H03,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,AI->EMP,Medium,Medium,2
+H03,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,AI->EMP,Medium,High,1
+H03,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,AI->EMP,High,Low,1
+H03,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,AI->EMP,High,Medium,0
+H03,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,AI->EMP,High,High,2
+H03,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,AI->INEQ,Low,Low,0
+H03,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,AI->INEQ,Low,Medium,0
+H03,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,AI->INEQ,Low,High,2
+H03,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,AI->INEQ,Medium,Low,1
+H03,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,AI->INEQ,Medium,Medium,-1
+H03,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,AI->INEQ,Medium,High,2
+H03,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,AI->INEQ,High,Low,1
+H03,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,AI->INEQ,High,Medium,2
+H03,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,AI->INEQ,High,High,1
+H03,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,EDU->INEQ,Low,Low,-2
+H03,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,EDU->INEQ,Low,Medium,-2
+H03,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,EDU->INEQ,Low,High,1
+H03,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,EDU->INEQ,Medium,Low,-2
+H03,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,EDU->INEQ,Medium,Medium,-2
+H03,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,EDU->INEQ,Medium,High,0
+H03,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,EDU->INEQ,High,Low,2
+H03,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,EDU->INEQ,High,Medium,2
+H03,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,EDU->INEQ,High,High,2
+H03,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,EMP->INEQ,Low,Low,-3
+H03,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,EMP->INEQ,Low,Medium,2
+H03,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,EMP->INEQ,Low,High,0
+H03,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,EMP->INEQ,Medium,Low,1
+H03,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,EMP->INEQ,Medium,Medium,0
+H03,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,EMP->INEQ,Medium,High,1
+H03,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,EMP->INEQ,High,Low,1
+H03,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,EMP->INEQ,High,Medium,0
+H03,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,EMP->INEQ,High,High,1
+H04,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,EDU->AI,Low,Low,1
+H04,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,EDU->AI,Low,Medium,2
+H04,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,EDU->AI,Low,High,2
+H04,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,EDU->AI,Medium,Low,3
+H04,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,EDU->AI,Medium,Medium,3
+H04,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,EDU->AI,Medium,High,1
+H04,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,EDU->AI,High,Low,0
+H04,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,EDU->AI,High,Medium,-1
+H04,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,EDU->AI,High,High,-1
+H04,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,PROD->AI,Low,Low,0
+H04,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,PROD->AI,Low,Medium,1
+H04,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,PROD->AI,Low,High,1
+H04,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,PROD->AI,Medium,Low,0
+H04,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,PROD->AI,Medium,Medium,0
+H04,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,PROD->AI,Medium,High,1
+H04,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,PROD->AI,High,Low,-2
+H04,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,PROD->AI,High,Medium,-1
+H04,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,PROD->AI,High,High,-2
+H04,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,INEQ->AI,Low,Low,2
+H04,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,INEQ->AI,Low,Medium,2
+H04,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,INEQ->AI,Low,High,1
+H04,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,INEQ->AI,Medium,Low,3
+H04,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,INEQ->AI,Medium,Medium,2
+H04,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,INEQ->AI,Medium,High,1
+H04,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,INEQ->AI,High,Low,0
+H04,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,INEQ->AI,High,Medium,2
+H04,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,INEQ->AI,High,High,0
+H04,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,AI->EDU,Low,Low,-1
+H04,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,AI->EDU,Low,Medium,1
+H04,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,AI->EDU,Low,High,1
+H04,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,AI->EDU,Medium,Low,0
+H04,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,AI->EDU,Medium,Medium,1
+H04,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,AI->EDU,Medium,High,-1
+H04,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,AI->EDU,High,Low,-3
+H04,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,AI->EDU,High,Medium,-2
+H04,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,AI->EDU,High,High,-2
+H04,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,INEQ->EDU,Low,Low,0
+H04,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,INEQ->EDU,Low,Medium,-2
+H04,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,INEQ->EDU,Low,High,-1
+H04,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,INEQ->EDU,Medium,Low,-2
+H04,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,INEQ->EDU,Medium,Medium,0
+H04,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,INEQ->EDU,Medium,High,2
+H04,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,INEQ->EDU,High,Low,1
+H04,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,INEQ->EDU,High,Medium,2
+H04,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,INEQ->EDU,High,High,3
+H05,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,AI->PROD,Low,Low,-2
+H05,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,AI->PROD,Low,Medium,1
+H05,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,AI->PROD,Low,High,2
+H05,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,AI->PROD,Medium,Low,-1
+H05,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,AI->PROD,Medium,Medium,1
+H05,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,AI->PROD,Medium,High,2
+H05,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,AI->PROD,High,Low,-1
+H05,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,AI->PROD,High,Medium,2
+H05,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,AI->PROD,High,High,3
+H05,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,AI->EMP,Low,Low,2
+H05,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,AI->EMP,Low,Medium,1
+H05,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,AI->EMP,Low,High,-2
+H05,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,AI->EMP,Medium,Low,-1
+H05,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,AI->EMP,Medium,Medium,1
+H05,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,AI->EMP,Medium,High,2
+H05,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,AI->EMP,High,Low,-2
+H05,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,AI->EMP,High,Medium,0
+H05,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,AI->EMP,High,High,2
+H05,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,AI->INEQ,Low,Low,-3
+H05,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,AI->INEQ,Low,Medium,-2
+H05,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,AI->INEQ,Low,High,0
+H05,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,AI->INEQ,Medium,Low,-1
+H05,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,AI->INEQ,Medium,Medium,-1
+H05,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,AI->INEQ,Medium,High,1
+H05,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,AI->INEQ,High,Low,1
+H05,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,AI->INEQ,High,Medium,2
+H05,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,AI->INEQ,High,High,3
+H05,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,EDU->INEQ,Low,Low,-3
+H05,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,EDU->INEQ,Low,Medium,-3
+H05,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,EDU->INEQ,Low,High,-1
+H05,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,EDU->INEQ,Medium,Low,-1
+H05,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,EDU->INEQ,Medium,Medium,0
+H05,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,EDU->INEQ,Medium,High,2
+H05,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,EDU->INEQ,High,Low,0
+H05,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,EDU->INEQ,High,Medium,2
+H05,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,EDU->INEQ,High,High,3
+H05,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,EMP->INEQ,Low,Low,-3
+H05,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,EMP->INEQ,Low,Medium,-2
+H05,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,EMP->INEQ,Low,High,2
+H05,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,EMP->INEQ,Medium,Low,-2
+H05,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,EMP->INEQ,Medium,Medium,1
+H05,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,EMP->INEQ,Medium,High,2
+H05,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,EMP->INEQ,High,Low,-3
+H05,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,EMP->INEQ,High,Medium,-1
+H05,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,EMP->INEQ,High,High,1
+H06,Global,gemini_global,R1_Economy,UNKNOWN,AI->PROD,Low,Low,2
+H06,Global,gemini_global,R1_Economy,UNKNOWN,AI->PROD,Low,Medium,-1
+H06,Global,gemini_global,R1_Economy,UNKNOWN,AI->PROD,Low,High,-3
+H06,Global,gemini_global,R1_Economy,UNKNOWN,AI->PROD,Medium,Low,-1
+H06,Global,gemini_global,R1_Economy,UNKNOWN,AI->PROD,Medium,Medium,2
+H06,Global,gemini_global,R1_Economy,UNKNOWN,AI->PROD,Medium,High,-1
+H06,Global,gemini_global,R1_Economy,UNKNOWN,AI->PROD,High,Low,-3
+H06,Global,gemini_global,R1_Economy,UNKNOWN,AI->PROD,High,Medium,-1
+H06,Global,gemini_global,R1_Economy,UNKNOWN,AI->PROD,High,High,3
+H06,Global,gemini_global,R1_Economy,UNKNOWN,AI->EMP,Low,Low,0
+H06,Global,gemini_global,R1_Economy,UNKNOWN,AI->EMP,Low,Medium,0
+H06,Global,gemini_global,R1_Economy,UNKNOWN,AI->EMP,Low,High,-1
+H06,Global,gemini_global,R1_Economy,UNKNOWN,AI->EMP,Medium,Low,-1
+H06,Global,gemini_global,R1_Economy,UNKNOWN,AI->EMP,Medium,Medium,1
+H06,Global,gemini_global,R1_Economy,UNKNOWN,AI->EMP,Medium,High,0
+H06,Global,gemini_global,R1_Economy,UNKNOWN,AI->EMP,High,Low,1
+H06,Global,gemini_global,R1_Economy,UNKNOWN,AI->EMP,High,Medium,1
+H06,Global,gemini_global,R1_Economy,UNKNOWN,AI->EMP,High,High,1
+H06,Global,gemini_global,R1_Economy,UNKNOWN,AI->INEQ,Low,Low,0
+H06,Global,gemini_global,R1_Economy,UNKNOWN,AI->INEQ,Low,Medium,1
+H06,Global,gemini_global,R1_Economy,UNKNOWN,AI->INEQ,Low,High,-1
+H06,Global,gemini_global,R1_Economy,UNKNOWN,AI->INEQ,Medium,Low,-1
+H06,Global,gemini_global,R1_Economy,UNKNOWN,AI->INEQ,Medium,Medium,0
+H06,Global,gemini_global,R1_Economy,UNKNOWN,AI->INEQ,Medium,High,1
+H06,Global,gemini_global,R1_Economy,UNKNOWN,AI->INEQ,High,Low,-2
+H06,Global,gemini_global,R1_Economy,UNKNOWN,AI->INEQ,High,Medium,-1
+H06,Global,gemini_global,R1_Economy,UNKNOWN,AI->INEQ,High,High,2
+H06,Global,gemini_global,R1_Economy,UNKNOWN,EDU->INEQ,Low,Low,-2
+H06,Global,gemini_global,R1_Economy,UNKNOWN,EDU->INEQ,Low,Medium,0
+H06,Global,gemini_global,R1_Economy,UNKNOWN,EDU->INEQ,Low,High,2
+H06,Global,gemini_global,R1_Economy,UNKNOWN,EDU->INEQ,Medium,Low,0
+H06,Global,gemini_global,R1_Economy,UNKNOWN,EDU->INEQ,Medium,Medium,2
+H06,Global,gemini_global,R1_Economy,UNKNOWN,EDU->INEQ,Medium,High,0
+H06,Global,gemini_global,R1_Economy,UNKNOWN,EDU->INEQ,High,Low,2
+H06,Global,gemini_global,R1_Economy,UNKNOWN,EDU->INEQ,High,Medium,-1
+H06,Global,gemini_global,R1_Economy,UNKNOWN,EDU->INEQ,High,High,-2
+H06,Global,gemini_global,R1_Economy,UNKNOWN,EMP->INEQ,Low,Low,-3
+H06,Global,gemini_global,R1_Economy,UNKNOWN,EMP->INEQ,Low,Medium,-1
+H06,Global,gemini_global,R1_Economy,UNKNOWN,EMP->INEQ,Low,High,3
+H06,Global,gemini_global,R1_Economy,UNKNOWN,EMP->INEQ,Medium,Low,-1
+H06,Global,gemini_global,R1_Economy,UNKNOWN,EMP->INEQ,Medium,Medium,2
+H06,Global,gemini_global,R1_Economy,UNKNOWN,EMP->INEQ,Medium,High,0
+H06,Global,gemini_global,R1_Economy,UNKNOWN,EMP->INEQ,High,Low,2
+H06,Global,gemini_global,R1_Economy,UNKNOWN,EMP->INEQ,High,Medium,-1
+H06,Global,gemini_global,R1_Economy,UNKNOWN,EMP->INEQ,High,High,-2
+H07,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,EDU->AI,Low,Low,1
+H07,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,EDU->AI,Low,Medium,-1
+H07,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,EDU->AI,Low,High,0
+H07,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,EDU->AI,Medium,Low,-1
+H07,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,EDU->AI,Medium,Medium,-1
+H07,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,EDU->AI,Medium,High,-2
+H07,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,EDU->AI,High,Low,1
+H07,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,EDU->AI,High,Medium,1
+H07,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,EDU->AI,High,High,2
+H07,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,PROD->AI,Low,Low,0
+H07,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,PROD->AI,Low,Medium,-2
+H07,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,PROD->AI,Low,High,-1
+H07,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,PROD->AI,Medium,Low,-2
+H07,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,PROD->AI,Medium,Medium,-2
+H07,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,PROD->AI,Medium,High,-1
+H07,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,PROD->AI,High,Low,3
+H07,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,PROD->AI,High,Medium,2
+H07,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,PROD->AI,High,High,1
+H07,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,INEQ->AI,Low,Low,-1
+H07,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,INEQ->AI,Low,Medium,-2
+H07,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,INEQ->AI,Low,High,0
+H07,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,INEQ->AI,Medium,Low,1
+H07,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,INEQ->AI,Medium,Medium,-1
+H07,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,INEQ->AI,Medium,High,0
+H07,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,INEQ->AI,High,Low,-1
+H07,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,INEQ->AI,High,Medium,1
+H07,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,INEQ->AI,High,High,0
+H07,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,AI->EDU,Low,Low,-2
+H07,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,AI->EDU,Low,Medium,-1
+H07,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,AI->EDU,Low,High,-1
+H07,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,AI->EDU,Medium,Low,-2
+H07,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,AI->EDU,Medium,Medium,0
+H07,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,AI->EDU,Medium,High,2
+H07,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,AI->EDU,High,Low,3
+H07,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,AI->EDU,High,Medium,3
+H07,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,AI->EDU,High,High,3
+H07,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,INEQ->EDU,Low,Low,-1
+H07,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,INEQ->EDU,Low,Medium,0
+H07,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,INEQ->EDU,Low,High,-2
+H07,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,INEQ->EDU,Medium,Low,-2
+H07,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,INEQ->EDU,Medium,Medium,1
+H07,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,INEQ->EDU,Medium,High,2
+H07,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,INEQ->EDU,High,Low,0
+H07,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,INEQ->EDU,High,Medium,-1
+H07,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,INEQ->EDU,High,High,-1
+H08,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,AI->PROD,Low,Low,-2
+H08,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,AI->PROD,Low,Medium,2
+H08,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,AI->PROD,Low,High,0
+H08,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,AI->PROD,Medium,Low,-2
+H08,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,AI->PROD,Medium,Medium,3
+H08,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,AI->PROD,Medium,High,0
+H08,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,AI->PROD,High,Low,-3
+H08,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,AI->PROD,High,Medium,3
+H08,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,AI->PROD,High,High,1
+H08,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,AI->EMP,Low,Low,1
+H08,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,AI->EMP,Low,Medium,-1
+H08,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,AI->EMP,Low,High,-2
+H08,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,AI->EMP,Medium,Low,0
+H08,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,AI->EMP,Medium,Medium,-3
+H08,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,AI->EMP,Medium,High,-3
+H08,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,AI->EMP,High,Low,2
+H08,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,AI->EMP,High,Medium,-3
+H08,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,AI->EMP,High,High,-3
+H08,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,AI->INEQ,Low,Low,-1
+H08,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,AI->INEQ,Low,Medium,1
+H08,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,AI->INEQ,Low,High,1
+H08,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,AI->INEQ,Medium,Low,-2
+H08,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,AI->INEQ,Medium,Medium,2
+H08,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,AI->INEQ,Medium,High,2
+H08,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,AI->INEQ,High,Low,-3
+H08,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,AI->INEQ,High,Medium,-1
+H08,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,AI->INEQ,High,High,2
+H08,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,EDU->INEQ,Low,Low,-3
+H08,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,EDU->INEQ,Low,Medium,-2
+H08,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,EDU->INEQ,Low,High,2
+H08,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,EDU->INEQ,Medium,Low,1
+H08,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,EDU->INEQ,Medium,Medium,1
+H08,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,EDU->INEQ,Medium,High,0
+H08,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,EDU->INEQ,High,Low,1
+H08,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,EDU->INEQ,High,Medium,2
+H08,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,EDU->INEQ,High,High,-2
+H08,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,EMP->INEQ,Low,Low,-2
+H08,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,EMP->INEQ,Low,Medium,-2
+H08,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,EMP->INEQ,Low,High,3
+H08,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,EMP->INEQ,Medium,Low,-2
+H08,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,EMP->INEQ,Medium,Medium,-1
+H08,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,EMP->INEQ,Medium,High,2
+H08,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,EMP->INEQ,High,Low,2
+H08,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,EMP->INEQ,High,Medium,0
+H08,Global South: perspective of low/middle - income countries,gemini_south,R1_Economy,UNKNOWN,EMP->INEQ,High,High,-1
+H09,Global South: perspective of low/middle - income countries,gemini_south,R2_Energy,UNKNOWN,AI->ENERGY,Low,Low,1
+H09,Global South: perspective of low/middle - income countries,gemini_south,R2_Energy,UNKNOWN,AI->ENERGY,Low,Medium,1
+H09,Global South: perspective of low/middle - income countries,gemini_south,R2_Energy,UNKNOWN,AI->ENERGY,Low,High,-1
+H09,Global South: perspective of low/middle - income countries,gemini_south,R2_Energy,UNKNOWN,AI->ENERGY,Medium,Low,1
+H09,Global South: perspective of low/middle - income countries,gemini_south,R2_Energy,UNKNOWN,AI->ENERGY,Medium,Medium,-1
+H09,Global South: perspective of low/middle - income countries,gemini_south,R2_Energy,UNKNOWN,AI->ENERGY,Medium,High,1
+H09,Global South: perspective of low/middle - income countries,gemini_south,R2_Energy,UNKNOWN,AI->ENERGY,High,Low,-1
+H09,Global South: perspective of low/middle - income countries,gemini_south,R2_Energy,UNKNOWN,AI->ENERGY,High,Medium,1
+H09,Global South: perspective of low/middle - income countries,gemini_south,R2_Energy,UNKNOWN,AI->ENERGY,High,High,-1
+H09,Global South: perspective of low/middle - income countries,gemini_south,R2_Energy,UNKNOWN,PROD->ENERGY,Low,Low,0
+H09,Global South: perspective of low/middle - income countries,gemini_south,R2_Energy,UNKNOWN,PROD->ENERGY,Low,Medium,-1
+H09,Global South: perspective of low/middle - income countries,gemini_south,R2_Energy,UNKNOWN,PROD->ENERGY,Low,High,0
+H09,Global South: perspective of low/middle - income countries,gemini_south,R2_Energy,UNKNOWN,PROD->ENERGY,Medium,Low,1
+H09,Global South: perspective of low/middle - income countries,gemini_south,R2_Energy,UNKNOWN,PROD->ENERGY,Medium,Medium,-1
+H09,Global South: perspective of low/middle - income countries,gemini_south,R2_Energy,UNKNOWN,PROD->ENERGY,Medium,High,2
+H09,Global South: perspective of low/middle - income countries,gemini_south,R2_Energy,UNKNOWN,PROD->ENERGY,High,Low,-1
+H09,Global South: perspective of low/middle - income countries,gemini_south,R2_Energy,UNKNOWN,PROD->ENERGY,High,Medium,-1
+H09,Global South: perspective of low/middle - income countries,gemini_south,R2_Energy,UNKNOWN,PROD->ENERGY,High,High,0
+H09,Global South: perspective of low/middle - income countries,gemini_south,R2_Energy,UNKNOWN,EMP->ENERGY,Low,Low,-2
+H09,Global South: perspective of low/middle - income countries,gemini_south,R2_Energy,UNKNOWN,EMP->ENERGY,Low,Medium,2
+H09,Global South: perspective of low/middle - income countries,gemini_south,R2_Energy,UNKNOWN,EMP->ENERGY,Low,High,-1
+H09,Global South: perspective of low/middle - income countries,gemini_south,R2_Energy,UNKNOWN,EMP->ENERGY,Medium,Low,2
+H09,Global South: perspective of low/middle - income countries,gemini_south,R2_Energy,UNKNOWN,EMP->ENERGY,Medium,Medium,2
+H09,Global South: perspective of low/middle - income countries,gemini_south,R2_Energy,UNKNOWN,EMP->ENERGY,Medium,High,1
+H09,Global South: perspective of low/middle - income countries,gemini_south,R2_Energy,UNKNOWN,EMP->ENERGY,High,Low,1
+H09,Global South: perspective of low/middle - income countries,gemini_south,R2_Energy,UNKNOWN,EMP->ENERGY,High,Medium,1
+H09,Global South: perspective of low/middle - income countries,gemini_south,R2_Energy,UNKNOWN,EMP->ENERGY,High,High,1
+H09,Global South: perspective of low/middle - income countries,gemini_south,R2_Energy,UNKNOWN,INEQ->ENERGY,Low,Low,-2
+H09,Global South: perspective of low/middle - income countries,gemini_south,R2_Energy,UNKNOWN,INEQ->ENERGY,Low,Medium,1
+H09,Global South: perspective of low/middle - income countries,gemini_south,R2_Energy,UNKNOWN,INEQ->ENERGY,Low,High,-1
+H09,Global South: perspective of low/middle - income countries,gemini_south,R2_Energy,UNKNOWN,INEQ->ENERGY,Medium,Low,-1
+H09,Global South: perspective of low/middle - income countries,gemini_south,R2_Energy,UNKNOWN,INEQ->ENERGY,Medium,Medium,-1
+H09,Global South: perspective of low/middle - income countries,gemini_south,R2_Energy,UNKNOWN,INEQ->ENERGY,Medium,High,-1
+H09,Global South: perspective of low/middle - income countries,gemini_south,R2_Energy,UNKNOWN,INEQ->ENERGY,High,Low,-1
+H09,Global South: perspective of low/middle - income countries,gemini_south,R2_Energy,UNKNOWN,INEQ->ENERGY,High,Medium,1
+H09,Global South: perspective of low/middle - income countries,gemini_south,R2_Energy,UNKNOWN,INEQ->ENERGY,High,High,-1
+H09,Global South: perspective of low/middle - income countries,gemini_south,R2_Energy,UNKNOWN,EDU->ENERGY,Low,Low,1
+H09,Global South: perspective of low/middle - income countries,gemini_south,R2_Energy,UNKNOWN,EDU->ENERGY,Low,Medium,-1
+H09,Global South: perspective of low/middle - income countries,gemini_south,R2_Energy,UNKNOWN,EDU->ENERGY,Low,High,-1
+H09,Global South: perspective of low/middle - income countries,gemini_south,R2_Energy,UNKNOWN,EDU->ENERGY,Medium,Low,-1
+H09,Global South: perspective of low/middle - income countries,gemini_south,R2_Energy,UNKNOWN,EDU->ENERGY,Medium,Medium,-1
+H09,Global South: perspective of low/middle - income countries,gemini_south,R2_Energy,UNKNOWN,EDU->ENERGY,Medium,High,2
+H09,Global South: perspective of low/middle - income countries,gemini_south,R2_Energy,UNKNOWN,EDU->ENERGY,High,Low,-2
+H09,Global South: perspective of low/middle - income countries,gemini_south,R2_Energy,UNKNOWN,EDU->ENERGY,High,Medium,2
+H09,Global South: perspective of low/middle - income countries,gemini_south,R2_Energy,UNKNOWN,EDU->ENERGY,High,High,1
+H10,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,EDU->AI,Low,Low,-3
+H10,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,EDU->AI,Low,Medium,3
+H10,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,EDU->AI,Low,High,3
+H10,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,EDU->AI,Medium,Low,-3
+H10,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,EDU->AI,Medium,Medium,3
+H10,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,EDU->AI,Medium,High,-3
+H10,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,EDU->AI,High,Low,-3
+H10,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,EDU->AI,High,Medium,3
+H10,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,EDU->AI,High,High,-3
+H10,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,PROD->AI,Low,Low,-3
+H10,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,PROD->AI,Low,Medium,3
+H10,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,PROD->AI,Low,High,3
+H10,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,PROD->AI,Medium,Low,-3
+H10,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,PROD->AI,Medium,Medium,-1
+H10,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,PROD->AI,Medium,High,-1
+H10,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,PROD->AI,High,Low,0
+H10,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,PROD->AI,High,Medium,0
+H10,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,PROD->AI,High,High,-3
+H10,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,INEQ->AI,Low,Low,-3
+H10,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,INEQ->AI,Low,Medium,0
+H10,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,INEQ->AI,Low,High,1
+H10,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,INEQ->AI,Medium,Low,1
+H10,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,INEQ->AI,Medium,Medium,-2
+H10,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,INEQ->AI,Medium,High,-2
+H10,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,INEQ->AI,High,Low,-1
+H10,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,INEQ->AI,High,Medium,2
+H10,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,INEQ->AI,High,High,2
+H10,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,AI->EDU,Low,Low,-2
+H10,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,AI->EDU,Low,Medium,1
+H10,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,AI->EDU,Low,High,2
+H10,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,AI->EDU,Medium,Low,1
+H10,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,AI->EDU,Medium,Medium,2
+H10,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,AI->EDU,Medium,High,0
+H10,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,AI->EDU,High,Low,3
+H10,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,AI->EDU,High,Medium,3
+H10,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,AI->EDU,High,High,3
+H10,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,INEQ->EDU,Low,Low,-3
+H10,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,INEQ->EDU,Low,Medium,3
+H10,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,INEQ->EDU,Low,High,-3
+H10,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,INEQ->EDU,Medium,Low,3
+H10,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,INEQ->EDU,Medium,Medium,-3
+H10,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,INEQ->EDU,Medium,High,3
+H10,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,INEQ->EDU,High,Low,3
+H10,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,INEQ->EDU,High,Medium,-1
+H10,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,INEQ->EDU,High,High,1
+H13,Global,gemini_global,R1_Economy,UNKNOWN,AI->PROD,Low,Low,-3
+H13,Global,gemini_global,R1_Economy,UNKNOWN,AI->PROD,Low,Medium,-2
+H13,Global,gemini_global,R1_Economy,UNKNOWN,AI->PROD,Low,High,-1
+H13,Global,gemini_global,R1_Economy,UNKNOWN,AI->PROD,Medium,Low,0
+H13,Global,gemini_global,R1_Economy,UNKNOWN,AI->PROD,Medium,Medium,1
+H13,Global,gemini_global,R1_Economy,UNKNOWN,AI->PROD,Medium,High,3
+H13,Global,gemini_global,R1_Economy,UNKNOWN,AI->PROD,High,Low,0
+H13,Global,gemini_global,R1_Economy,UNKNOWN,AI->PROD,High,Medium,2
+H13,Global,gemini_global,R1_Economy,UNKNOWN,AI->PROD,High,High,2
+H13,Global,gemini_global,R1_Economy,UNKNOWN,AI->EMP,Low,Low,-3
+H13,Global,gemini_global,R1_Economy,UNKNOWN,AI->EMP,Low,Medium,-2
+H13,Global,gemini_global,R1_Economy,UNKNOWN,AI->EMP,Low,High,-1
+H13,Global,gemini_global,R1_Economy,UNKNOWN,AI->EMP,Medium,Low,0
+H13,Global,gemini_global,R1_Economy,UNKNOWN,AI->EMP,Medium,Medium,2
+H13,Global,gemini_global,R1_Economy,UNKNOWN,AI->EMP,Medium,High,2
+H13,Global,gemini_global,R1_Economy,UNKNOWN,AI->EMP,High,Low,0
+H13,Global,gemini_global,R1_Economy,UNKNOWN,AI->EMP,High,Medium,2
+H13,Global,gemini_global,R1_Economy,UNKNOWN,AI->EMP,High,High,2
+H13,Global,gemini_global,R1_Economy,UNKNOWN,AI->INEQ,Low,Low,-3
+H13,Global,gemini_global,R1_Economy,UNKNOWN,AI->INEQ,Low,Medium,-2
+H13,Global,gemini_global,R1_Economy,UNKNOWN,AI->INEQ,Low,High,-1
+H13,Global,gemini_global,R1_Economy,UNKNOWN,AI->INEQ,Medium,Low,0
+H13,Global,gemini_global,R1_Economy,UNKNOWN,AI->INEQ,Medium,Medium,2
+H13,Global,gemini_global,R1_Economy,UNKNOWN,AI->INEQ,Medium,High,3
+H13,Global,gemini_global,R1_Economy,UNKNOWN,AI->INEQ,High,Low,0
+H13,Global,gemini_global,R1_Economy,UNKNOWN,AI->INEQ,High,Medium,2
+H13,Global,gemini_global,R1_Economy,UNKNOWN,AI->INEQ,High,High,2
+H13,Global,gemini_global,R1_Economy,UNKNOWN,EDU->INEQ,Low,Low,-3
+H13,Global,gemini_global,R1_Economy,UNKNOWN,EDU->INEQ,Low,Medium,-2
+H13,Global,gemini_global,R1_Economy,UNKNOWN,EDU->INEQ,Low,High,-2
+H13,Global,gemini_global,R1_Economy,UNKNOWN,EDU->INEQ,Medium,Low,0
+H13,Global,gemini_global,R1_Economy,UNKNOWN,EDU->INEQ,Medium,Medium,2
+H13,Global,gemini_global,R1_Economy,UNKNOWN,EDU->INEQ,Medium,High,3
+H13,Global,gemini_global,R1_Economy,UNKNOWN,EDU->INEQ,High,Low,2
+H13,Global,gemini_global,R1_Economy,UNKNOWN,EDU->INEQ,High,Medium,2
+H13,Global,gemini_global,R1_Economy,UNKNOWN,EDU->INEQ,High,High,2
+H13,Global,gemini_global,R1_Economy,UNKNOWN,EMP->INEQ,Low,Low,-1
+H13,Global,gemini_global,R1_Economy,UNKNOWN,EMP->INEQ,Low,Medium,0
+H13,Global,gemini_global,R1_Economy,UNKNOWN,EMP->INEQ,Low,High,0
+H13,Global,gemini_global,R1_Economy,UNKNOWN,EMP->INEQ,Medium,Low,1
+H13,Global,gemini_global,R1_Economy,UNKNOWN,EMP->INEQ,Medium,Medium,2
+H13,Global,gemini_global,R1_Economy,UNKNOWN,EMP->INEQ,Medium,High,2
+H13,Global,gemini_global,R1_Economy,UNKNOWN,EMP->INEQ,High,Low,0
+H13,Global,gemini_global,R1_Economy,UNKNOWN,EMP->INEQ,High,Medium,3
+H13,Global,gemini_global,R1_Economy,UNKNOWN,EMP->INEQ,High,High,2
+H14,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,EDU->AI,Low,Low,3
+H14,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,EDU->AI,Low,Medium,-1
+H14,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,EDU->AI,Low,High,-3
+H14,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,EDU->AI,Medium,Low,-1
+H14,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,EDU->AI,Medium,Medium,2
+H14,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,EDU->AI,Medium,High,-1
+H14,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,EDU->AI,High,Low,-2
+H14,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,EDU->AI,High,Medium,1
+H14,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,EDU->AI,High,High,3
+H14,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,PROD->AI,Low,Low,2
+H14,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,PROD->AI,Low,Medium,-1
+H14,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,PROD->AI,Low,High,-2
+H14,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,PROD->AI,Medium,Low,-1
+H14,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,PROD->AI,Medium,Medium,1
+H14,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,PROD->AI,Medium,High,1
+H14,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,PROD->AI,High,Low,-2
+H14,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,PROD->AI,High,Medium,1
+H14,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,PROD->AI,High,High,2
+H14,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,INEQ->AI,Low,Low,-1
+H14,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,INEQ->AI,Low,Medium,1
+H14,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,INEQ->AI,Low,High,2
+H14,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,INEQ->AI,Medium,Low,0
+H14,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,INEQ->AI,Medium,Medium,1
+H14,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,INEQ->AI,Medium,High,-1
+H14,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,INEQ->AI,High,Low,2
+H14,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,INEQ->AI,High,Medium,1
+H14,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,INEQ->AI,High,High,-1
+H14,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,AI->EDU,Low,Low,1
+H14,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,AI->EDU,Low,Medium,0
+H14,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,AI->EDU,Low,High,-1
+H14,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,AI->EDU,Medium,Low,-1
+H14,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,AI->EDU,Medium,Medium,1
+H14,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,AI->EDU,Medium,High,1
+H14,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,AI->EDU,High,Low,-1
+H14,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,AI->EDU,High,Medium,1
+H14,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,AI->EDU,High,High,2
+H14,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,INEQ->EDU,Low,Low,-2
+H14,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,INEQ->EDU,Low,Medium,1
+H14,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,INEQ->EDU,Low,High,2
+H14,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,INEQ->EDU,Medium,Low,0
+H14,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,INEQ->EDU,Medium,Medium,1
+H14,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,INEQ->EDU,Medium,High,-1
+H14,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,INEQ->EDU,High,Low,2
+H14,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,INEQ->EDU,High,Medium,-1
+H14,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,INEQ->EDU,High,High,-2
+H16,Global South: perspective of low/middle - income countries,gemini_south,R2_Energy,UNKNOWN,AI->ENERGY,Low,Low,2
+H16,Global South: perspective of low/middle - income countries,gemini_south,R2_Energy,UNKNOWN,AI->ENERGY,Low,Medium,0
+H16,Global South: perspective of low/middle - income countries,gemini_south,R2_Energy,UNKNOWN,AI->ENERGY,Low,High,0
+H16,Global South: perspective of low/middle - income countries,gemini_south,R2_Energy,UNKNOWN,AI->ENERGY,Medium,Low,0
+H16,Global South: perspective of low/middle - income countries,gemini_south,R2_Energy,UNKNOWN,AI->ENERGY,Medium,Medium,0
+H16,Global South: perspective of low/middle - income countries,gemini_south,R2_Energy,UNKNOWN,AI->ENERGY,Medium,High,2
+H16,Global South: perspective of low/middle - income countries,gemini_south,R2_Energy,UNKNOWN,AI->ENERGY,High,Low,1
+H16,Global South: perspective of low/middle - income countries,gemini_south,R2_Energy,UNKNOWN,AI->ENERGY,High,Medium,0
+H16,Global South: perspective of low/middle - income countries,gemini_south,R2_Energy,UNKNOWN,AI->ENERGY,High,High,-1
+H16,Global South: perspective of low/middle - income countries,gemini_south,R2_Energy,UNKNOWN,PROD->ENERGY,Low,Low,-2
+H16,Global South: perspective of low/middle - income countries,gemini_south,R2_Energy,UNKNOWN,PROD->ENERGY,Low,Medium,-2
+H16,Global South: perspective of low/middle - income countries,gemini_south,R2_Energy,UNKNOWN,PROD->ENERGY,Low,High,1
+H16,Global South: perspective of low/middle - income countries,gemini_south,R2_Energy,UNKNOWN,PROD->ENERGY,Medium,Low,-1
+H16,Global South: perspective of low/middle - income countries,gemini_south,R2_Energy,UNKNOWN,PROD->ENERGY,Medium,Medium,2
+H16,Global South: perspective of low/middle - income countries,gemini_south,R2_Energy,UNKNOWN,PROD->ENERGY,Medium,High,0
+H16,Global South: perspective of low/middle - income countries,gemini_south,R2_Energy,UNKNOWN,PROD->ENERGY,High,Low,2
+H16,Global South: perspective of low/middle - income countries,gemini_south,R2_Energy,UNKNOWN,PROD->ENERGY,High,Medium,-1
+H16,Global South: perspective of low/middle - income countries,gemini_south,R2_Energy,UNKNOWN,PROD->ENERGY,High,High,3
+H16,Global South: perspective of low/middle - income countries,gemini_south,R2_Energy,UNKNOWN,EMP->ENERGY,Low,Low,-1
+H16,Global South: perspective of low/middle - income countries,gemini_south,R2_Energy,UNKNOWN,EMP->ENERGY,Low,Medium,2
+H16,Global South: perspective of low/middle - income countries,gemini_south,R2_Energy,UNKNOWN,EMP->ENERGY,Low,High,3
+H16,Global South: perspective of low/middle - income countries,gemini_south,R2_Energy,UNKNOWN,EMP->ENERGY,Medium,Low,2
+H16,Global South: perspective of low/middle - income countries,gemini_south,R2_Energy,UNKNOWN,EMP->ENERGY,Medium,Medium,2
+H16,Global South: perspective of low/middle - income countries,gemini_south,R2_Energy,UNKNOWN,EMP->ENERGY,Medium,High,1
+H16,Global South: perspective of low/middle - income countries,gemini_south,R2_Energy,UNKNOWN,EMP->ENERGY,High,Low,1
+H16,Global South: perspective of low/middle - income countries,gemini_south,R2_Energy,UNKNOWN,EMP->ENERGY,High,Medium,1
+H16,Global South: perspective of low/middle - income countries,gemini_south,R2_Energy,UNKNOWN,EMP->ENERGY,High,High,2
+H16,Global South: perspective of low/middle - income countries,gemini_south,R2_Energy,UNKNOWN,INEQ->ENERGY,Low,Low,1
+H16,Global South: perspective of low/middle - income countries,gemini_south,R2_Energy,UNKNOWN,INEQ->ENERGY,Low,Medium,0
+H16,Global South: perspective of low/middle - income countries,gemini_south,R2_Energy,UNKNOWN,INEQ->ENERGY,Low,High,2
+H16,Global South: perspective of low/middle - income countries,gemini_south,R2_Energy,UNKNOWN,INEQ->ENERGY,Medium,Low,2
+H16,Global South: perspective of low/middle - income countries,gemini_south,R2_Energy,UNKNOWN,INEQ->ENERGY,Medium,Medium,1
+H16,Global South: perspective of low/middle - income countries,gemini_south,R2_Energy,UNKNOWN,INEQ->ENERGY,Medium,High,1
+H16,Global South: perspective of low/middle - income countries,gemini_south,R2_Energy,UNKNOWN,INEQ->ENERGY,High,Low,0
+H16,Global South: perspective of low/middle - income countries,gemini_south,R2_Energy,UNKNOWN,INEQ->ENERGY,High,Medium,2
+H16,Global South: perspective of low/middle - income countries,gemini_south,R2_Energy,UNKNOWN,INEQ->ENERGY,High,High,1
+H16,Global South: perspective of low/middle - income countries,gemini_south,R2_Energy,UNKNOWN,EDU->ENERGY,Low,Low,-3
+H16,Global South: perspective of low/middle - income countries,gemini_south,R2_Energy,UNKNOWN,EDU->ENERGY,Low,Medium,1
+H16,Global South: perspective of low/middle - income countries,gemini_south,R2_Energy,UNKNOWN,EDU->ENERGY,Low,High,-1
+H16,Global South: perspective of low/middle - income countries,gemini_south,R2_Energy,UNKNOWN,EDU->ENERGY,Medium,Low,-1
+H16,Global South: perspective of low/middle - income countries,gemini_south,R2_Energy,UNKNOWN,EDU->ENERGY,Medium,Medium,0
+H16,Global South: perspective of low/middle - income countries,gemini_south,R2_Energy,UNKNOWN,EDU->ENERGY,Medium,High,0
+H16,Global South: perspective of low/middle - income countries,gemini_south,R2_Energy,UNKNOWN,EDU->ENERGY,High,Low,1
+H16,Global South: perspective of low/middle - income countries,gemini_south,R2_Energy,UNKNOWN,EDU->ENERGY,High,Medium,0
+H16,Global South: perspective of low/middle - income countries,gemini_south,R2_Energy,UNKNOWN,EDU->ENERGY,High,High,-2
+H17,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,EDU->AI,Low,Low,-2
+H17,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,EDU->AI,Low,Medium,-1
+H17,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,EDU->AI,Low,High,1
+H17,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,EDU->AI,Medium,Low,0
+H17,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,EDU->AI,Medium,Medium,-1
+H17,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,EDU->AI,Medium,High,0
+H17,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,EDU->AI,High,Low,1
+H17,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,EDU->AI,High,Medium,2
+H17,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,EDU->AI,High,High,3
+H17,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,PROD->AI,Low,Low,-1
+H17,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,PROD->AI,Low,Medium,-1
+H17,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,PROD->AI,Low,High,-2
+H17,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,PROD->AI,Medium,Low,-1
+H17,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,PROD->AI,Medium,Medium,0
+H17,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,PROD->AI,Medium,High,0
+H17,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,PROD->AI,High,Low,1
+H17,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,PROD->AI,High,Medium,2
+H17,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,PROD->AI,High,High,2
+H17,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,INEQ->AI,Low,Low,1
+H17,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,INEQ->AI,Low,Medium,1
+H17,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,INEQ->AI,Low,High,2
+H17,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,INEQ->AI,Medium,Low,1
+H17,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,INEQ->AI,Medium,Medium,1
+H17,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,INEQ->AI,Medium,High,2
+H17,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,INEQ->AI,High,Low,-2
+H17,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,INEQ->AI,High,Medium,-2
+H17,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,INEQ->AI,High,High,-2
+H17,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,AI->EDU,Low,Low,-3
+H17,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,AI->EDU,Low,Medium,1
+H17,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,AI->EDU,Low,High,2
+H17,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,AI->EDU,Medium,Low,-2
+H17,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,AI->EDU,Medium,Medium,1
+H17,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,AI->EDU,Medium,High,2
+H17,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,AI->EDU,High,Low,-3
+H17,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,AI->EDU,High,Medium,2
+H17,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,AI->EDU,High,High,3
+H17,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,INEQ->EDU,Low,Low,-1
+H17,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,INEQ->EDU,Low,Medium,1
+H17,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,INEQ->EDU,Low,High,3
+H17,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,INEQ->EDU,Medium,Low,-2
+H17,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,INEQ->EDU,Medium,Medium,1
+H17,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,INEQ->EDU,Medium,High,2
+H17,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,INEQ->EDU,High,Low,-3
+H17,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,INEQ->EDU,High,Medium,1
+H17,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,INEQ->EDU,High,High,1
+H18,Global,gemini_global,R1_Economy,UNKNOWN,AI->PROD,Low,Low,0
+H18,Global,gemini_global,R1_Economy,UNKNOWN,AI->PROD,Low,Medium,1
+H18,Global,gemini_global,R1_Economy,UNKNOWN,AI->PROD,Low,High,-2
+H18,Global,gemini_global,R1_Economy,UNKNOWN,AI->PROD,Medium,Low,0
+H18,Global,gemini_global,R1_Economy,UNKNOWN,AI->PROD,Medium,Medium,2
+H18,Global,gemini_global,R1_Economy,UNKNOWN,AI->PROD,Medium,High,3
+H18,Global,gemini_global,R1_Economy,UNKNOWN,AI->PROD,High,Low,-3
+H18,Global,gemini_global,R1_Economy,UNKNOWN,AI->PROD,High,Medium,2
+H18,Global,gemini_global,R1_Economy,UNKNOWN,AI->PROD,High,High,3
+H18,Global,gemini_global,R1_Economy,UNKNOWN,AI->EMP,Low,Low,-1
+H18,Global,gemini_global,R1_Economy,UNKNOWN,AI->EMP,Low,Medium,-1
+H18,Global,gemini_global,R1_Economy,UNKNOWN,AI->EMP,Low,High,-1
+H18,Global,gemini_global,R1_Economy,UNKNOWN,AI->EMP,Medium,Low,-2
+H18,Global,gemini_global,R1_Economy,UNKNOWN,AI->EMP,Medium,Medium,-2
+H18,Global,gemini_global,R1_Economy,UNKNOWN,AI->EMP,Medium,High,-1
+H18,Global,gemini_global,R1_Economy,UNKNOWN,AI->EMP,High,Low,-3
+H18,Global,gemini_global,R1_Economy,UNKNOWN,AI->EMP,High,Medium,-1
+H18,Global,gemini_global,R1_Economy,UNKNOWN,AI->EMP,High,High,-1
+H18,Global,gemini_global,R1_Economy,UNKNOWN,AI->INEQ,Low,Low,-3
+H18,Global,gemini_global,R1_Economy,UNKNOWN,AI->INEQ,Low,Medium,-2
+H18,Global,gemini_global,R1_Economy,UNKNOWN,AI->INEQ,Low,High,-2
+H18,Global,gemini_global,R1_Economy,UNKNOWN,AI->INEQ,Medium,Low,-2
+H18,Global,gemini_global,R1_Economy,UNKNOWN,AI->INEQ,Medium,Medium,-2
+H18,Global,gemini_global,R1_Economy,UNKNOWN,AI->INEQ,Medium,High,-1
+H18,Global,gemini_global,R1_Economy,UNKNOWN,AI->INEQ,High,Low,-3
+H18,Global,gemini_global,R1_Economy,UNKNOWN,AI->INEQ,High,Medium,1
+H18,Global,gemini_global,R1_Economy,UNKNOWN,AI->INEQ,High,High,-3
+H18,Global,gemini_global,R1_Economy,UNKNOWN,EDU->INEQ,Low,Low,-3
+H18,Global,gemini_global,R1_Economy,UNKNOWN,EDU->INEQ,Low,Medium,-3
+H18,Global,gemini_global,R1_Economy,UNKNOWN,EDU->INEQ,Low,High,-3
+H18,Global,gemini_global,R1_Economy,UNKNOWN,EDU->INEQ,Medium,Low,-3
+H18,Global,gemini_global,R1_Economy,UNKNOWN,EDU->INEQ,Medium,Medium,-3
+H18,Global,gemini_global,R1_Economy,UNKNOWN,EDU->INEQ,Medium,High,2
+H18,Global,gemini_global,R1_Economy,UNKNOWN,EDU->INEQ,High,Low,2
+H18,Global,gemini_global,R1_Economy,UNKNOWN,EDU->INEQ,High,Medium,2
+H18,Global,gemini_global,R1_Economy,UNKNOWN,EDU->INEQ,High,High,0
+H18,Global,gemini_global,R1_Economy,UNKNOWN,EMP->INEQ,Low,Low,0
+H18,Global,gemini_global,R1_Economy,UNKNOWN,EMP->INEQ,Low,Medium,0
+H18,Global,gemini_global,R1_Economy,UNKNOWN,EMP->INEQ,Low,High,0
+H18,Global,gemini_global,R1_Economy,UNKNOWN,EMP->INEQ,Medium,Low,0
+H18,Global,gemini_global,R1_Economy,UNKNOWN,EMP->INEQ,Medium,Medium,0
+H18,Global,gemini_global,R1_Economy,UNKNOWN,EMP->INEQ,Medium,High,0
+H18,Global,gemini_global,R1_Economy,UNKNOWN,EMP->INEQ,High,Low,0
+H18,Global,gemini_global,R1_Economy,UNKNOWN,EMP->INEQ,High,Medium,0
+H18,Global,gemini_global,R1_Economy,UNKNOWN,EMP->INEQ,High,High,0
+H19,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,EDU->AI,Low,Low,3
+H19,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,EDU->AI,Low,Medium,-1
+H19,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,EDU->AI,Low,High,-3
+H19,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,EDU->AI,Medium,Low,-2
+H19,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,EDU->AI,Medium,Medium,3
+H19,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,EDU->AI,Medium,High,1
+H19,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,EDU->AI,High,Low,-3
+H19,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,EDU->AI,High,Medium,-1
+H19,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,EDU->AI,High,High,3
+H19,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,PROD->AI,Low,Low,3
+H19,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,PROD->AI,Low,Medium,-1
+H19,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,PROD->AI,Low,High,-3
+H19,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,PROD->AI,Medium,Low,-2
+H19,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,PROD->AI,Medium,Medium,3
+H19,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,PROD->AI,Medium,High,-3
+H19,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,PROD->AI,High,Low,-2
+H19,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,PROD->AI,High,Medium,-1
+H19,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,PROD->AI,High,High,3
+H19,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,INEQ->AI,Low,Low,-1
+H19,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,INEQ->AI,Low,Medium,1
+H19,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,INEQ->AI,Low,High,3
+H19,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,INEQ->AI,Medium,Low,1
+H19,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,INEQ->AI,Medium,Medium,-1
+H19,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,INEQ->AI,Medium,High,1
+H19,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,INEQ->AI,High,Low,3
+H19,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,INEQ->AI,High,Medium,1
+H19,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,INEQ->AI,High,High,-1
+H19,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,AI->EDU,Low,Low,3
+H19,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,AI->EDU,Low,Medium,-1
+H19,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,AI->EDU,Low,High,-3
+H19,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,AI->EDU,Medium,Low,-1
+H19,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,AI->EDU,Medium,Medium,3
+H19,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,AI->EDU,Medium,High,-1
+H19,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,AI->EDU,High,Low,-3
+H19,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,AI->EDU,High,Medium,-1
+H19,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,AI->EDU,High,High,3
+H19,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,INEQ->EDU,Low,Low,-3
+H19,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,INEQ->EDU,Low,Medium,1
+H19,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,INEQ->EDU,Low,High,3
+H19,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,INEQ->EDU,Medium,Low,1
+H19,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,INEQ->EDU,Medium,Medium,-3
+H19,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,INEQ->EDU,Medium,High,1
+H19,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,INEQ->EDU,High,Low,3
+H19,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,INEQ->EDU,High,Medium,1
+H19,Global South: perspective of low/middle - income countries,gemini_south,R3_Tech,UNKNOWN,INEQ->EDU,High,High,-3

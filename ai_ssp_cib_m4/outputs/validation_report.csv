@@ -1,0 +1,38 @@
+agent,check,passed,detail
+economist,row count,True,"21,870 vs expected 21,870"
+economist,panels,True,"found ['gemini_global', 'gemini_north', 'gemini_south']"
+economist,cells match scenario_cells.csv,True,extra=[] missing=[]
+economist,reps are 0..2,True,"found [0, 1, 2]"
+economist,rows per panel/cell/rep,True,"162 groups, 0 with wrong size"
+economist,sections,True,extra=[] missing=[]
+economist,targets belong to agent,True,
+economist,states valid,True,"['High', 'Low', 'Medium']"
+economist,no NaN scores,True,0 NaN
+economist,"scores in [-3,3]",True,min=-3 max=3
+economist,scores are integers,True,
+economist,no duplicate rows,True,0 duplicates
+energy,row count,True,"7,290 vs expected 7,290"
+energy,panels,True,"found ['gemini_global', 'gemini_north', 'gemini_south']"
+energy,cells match scenario_cells.csv,True,extra=[] missing=[]
+energy,reps are 0..2,True,"found [0, 1, 2]"
+energy,rows per panel/cell/rep,True,"162 groups, 0 with wrong size"
+energy,sections,True,extra=[] missing=[]
+energy,targets belong to agent,True,
+energy,states valid,True,"['High', 'Low', 'Medium']"
+energy,no NaN scores,True,0 NaN
+energy,"scores in [-3,3]",True,min=-3 max=3
+energy,scores are integers,True,
+energy,no duplicate rows,True,0 duplicates
+tech,row count,True,"14,580 vs expected 14,580"
+tech,panels,True,"found ['gemini_global', 'gemini_north', 'gemini_south']"
+tech,cells match scenario_cells.csv,True,extra=[] missing=[]
+tech,reps are 0..2,True,"found [0, 1, 2]"
+tech,rows per panel/cell/rep,True,"162 groups, 0 with wrong size"
+tech,sections,True,extra=[] missing=[]
+tech,targets belong to agent,True,
+tech,states valid,True,"['High', 'Low', 'Medium']"
+tech,no NaN scores,True,0 NaN
+tech,"scores in [-3,3]",True,min=-3 max=3
+tech,scores are integers,True,
+tech,no duplicate rows,True,0 duplicates
+ALL,no section in two agents,True,{}
