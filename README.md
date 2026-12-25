@@ -3,6 +3,7 @@
 **Exploring Artificial Intelligence as a Driver of Change in the Shared Socioeconomic Pathways (SSPs)**
  
 Hadi Kashif Naim, Maha Aurangzeb, Yusra Ahmed, Zainab
+
 ENGG562 / ENV462, Lahore University of Management Sciences (LUMS), Fall 2026
  
 ---
